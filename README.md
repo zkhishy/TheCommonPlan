@@ -37,7 +37,9 @@ This document sets out the problems with capitalism (Part 1), how CC works (Part
 - Markets underproduce what can't be charged for, such as public goods, and what buyers can't check (1.10).
 - Debt builds up into crises whose costs fall on the public (1.11).
 - Gains go to owners and the highest paid, inflation erodes raises, wealth piles up, and markets narrow to a few big firms run for shareholders (1.12–1.16).
-- Money buys political power, and profit comes from war, harm and attention (1.17–1.22).
+- Money buys political power, and profit comes from war (1.17–1.18).
+- The international system favours the US, and GDP counts harm as growth (1.19–1.20).
+- Harm and attention are sold for profit (1.21–1.22).
 - Research, education and environmental claims bend toward revenue (1.23–1.25).
 - The same pattern runs through industry after industry (1.26), and the cost lands on people (1.27).
 
@@ -66,7 +68,7 @@ Every time you pay for a service, you direct someone else's labour for a while. 
 Why it matters:
 
 - **The hierarchy is acted out, not just measured.** For the evening, the person who can pay gives instructions, and the person who needs the wage follows them and has to look happy doing it. Tipping sharpens this: part of the server's income depends on the diner's mood and generosity (1.3).
-- **The gap often has nothing to do with effort.** The diner's money may come from a salary many times the server's, or from rent, dividends or inheritance that took no work at all (1.17). Then the server is working for someone whose claim on labour came from owning, not working.
+- **The gap often has nothing to do with effort.** The diner's money may come from a salary many times the server's, or from rent, dividends or inheritance that took no work at all (1.14). Then the server is working for someone whose claim on labour came from owning, not working.
 - **Repetition makes it feel natural.** Played out in restaurants, shops, hotels and homes every day, it teaches both sides where they stand. The economist Thorstein Veblen called spending to display status *conspicuous consumption*[[3]](#ref-3), and much of that display is commanding other people's time: being served, driven, cleaned up after.
 - **Envy and resentment run both ways.** Psychologists call the worker's side *relative deprivation*: feeling poor next to someone else even when your own needs are met. For the server, it adds emotional labour, managing feelings about inequality while smiling and refilling water. On the other side, people with more money learn to see service workers as beneath them, and "poor" becomes a moral label (1.27).
 
@@ -142,7 +144,7 @@ Beyond these, whole layers of work exist only because of money itself:
 - **Billing, claims and payments:** medical billing and coding, insurance claims, collections, payment processing. One study estimated that administration took 34.2% of US health spending in 2017, about $812 billion or $2,497 per person, against 17.0% in Canada's single-payer system. Its authors campaign for single-payer care, so the exact figures deserve scrutiny, but the gap is large.[[27]](#ref-27)
 - **Tax work** on every side: government tax agencies, accountants and tax lawyers, and every citizen's unpaid hours filing returns.
 - **Compliance theatre:** proving rules were followed rather than doing the right thing. Enron filed regular financial statements while, according to the FBI, executives used partnerships to keep bad assets and debt off its books. In 2001 it announced that it would restate its results from 1997 through 2001 by hundreds of millions of dollars.[[28]](#ref-28)
-- **Duplication:** dozens of car companies each designing their own engines and brakes; every phone maker building its own camera software. The same problem is solved many times over because sharing is forbidden.
+- **Duplication:** dozens of car companies each designing their own engines and brakes; every phone maker building its own camera software. The same problem is solved many times over because each firm keeps its designs to itself.
 - **Idle labour:** staff standing in empty stores because being open might catch a sale; office "presenteeism", eight hours on the clock for three or four of real work.
 - **Middlemen:** realtors who add 5–6% to the price of a home without building anything.[[29]](#ref-29)
 - **Stretching the work:** when work is billed by the hour, slower pays more. Lawyers, consultants and IT contractors are paid for time, not results. Relying on contractors can run up costs in other ways too. Canada's ArriveCAN border app cost about $59.5 million, by the Auditor General's estimate, which blamed poor record-keeping and reliance on outside contractors; the first contract was valued at just $2.35 million. GC Strategies, a two-person IT staffing firm that assembled a team but didn't build the app, was awarded about $19.1 million of that, and the Auditor General found little documentation of why it was chosen. In 2025 the federal government barred the firm from contracts for seven years.[[30]](#ref-30)
@@ -198,7 +200,7 @@ Some of the most reliable profits come from **information asymmetry**: one side 
 
 **Governments can reach what's stored in the cloud.** Most cloud services encrypt your files, but the company usually holds the keys, so it can unlock them, and a government can order it to. Leaked documents in 2013 showed the US National Security Agency collecting emails, chats and files from major tech companies under a programme called PRISM; it targeted foreigners, but it swept up other people's data too.[[56]](#ref-56) In 2025 the UK government ordered Apple to give it a way into iCloud accounts protected by Advanced Data Protection, where only the user holds the keys; Apple withdrew the feature from the UK rather than build one.[[57]](#ref-57) Access is supposed to be limited by law, but limits get broken: in 2013 the NSA's inspector general reported 12 confirmed cases since 2003 of staff deliberately misusing its surveillance tools, several to spy on partners or lovers.[[58]](#ref-58) Only end-to-end encryption, where the keys never leave your own devices, keeps a provider and a government out.
 
-**In other words, money buys a view into other people's finances, and the people with the least money are the most exposed**, because they're the ones who must open their accounts to lenders, cash-advance apps and means-tested benefit programs just to get by. Under CC, wherever the line between public and private ends up being drawn, it is drawn the same for everyone (2.9). If I could see that someone spent their vouchers on a beach house, they could see the same about me. No one can buy a look at anyone else, and no one can buy their way out of being seen: **it's a two-way street.**
+**In other words, money buys a view into other people's finances, and the people with the least money are the most exposed**, because they're the ones who must open their accounts to lenders, cash-advance apps and means-tested benefit programs just to get by. Under CC, individuals' purchases and balances are private, and whatever the assemblies decide can be seen about one person can be seen about everyone, officials included (2.9). No one can buy a look at anyone else, and no one can buy their way out of being seen: **it's a two-way street.**
 
 <!-- @insurance | delay deny defend, claim denials, KFF, Ontario MIG, auto insurance, UnitedHealthcare, nH Predict, Medicare Advantage -->
 ## 1.9 Profit from not paying: insurance
@@ -551,7 +553,7 @@ The problems above aren't confined to a few bad sectors. Look at almost any indu
 **Mining.** Mining follows boom-and-bust price cycles, leaving ghost towns and polluted land behind. Gold mining uses cyanide, and diamonds and other minerals have financed wars.
 
 <!-- @ind-healthcare | fee-for-service, medical marketing, prior authorization, US medical debt -->
-**Healthcare.** Fee-for-service payment rewards doing more procedures, not keeping people healthy. In 2016, US medical marketing reached about $30 billion, two-thirds of it aimed at doctors.[[225]](#ref-225) Pharmacies and clinics spend hours on prior authorizations and billing codes. In the US, people owe at least $220 billion in medical debt, and about 3 million owe more than $10,000.[[226]](#ref-226) A 2025 rule to keep medical debt off credit reports was struck down in court before it took effect, after the new administration switched sides and joined credit-reporting groups in challenging it. The judge ruled that the bureau had exceeded its authority.[[226]](#ref-226)
+**Healthcare.** Fee-for-service payment rewards doing more procedures, not keeping people healthy. In 2016, US medical marketing reached about $30 billion, two-thirds of it aimed at doctors.[[225]](#ref-225) Pharmacies and clinics spend hours on prior authorizations and billing codes. In the US, people owe at least $220 billion in medical debt, and about 3 million owe more than $10,000.[[226]](#ref-226) A 2025 Consumer Financial Protection Bureau rule to keep medical debt off credit reports was struck down in court before it took effect, after the new administration switched sides and joined credit-reporting groups in challenging it. The judge ruled that the bureau had exceeded its authority.[[226]](#ref-226)
 
 <!-- @ind-mental-health | therapy costs, psychologists, BetterHelp -->
 **Mental health.** In most Canadian provinces, public health insurance doesn't cover psychologists, so therapy typically costs $150 or more a session out of pocket.[[227]](#ref-227) People who can't pay wait on public lists or go without. US insurers usually require a diagnosis before they'll pay, so prevention goes unfunded and people often wait until they're in crisis. Therapy apps run on subscriptions: in 2023 BetterHelp agreed to pay $7.8 million to settle US Federal Trade Commission charges that it shared users' health information with Facebook and other advertisers after promising to keep it private.[[228]](#ref-228)
@@ -683,7 +685,7 @@ What those projects lacked was computing power. A modern phone has more of it th
 5. Deliveries and progress are logged publicly, with inspection photos.
 6. If steel is short, projects are ranked publicly by need (homelessness) and urgency (earthquake repair before a new stadium).
 
-The apartments themselves are Tier 1: the standard unit is free. Upgrades, like marble countertops or a penthouse, cost the individual vouchers.
+The apartments themselves are Tier 1: the standard unit is free. Upgrades like marble countertops cost the individual vouchers, and a penthouse or extra space carries an ongoing voucher charge (2.8).
 
 <!-- @vouchers | labour vouchers, decay, cap, gifting, pay multiplier, shortage bonus, training allowance, IP prizes -->
 ## 2.4 Labour vouchers: a receipt for work done
@@ -693,15 +695,15 @@ The apartments themselves are Tier 1: the standard unit is free. Upgrades, like 
 | | Money | Labour voucher |
 |---|---|---|
 | What it represents | A claim on other people's future labour | A receipt for labour already done |
-| When it's created | Before the work: a loan creates money against labour not yet done | Only after the work is done and verified |
+| When it's created | Before the work: a loan creates money against labour not yet done | After the work is done and verified, or as a public allowance (2.18–2.19); never lent into existence |
 | What it says to the waiter | "I have claims on your labour because I have claims on other people's labour" | "I've already done my share of work; this is the receipt" |
 
-The hardest part is unlearning "money = a promise of future work". In CC, a voucher is strictly a receipt for past work.
+The hardest part is unlearning "money = a promise of future work". In CC, a voucher earned by working is strictly a receipt for past work.
 
 **How vouchers work:**
 
 - **Earned only after work is verified**, by supervisors, peers and records.
-- **Traceable at the source, destroyed when spent.** Each voucher is created from a verified work record (who did what, and for how long), so vouchers can't be forged or created from nothing. When you spend one, the system cancels it and it's gone. What you bought isn't attached to your name; it feeds only anonymous totals (2.9).
+- **Traceable at the source, destroyed when spent.** Each voucher is created from a verified work record (who did what, and for how long) or from an allowance set in public by the assemblies (for children, retirement, people who can't work, training and prizes), so vouchers can't be forged or created from nothing. When you spend one at a workplace or public service, the system cancels it and it's gone. What you bought isn't attached to your name; it feeds only anonymous totals (2.9). Transfers between people (gifts, and second-hand sales in 2.8) are different: they move vouchers from one account to another, so the system sees them.
 - **Slowly lose value** (around 5–10% a year), and balances are capped (for example, at a year's base earnings). You can save for a trip or furniture without a deadline, but no one can hoard.
 - **Can be gifted, within limits.** Parents can help their children; friends can pool for a shared purchase. Large or patterned transfers are reviewed for coercion or resale.
 - **No interest, no investment, no inheritance.** Nothing that confers power is for sale at any price: land, companies, media and political influence aren't on the menu.
@@ -711,6 +713,7 @@ The hardest part is unlearning "money = a promise of future work". In CC, a vouc
 - Every hour of verified work earns a **base rate**.
 - A **skill and responsibility multiplier** raises it, set by a public formula from a few measurable factors: years of training, responsibility for life and safety (a surgeon, a pilot, a structural engineer), and physical risk or intensity.
 - A **shortage bonus** applies automatically to jobs with unfilled vacancies, and shrinks as positions fill.
+- Members of co-operatives whose goods are in demand can also earn a **demand bonus** (2.7).
 - Total pay is **capped at about 4× the base** for any job (an illustrative figure; the actual cap is decided collectively).
 - Training is paid: students in long programmes receive a training allowance, so no one needs to be wealthy to become a doctor.
 - **Pay is planned like everything else.** Unions and workplace councils propose and negotiate changes, and the assemblies set the formula's factors and the cap each planning cycle (2.6). They set the formula, not each occupation's pay, so there's no endless political fight over every job.
@@ -729,7 +732,7 @@ The gap is real, so a surgeon's decade of training, skill and responsibility is 
 
 One of capitalism's real strengths is that prices carry information: when something is scarce, its price rises, and people adjust. CC keeps that signal and removes the profit.
 
-- Each Tier 2 good starts at a voucher price based on the labour and resources it takes to make, including carbon and scarce materials, scaled so that total prices match the vouchers in circulation (2.6).
+- Each Tier 2 good starts at a voucher price based on the labour and resources it takes to make, including carbon and scarce materials. Vouchers are issued to match the extras on offer (2.6), so prices can stay at cost.
 - If demand outruns supply, the price rises; if goods pile up, it falls.
 - **Planners read the gap as data.** A good whose voucher price sits well above its cost needs more production; one below cost needs less. No shareholder captures the difference.
 
@@ -780,7 +783,7 @@ CC takes the honest version of the first option: it issues about a third of a vo
 
 - **Personal property is yours.** Clothes, furniture, a car, tools, a computer, art: you own them, and you can keep, lend, give or sell them.
 - **Productive property is shared.** No one can own a factory, rent out land or employ others for private gain. You can work for yourself, as a tutor, craftsperson or musician: self-employed work earns vouchers through the same pay formula and verification as any other job, and sales to individuals are recorded. What you can't do is hire others and keep part of what they produce.
-- **Second-hand trade is normal.** Used goods change hands through public exchange platforms. Buying goods only to resell them at a markup is flagged, so resale can't grow into a hidden business.
+- **Second-hand trade is normal.** Used goods change hands through public exchange platforms. Regular reselling at a markup shows up in the seller's platform sales and is flagged, so resale can't grow into a hidden business.
 - **Used goods that can be checked (1.10).** A buyer who can't tell a good used car from a bad one will pay little for either. So the exchange platforms offer protections:
   - **Free professional inspection** for goods above a value set by the assemblies. Inspectors are paid by the hour, are assigned rather than chosen by the seller, and have a random sample of their work re-inspected. Repair is charged in vouchers at cost, except for safety-critical repairs, which are free.
   - **A history that follows the item.** Serial-numbered goods carry their inspection and repair record, which names the item and never its owners (2.9).
@@ -817,7 +820,7 @@ Removing money doesn't remove power. Whoever controls the code, the data or the 
 
 Eligibility checks use privacy-preserving methods: proving "this person qualifies" or "this balance is enough" without revealing the details.
 
-**Personal data is never for sale (1.8).** With no advertisers, lenders or investors to sell to, there's no market for it, and selling or buying personal data is banned outright, including by the state. The system keeps only what it needs: a purchase cancels the voucher and feeds anonymous district totals, and the detailed record is deleted after a short period. Personal files and messages are end-to-end encrypted, with the keys held only on their owners' devices, so not even system staff can read them (1.8). Any access to an individual's records needs a court order, is logged, and is shown to that person. Published statistics are released only in forms that can't be traced back to individuals, and the audit office tests them by trying to re-identify people. **The same privacy rules apply to everyone.** Whatever assemblies decide is visible about one person is equally visible about every other, officials and planners included, so no one can see more than they can be seen.
+**Personal data is never for sale (1.8).** With no advertisers, lenders or investors to sell to, there's no market for it, and selling or buying personal data is banned outright, including by the state. The system keeps only what it needs: a purchase cancels the voucher and feeds anonymous district totals, and records of transfers between people are deleted after a short period. Personal files and messages are end-to-end encrypted, with the keys held only on their owners' devices, so not even system staff can read them (1.8). Any access to an individual's records needs a court order, is logged, and is shown to that person. Published statistics are released only in forms that can't be traced back to individuals, and the audit office tests them by trying to re-identify people. **The same privacy rules apply to everyone.** Whatever assemblies decide is visible about one person is equally visible about every other, officials and planners included, so no one can see more than they can be seen.
 
 **Checking the data, not just the code.** Open-source code is only as honest as the data fed into it, so CC checks the physical world: steel delivered must match steel in finished buildings; hours logged must match output; important figures come from several independent sources (sensors, logs, sign-offs, random inspections). Independent fraud-hunting teams are rewarded for finding mismatches.
 
@@ -837,9 +840,9 @@ Corruption doesn't vanish under CC, but it changes form. **It moves from hidden 
 | Body | Chosen how | What it does |
 |---|---|---|
 | Parliament | Elected by proportional representation, with publicly funded campaigns | General laws, criminal law, foreign affairs and defence; approves the plan framework with the assemblies |
-| Economic assemblies | Elected by proportional representation for fixed terms, with term limits and publicly funded campaigns | Economic rules: the basics list, the pay formula, the voucher balance, privacy limits; can veto plan shares and send constitutional amendments to referendum |
+| Economic assemblies | Elected by proportional representation for fixed terms, with term limits and publicly funded campaigns | Economic rules: the plan shares (2.6), the basics list, the pay formula, the voucher balance, privacy limits; can send constitutional amendments to referendum |
 | Planning agency | Professional public service; leaders appointed by parliament, confirmed by an assembly, for single fixed terms | Runs the planning software and applies the published rules, with no discretion beyond them |
-| Audit office | Head appointed by a two-thirds vote of parliament; citizen members elected for short terms | Checks the data, the code and the planners (2.9) |
+| Audit office | Head appointed by a two-thirds vote of parliament; citizen members elected for short terms | Checks the data, the code and the planners (2.9); its panels review failing co-ops (2.7) |
 | Courts | Judges appointed by an independent, non-partisan commission | Enforce rights; a constitutional court can strike down any rule or plan; legal help is free for everyone |
 | Local and regional governments | Elected | Run local plans, housing and services (2.6) |
 | Indigenous nations | Their own governments, under treaty | Self-government, and consent over projects on their lands |
@@ -940,8 +943,8 @@ Removing ads lowers the pressure. It doesn't remove people's taste for drama, an
 <!-- @trade | foreign trade agency -->
 ## 2.16 Trade with the rest of the world
 
-- **Inside CC:** no currency, so no exchange-rate swings, no balance-of-payments crises, no petrodollar.
-- **With other countries:** a public trading agency uses money or barter agreements, so vouchers never leave the system and no country builds up claims on another's future labour.
+- **Inside CC:** no currency, so no exchange-rate swings or debt in foreign currency inside the system.
+- **With other countries:** a public trading agency uses money or barter agreements, so vouchers never leave the system and no country builds up claims on another's future labour. Outside trade still has to balance: the agency can't spend foreign currency it hasn't earned, so imports are planned against exports and reserves (2.17). It buys only from suppliers whose labour and environmental standards are independently audited.
 - **Between CC countries:** exchange is simultaneous and reconciled. If Canada needs doctors and Cuba needs wheat, the wheat ships while the doctors serve, both are logged, and the books are settled together. No one owes anyone future work.
 - **Labour and resources are counted separately.** Workers earn vouchers for their hours, never for the fuel or materials they use up, while goods that use more resources or carbon cost more (2.5). Under capitalism, using up more resources often means more sales and more profit.
 - **In the long run:** CC countries can form a voluntary federation that plans and trades together, and grow it until it spans the world, perhaps within this century. Members, including Indigenous nations, keep self-government and the right to leave. The federation coordinates only what nations can't do alone, such as climate, trade and shared research (2.6).
@@ -1000,7 +1003,7 @@ A quick index: each problem from Part 1, CC's answer in one line, and where to r
 | 1.5 | Products built to fail and refill; fast fashion | No profit in repeat sales; durability and repair standards | 3.6 |
 | 1.5 | Advertising and manufactured desire | No commercial advertising | 2.15 |
 | 1.5 | Falling prices treated as a crisis | Cheaper production means more goods or shorter hours, never layoffs or unpayable debts | 2.6 |
-| 1.6 | Billing, insurance, tax filing, compliance theatre | No billing, tax returns or claims departments; live public dashboards replace reports | 5.2 |
+| 1.6 | Billing, insurance, tax filing, compliance theatre | No billing, tax returns or claims departments; live public dashboards replace compliance paperwork | 5.2 |
 | 1.6 | Duplicated design and idle staff | Open designs shared by all; freed time becomes a shorter week | 2.14, 5.2 |
 | 1.6 | Work stretched to bill more hours | Hours checked against output; no contractor markups | 2.9 |
 | 1.7 | Housing speculation, land banking and empty units | No private land market; empty homes allocated first; housing by need | 3.4 |
@@ -1024,7 +1027,7 @@ A quick index: each problem from Part 1, CC's answer in one line, and where to r
 | 1.14 | Profits and fortunes hidden in tax havens | No private fortunes or profits to hide; foreign trade through a public agency | 2.16 |
 | 1.15 | A few firms controlling whole markets; Big Tech gatekeepers | No private firms to merge; open designs; public or co-operative platforms | 2.14, 2.15 |
 | 1.15 | Sellers matching each other's prices, with or without agreement | Prices follow costs and demand; no owner gains from raising them | 2.5 |
-| 1.15 | Small firms competing on thin margins and failing first | Co-ops compete for customers; failing ones are reviewed, not bankrupted, and members keep their basics | 2.3, 2.7 |
+| 1.15 | Small firms competing on thin margins and failing first | Co-ops compete for customers; failing ones are reviewed, not bankrupted, and members keep their basics | 2.7, 2.14 |
 | 1.16 | Shareholder primacy and quarterly short-termism | No shareholders or financial assets; plans judged on long-term needs | 2.6 |
 | 1.16 | Private equity loading companies with debt | No one can buy, borrow against or strip a workplace | 2.8 |
 | 1.17 | Money buying political power, elections and media | No private wealth; publicly funded campaigns; public work records | 3.7 |
@@ -1033,14 +1036,14 @@ A quick index: each problem from Part 1, CC's answer in one line, and where to r
 | 1.19 | Dollar dominance and foreign owners | No currency inside; production owned in common; a public trade agency | 2.16 |
 | 1.20 | GDP counting harm as growth | Plans judged on homes built, waiting lists, health, free time and emissions, all public | 2.6, 2.9 |
 | 1.21 | Harmful products pushed for profit (tobacco, opioids, betting) | No advertising; health costs built into prices; treatment free | 2.15 |
-| 1.21 | Gun makers profiting from fear; organized crime | No arms industry or money to launder; firearm rules set in public | 3.8 |
+| 1.21 | Gun makers profiting from fear | No arms industry selling fear; firearm rules set in public | 3.8 |
 | 1.22 | Clickbait, outrage feeds and paid influence campaigns | No ads or paid reach; public ranking code; published takedowns | 2.15 |
 | 1.23 | Industry-funded trials and for-profit journals | Independent public trials; open journals; funded replication | 2.14 |
 | 1.24 | For-profit colleges, student debt and tuition-chasing schools | Education free and funded equally; open outcomes instead of rankings | 3.5 |
 | 1.25 | Greenwashing; recycling only where it pays | No ads; every green claim linked to audited data; repair and material limits | 2.9, 3.6 |
 | 1.25 | Projects justified by "jobs" alone | Labour counted as a cost; projects judged on what they produce | 5.2 |
 | 1.26 | Gig platforms, airlines and transport run for profit | Transport planned as a public service; workers paid by the hour | 2.3 |
-| 1.26 | Bank fees, payday loans, landlords and rent | No interest or rent; capped advances; housing by need | 2.12, 3.4 |
+| 1.26 | Bank fees, payday loans, landlords and rent | No interest or private rent; capped advances; housing by need | 2.12, 3.4 |
 | 1.26 | Concentrated meatpacking and ultra-processed food | Food processing planned as public infrastructure; no brand margins | 2.6 |
 | 1.26 | Child labour in supply chains | The trade agency buys only from audited sources | 2.16 |
 | 1.26 | Repair locked to dealers; cars that sell their owners' data | Open manuals, parts and diagnostic software; no data for sale | 3.6, 2.9 |
@@ -1063,10 +1066,10 @@ A quick index: each problem from Part 1, CC's answer in one line, and where to r
 
 This may be CC's greatest gift.
 
-- **No more financial anxiety:** no rent, no medical bills, no debt collectors. People sleep better, think more clearly and take creative risks.
+- **No more financial anxiety:** no rent for a standard home, no medical bills, no debt collectors. People sleep better, think more clearly and take creative risks.
 - **No more poverty stigma:** when no one is destitute and income gaps are small, there's little left to look down on.
 - **Service without servitude (1.2):** a $200 dinner reads differently under CC.
-  - **Both sides have already worked.** A voucher is a receipt for work done (2.4), so paying for a meal is an exchange between two people who have each done their share, not one person's claim on another's labour.
+  - **Both sides have already worked.** A voucher is a receipt for work done (2.4). The diner's vouchers are cancelled when spent, and the server is paid for their hours by the system, so the meal isn't one person's claim on another's labour.
   - **The gap is small and earned.** Pay differences are capped at about 4×, and they come only from work. No one dines on rent, dividends or inheritance.
   - **The server's life is as secure as the diner's.** Housing, food, healthcare and their children's education don't depend on tonight's customers.
   - **No tips.** The server is paid by the hour like everyone else, so their income never depends on a customer's mood.
@@ -1101,7 +1104,7 @@ No one can buy five houses to flip. No one profits from keeping units empty: hom
 <!-- @sol-environment | emission budgets, no offsets, chemical safety data, open data, durability, repair, material limits, habitat, land use, green claims, Soviet pollution caveat -->
 ## 3.6 The environment: no free dumping
 
-- **Pollution has a price.** Carbon and scarce materials are counted in every Tier 2 good's voucher price (2.4, 2.5), so polluting goods cost more.
+- **Pollution has a price.** Carbon and scarce materials are counted in every Tier 2 good's voucher price (2.5), so polluting goods cost more.
 - **Physical limits, not offsets.** Assemblies set emission and pollution budgets in tonnes, and the plan has to fit within them. There are no tradable offsets, and the labour of cleaning up is counted in a product's cost.
 - **Safety data first.** Chemicals need safety data before they're used, and the data is published.
 - **Open environmental data.** Emissions and air and water quality, facility by facility, are published live, and the audit office checks the sensors against independent readings.
@@ -1163,7 +1166,7 @@ For the same reasons people do now, minus the fear. Skilled and demanding work e
 <!-- @obj-why-work | free basics, work incentives, Finland basic income, OpenResearch -->
 ## "If the basics are free, why would anyone work at all?"
 
-Because the basics are a floor, not a lifestyle. A standard home, a food allotment and free services are enough to live with dignity, but almost everything people want beyond that (a bigger home, travel, restaurants, hobbies, gadgets) costs vouchers, and vouchers come only from work. The evidence from guaranteed-income experiments points the same way. In Finland's 2017–18 basic income trial, recipients worked slightly *more* than the control group (about six more days of employment over the trial's second year) and reported better wellbeing. The researchers caution that the extra work can't be credited to basic income alone, because Finland tightened its job-search rules at the same time.[[272]](#ref-272) In a large US study, people given $1,000 a month for three years were two percentage points less likely to be employed in the second and third years than a comparison group. Those who worked put in about 1.3 fewer hours a week, and earned income fell about 5%, which the authors call small relative to the support. There were signs that younger recipients drove the drop and that more of them were studying. The study covered lower-income younger adults, so it can't settle how everyone would respond.[[273]](#ref-273) Some people will work less under CC, and that is partly the point: more free time (5.2). If too few people take up a kind of work, its shortage bonus rises automatically, and assemblies can adjust the basics standard or the work week if the numbers stop adding up.
+Because the basics are a floor, not a lifestyle. A standard home, a food allotment and free services are enough to live with dignity, but almost everything people want beyond that (a bigger home, travel, restaurants, hobbies, gadgets) costs vouchers, and apart from fixed allowances for children, retirees and people who can't work, vouchers come only from work. The evidence from guaranteed-income experiments points the same way. In Finland's 2017–18 basic income trial, recipients worked slightly *more* than the control group (about six more days of employment over the trial's second year) and reported better wellbeing. The researchers caution that the extra work can't be credited to basic income alone, because Finland tightened its job-search rules at the same time.[[272]](#ref-272) In a large US study, people given $1,000 a month for three years were two percentage points less likely to be employed in the second and third years than a comparison group. Those who worked put in about 1.3 fewer hours a week, and earned income fell about 5%, which the authors call small relative to the support. There were signs that younger recipients drove the drop and that more of them were studying. The study covered lower-income younger adults, so it can't settle how everyone would respond.[[273]](#ref-273) Some people will work less under CC, and that is partly the point: more free time (5.2). If too few people take up a kind of work, its shortage bonus rises automatically, and assemblies can adjust the basics standard or the work week if the numbers stop adding up.
 
 <!-- @obj-black-markets | black markets, side deals, gaming the rules -->
 ## "People will just find ways around the rules."
@@ -1314,7 +1317,7 @@ The worst use would be to move everyone into planning and administration. That w
 
 - **Ownership:** moving firms and land into public hands gradually, through public investment, buyouts and co-operative conversion, rather than by force.
 - **A lasting mandate:** a change this big needs majority support across several elections, not a single vote.
-- **Outside pressure, above all from the US:** investors leaving, sanctions and covert action. The US has a long record of undermining governments it saw as socialist. The CIA helped overthrow Guatemala's elected government in 1954.[[279]](#ref-279) After Chile elected Salvador Allende in 1970, President Nixon told the CIA, according to its director's notes, to "make the economy scream,"[[280]](#ref-280) and the US funded Allende's opponents and squeezed Chile's credit until the 1973 coup ended his government and Cybersyn with it (2.1). To be fair, the Soviet Union crushed reform governments too, in Hungary in 1956 and Czechoslovakia in 1968.[[281]](#ref-281) This is why CC has to be adopted first by rich, powerful countries, and above all by the US itself: a small country trying it alone would face what Chile faced. Canada's close ties to the US make this especially important to prepare for.
+- **Outside pressure, above all from the US:** investors leaving, sanctions and covert action. The US has a long record of undermining governments it saw as socialist. The CIA helped overthrow Guatemala's elected government in 1954.[[279]](#ref-279) After Chile elected Salvador Allende in 1970, President Nixon told the CIA, according to its director's notes, to "make the economy scream,"[[280]](#ref-280) and the US funded Allende's opponents and squeezed Chile's credit until the 1973 coup ended his government and Cybersyn with it (2.1). To be fair, the Soviet Union crushed reform governments too, in Hungary in 1956 and Czechoslovakia in 1968.[[281]](#ref-281) This is why CC has to be adopted first by rich, powerful countries, ideally several at once and above all the US itself: a small country trying it alone would face what Chile faced. Canada's close ties to the US make this especially important to prepare for.
 - **Protecting minorities:** every rule that decides who gets what (homes, places in queues, jobs, places in education) must respect constitutional rights, so no majority can, for example, give one group worse housing or push it to the back of a queue.
 - **The system has to allow it.** Phase 0 and Phase 1 need laws passed within today's system, and people who hold wealth and power will use it to block them: lobbying, media campaigns, capital flight and, as Chile showed, worse. It has been done before. Canada's medicare, Britain's National Health Service and the US New Deal were won through elections backed by unions, strikes and mass movements, over the resistance of the powerful. CC will need the same: organized majorities that keep winning, not permission.
 - **Those who lose status:** executives, landlords and others who lose wealth and prestige will resist. A fair transition offers them what it offers everyone (security, meaningful work, a respected place) but not continued power over others.
@@ -1329,7 +1332,7 @@ No design is bulletproof before it's tested, and claiming otherwise would be the
 - **Defining need fairly:** how much housing space and what location each household gets, and who decides when needs conflict.
 - **Keeping assemblies independent:** whether elected members can resist being steered by the experts and staff who brief them.
 - **Software risk:** whether the security described in 2.11 can be achieved at a cost society will accept.
-- **A hostile world:** how a CC country trades, defends itself and survives sanctions while its neighbours remain capitalist. This is why CC has the best chance if several of the strong democratic economies adopt it together (5.4).
+- **A hostile world:** how a CC country trades, defends itself and survives sanctions while its neighbours remain capitalist. This is why CC has to start in rich, powerful countries, ideally several together and above all the US (5.4).
 - **Public platforms and politics:** whether publicly run media and social networks can stay free of government influence in practice.
 
 The transition in 5.3 is designed so that each of these is tested in practice before it's relied on, with clear conditions for stopping if the answers come back wrong.
