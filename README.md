@@ -1081,7 +1081,7 @@ This may be CC's greatest gift.
 - **Less scarcity thinking:** people who aren't afraid hoard less and share more.
 - **Children by choice, not by budget (1.4):** a family that has a child gets a home sized for it, and childcare, healthcare and education are free through university. Parental leave is paid in vouchers like any other work, and a parent's basics never depend on keeping a job. The Nordic evidence suggests this alone won't bring fertility back to 2.1, and CC doesn't try to push anyone to have children. The aim is to close the gap between the children people want and the children they have.
 - **Dignified old age:** multi-generational homes without mortgage pressure, community care networks that visit daily, and care homes run without profit-driven understaffing.
-- **Better work:** research on burnout shows that once basic needs are met, autonomy and purpose matter more to people than pay. Cuba's doctors earn very little and have long served with dedication at home and abroad, though critics, including the US government, say the Cuban state keeps most of what other countries pay for their work.[[270]](#ref-270)
+- **Better work:** burnout research finds that people burn out not only from poor reward but from too much work, too little control over it, unfair treatment, a lack of community and work that clashes with their values.[[270]](#ref-270) CC's shorter hours, self-managed workplaces and open, rule-based pay address several of these at once.
 
 <!-- @sol-healthcare | surgeons, no billing -->
 ## 3.3 Healthcare: letting doctors be doctors
@@ -1755,7 +1755,7 @@ Numbers in square brackets in the text link to the source below.
 <!-- @src-part3 -->
 **Part 3: How CC Solves Capitalism's Problems**
 
-270. <a id="ref-270"></a>Cuban medical missions and pay: [Inter-American Dialogue](https://thedialogue.org/analysis/is-the-government-of-cuba-exploiting-medical-workers).
+270. <a id="ref-270"></a>Causes of burnout: Christina Maslach and Michael P. Leiter, ["Understanding the burnout experience: recent research and its implications for psychiatry"](https://pmc.ncbi.nlm.nih.gov/articles/PMC4911781/), *World Psychiatry*, 2016.
 271. <a id="ref-271"></a>The Aral Sea: [EBSCO Research Starters](https://www.ebsco.com/research-starters/politics-and-government/supreme-soviet-declares-aral-sea-disaster-area).
 
 <!-- @src-part4 -->
