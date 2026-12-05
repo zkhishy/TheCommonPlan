@@ -825,7 +825,7 @@ Eligibility checks use privacy-preserving methods: proving "this person qualifie
 
 **Checking the data, not just the code.** Open-source code is only as honest as the data fed into it, so CC checks the physical world: steel delivered must match steel in finished buildings; hours logged must match output; important figures come from several independent sources (sensors, logs, sign-offs, random inspections). Independent fraud-hunting teams are rewarded for finding mismatches.
 
-**A cap on bureaucracy.** Planning and administration are limited to a small, fixed share of the workforce, shown live on a public dashboard. Exceeding the cap triggers an automatic review. CC must not breed a new class of planners.
+**A cap on bureaucracy.** Planning, checking and administration are limited to a small, fixed share of the workforce, shown live on a public dashboard. Every paid hour of that work counts, whoever does it: the planning agency, the audit office, inspectors, fraud teams, review and appeal panels, and the time workers spend verifying each other's hours. Exceeding the cap triggers an automatic review. **Every check has to earn its keep:** each one publishes what it costs in hours and what it catches, and a check that catches little for its cost is cut or replaced by random sampling. CC must not breed a new class of planners, or a new class of box-tickers (1.6).
 
 **Lobbying becomes public persuasion.** Anyone can make a proposal and argue for it, but proposals, arguments and evidence are logged with names attached. There's no money to pay for influence and no official with discretion to sell.
 
