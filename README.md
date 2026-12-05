@@ -687,7 +687,7 @@ What those projects lacked was computing power. A modern phone has more of it th
 
 The apartments themselves are Tier 1: the standard unit is free. Upgrades like marble countertops cost the individual vouchers, and a penthouse or extra space carries an ongoing voucher charge (2.8).
 
-<!-- @vouchers | labour vouchers, decay, cap, gifting, pay multiplier, shortage bonus, training allowance, IP prizes -->
+<!-- @vouchers | labour vouchers, decay, cap, gifting, pay multiplier, shortage bonus, hour budgets, training allowance, IP prizes -->
 ## 2.4 Labour vouchers: a receipt for work done
 
 **A labour voucher is a receipt for work done, not a claim on future labour.** That's the key difference from money:
@@ -711,6 +711,7 @@ The hardest part is unlearning "money = a promise of future work". In CC, a vouc
 **How much you earn:**
 
 - Every hour of verified work earns a **base rate**.
+- **Slower doesn't pay more.** Pay covers the standard week the assemblies set (2.6), and extra hours need approval in advance. Each workplace or project gets an hours budget from the plan's standard times for its work (2.6), and overruns trigger a review. A team that does its planned work in fewer hours, and passes the usual quality checks, keeps the difference as paid time off. Working faster is rewarded with free time, and stretching the work earns nothing, unlike billing by the hour (1.6). Work that is measured by being there rather than by output, such as care, teaching and emergency services, follows the standard week and is reviewed by peers (2.7).
 - A **skill and responsibility multiplier** raises it, set by a public formula from a few measurable factors: years of training, responsibility for life and safety (a surgeon, a pilot, a structural engineer), and physical risk or intensity.
 - A **shortage bonus** applies automatically to jobs with unfilled vacancies, and shrinks as positions fill.
 - Members of co-operatives whose goods are in demand can also earn a **demand bonus** (2.7).
@@ -1005,7 +1006,7 @@ A quick index: each problem from Part 1, CC's answer in one line, and where to r
 | 1.5 | Falling prices treated as a crisis | Cheaper production means more goods or shorter hours, never layoffs or unpayable debts | 2.6 |
 | 1.6 | Billing, insurance, tax filing, compliance theatre | No billing, tax returns or claims departments; live public dashboards replace compliance paperwork | 5.2 |
 | 1.6 | Duplicated design and idle staff | Open designs shared by all; freed time becomes a shorter week | 2.14, 5.2 |
-| 1.6 | Work stretched to bill more hours | Hours checked against output; no contractor markups | 2.9 |
+| 1.6 | Work stretched to bill more hours | Hours budgets; finishing early earns time off; no contractor markups | 2.4, 2.9 |
 | 1.7 | Housing speculation, land banking and empty units | No private land market; empty homes allocated first; housing by need | 3.4 |
 | 1.7 | Artificial scarcity of food and medicine; unprofitable generic drugs | Surplus goes to need; medicines made at cost, with reserves | 2.17 |
 | 1.8 | Information asymmetry, upselling and hidden risks | No commissions, sales targets or ads; prices public; buyers' reviews; drug and device trials published | 2.5, 2.7, 2.14, 2.15 |
