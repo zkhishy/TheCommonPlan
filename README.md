@@ -735,7 +735,7 @@ The gap is real, so a surgeon's decade of training, skill and responsibility is 
 
 One of capitalism's real strengths is that prices carry information: when something is scarce, its price rises, and people adjust. CC keeps that signal and removes the profit.
 
-- Each Tier 2 good starts at a voucher price based on the labour and resources it takes to make, including carbon, land and scarce materials (how best to weigh resources against labour is still an open question, 5.5). Vouchers are issued to match the extras on offer (2.6), so prices can stay at cost.
+- Each Tier 2 good starts at a voucher price based on what it takes to make: the labour, plus the carbon, land and scarce materials it uses up. The resources themselves are never for sale. The plan assigns them to workplaces and projects (2.3, 2.6), and no one can buy land, materials or the right to emit with vouchers. Counting them in the price of what's made from them means an extra that uses up more of the commons, like beef or a power-hungry gadget, costs more than one that doesn't (how best to weigh resources against labour is still an open question, 5.5). Vouchers are issued to match the extras on offer (2.6), so prices can stay at cost.
 - If demand outruns supply, the price rises; if goods pile up, it falls.
 - **Planners read the gap as data.** A good whose voucher price sits well above its cost needs more production; one below cost needs less. No shareholder captures the difference.
 
