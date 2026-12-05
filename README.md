@@ -1149,14 +1149,26 @@ The name says what is meant: *commonwealth* is an old word for the common good, 
 <!-- @obj-planning-failed | USSR, past failures -->
 ## "Central planning has always failed."
 
-The Soviet Union, Maoist China and others produced shortages, black markets and repression. But those systems had three features CC rejects: **one-party rule, secrecy, and planning by hand** with paper forms and slow telegraphs. CC is democratic, transparent and computerized, with constitutional rights and a way to reverse course. Today's largest corporations already plan internal economies bigger than many countries, with software. The real question isn't whether planning can work; it's who the plan serves.
+The Soviet Union, Maoist China and others produced shortages, black markets and repression. Part of that came from **one-party rule and secrecy**, which CC rejects outright. But the deeper failures were economic, and computers alone don't fix them:
+
+- **Losses were always covered.** Firms knew the state would bail them out, so they hoarded labour and materials and had little reason to make what people wanted. Kornai called this the soft budget constraint (2.7).[[265]](#ref-265) In CC, a co-op whose goods don't sell is reviewed in public and can be shrunk, merged or closed, while its members keep their pay as they retrain.
+- **Managers reported their own results.** Judged on targets they could game, they understated what their plants could do and overstated what they made. In CC, the data is public and checked by an audit office independent of the planners (2.9).
+- **Planners couldn't see demand.** Consumer prices were fixed for years, so queues were the only signal. In CC, prices for extras move with demand (2.5).
+
+Today's largest corporations already plan internal economies bigger than many countries, with software. The real question isn't whether planning can work; it's who the plan serves.
 
 It's fair to say CC is untested at national scale, and how to start involves a trade-off. A small first rollout limits the damage if something fails, but it stays tangled up with the money economy around it (people shop outside it, and the prices of its inputs are set elsewhere), so it could fail for reasons that wouldn't apply to a whole economy. A large rollout has a better chance of working as designed, but more is at stake if it doesn't. Either way, the transition (Part 5) sets clear conditions for stopping if it doesn't work.
 
 <!-- @obj-calculation | calculation problem, Hayek, Mises -->
 ## "No computer can plan an economy. Prices carry information no planner has."
 
-This is the most serious objection, raised by economists Ludwig von Mises and Friedrich Hayek. CC's answer is to **keep the information and drop the profit.** Tier 2 goods carry voucher prices that rise and fall with demand (2.5), so the system receives the same signals markets do. Planners use them to decide what to make more or less of, and the yearly plan (2.6) checks that everything adds up before it starts, with reserves for the errors it will still make. Only basics and shared infrastructure are planned directly, and those are exactly the things that are easiest to forecast: how many homes, how much food, how many hospital beds.
+This is the most serious objection, raised by economists Ludwig von Mises and Friedrich Hayek. Mises's point was about **producer goods**: steel, machines, power. Without a market for them, he argued, planners can't tell whether steel is better spent on a bridge or on tractors. CC answers in three parts:
+
+- **Inputs have a cost, even without a price tag.** Input–output tables (2.6) count the hours, energy, materials and carbon that go into every product, including what's in the steel it uses, so every use of steel carries its full cost.
+- **Scarce inputs are rationed in the open.** When steel runs short, projects are ranked publicly by need and urgency (2.3), and the plan shows what each choice costs: if this project goes ahead, that one waits.
+- **Demand still sends signals.** Extras carry voucher prices that move with demand (2.5). A price above cost tells planners to make more, and the input–output tables pass that demand back up the chain to the steel, power and labour it needs.
+
+What this doesn't capture is what Hayek stressed most: the local knowledge a market price pulls together, such as a cheaper substitute one factory has found. CC relies on local planning (2.6) and workplace self-management for that, and the plan carries reserves for the errors it will still make. Whether labour-and-resource accounting can match market prices at scale is an open question (5.5), which is why it is tested before it's relied on (Part 5).
 
 <!-- @obj-incentives | work incentives -->
 ## "Why would anyone work hard?"
