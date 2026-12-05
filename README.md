@@ -1,6 +1,6 @@
 <!-- NAV: each section has a hidden tag of the form "@id | topics" in an HTML comment on the line above it. IDs are stable and survive renumbering. Source blocks are tagged @src-id. List all tags: grep -n 'TAG @' with TAG being the comment opener. Jump to one: grep -n '@id ' FILE. -->
 <!-- @title | title, date -->
-# Beyond Capitalism: The Case for a Cybernetic Commonwealth
+# Beyond Capitalism: The Case for a Cybernetic Commons
 
 **Democratic planning, guaranteed basics, and no way to turn wealth into power**
 
@@ -13,7 +13,7 @@
 
 Capitalism ties survival to a paycheque, turns information gaps and claim denials into profit, rewards waste, and lets money buy political power. Reforms help, but they are pushed back for as long as wealth can fund the pushback.
 
-The **Cybernetic Commonwealth (CC)** is an alternative built on tools that didn't exist the last time planning was tried at scale: real-time data, open-source software and modern computing. Its core ideas are simple:
+The **Cybernetic Commons (CC)** is an alternative built on tools that didn't exist the last time planning was tried at scale: real-time data, open-source software and modern computing. Its core ideas are simple:
 
 - **Basics are free.** Housing, food, healthcare, childcare, education, utilities and transit are guaranteed to everyone.
 - **Work earns labour vouchers**, receipts for work done, which buy everything beyond the basics. Skilled and demanding work earns more, within limits.
@@ -638,14 +638,14 @@ Capitalism doesn't assume people are only selfish; it assumes they respond to in
 ---
 
 <!-- @part2 | CC design -->
-# Part 2: How the Cybernetic Commonwealth Works
+# Part 2: How the Cybernetic Commons Works
 
 <!-- @origins | Cybersyn, OGAS, Beer -->
 ## 2.1 Where the idea comes from
 
 In 1971–73, Chile's government built **Project Cybersyn** under the British cybernetician Stafford Beer: a network of telex machines feeding factory data to an operations room in Santiago. During a 1972 truckers' strike, it helped keep supplies moving.[[259]](#ref-259) It ended with the 1973 military coup, after three years of US efforts to undermine Allende's government (5.4). In the Soviet Union, Viktor Glushkov had already proposed **OGAS**, a nationwide computer network for planning, in the 1960s; it was never built, stalled by infighting among rival Soviet ministries and institutions.[[260]](#ref-260)
 
-What those projects lacked was computing power. A modern phone has more of it than every computer in Chile in 1972 combined. Real-time logistics, supply-chain software and large-scale data analysis now run the world's biggest companies. Amazon and Walmart already plan enormous internal economies without using markets inside the firm.[[261]](#ref-261) **The Cybernetic Commonwealth asks: why not use those tools for everyone, under democratic control, instead of for shareholders?**
+What those projects lacked was computing power. A modern phone has more of it than every computer in Chile in 1972 combined. Real-time logistics, supply-chain software and large-scale data analysis now run the world's biggest companies. Amazon and Walmart already plan enormous internal economies without using markets inside the firm.[[261]](#ref-261) **The Cybernetic Commons asks: why not use those tools for everyone, under democratic control, instead of for shareholders?**
 
 <!-- @principles | core principles -->
 ## 2.2 Core principles
@@ -1139,14 +1139,14 @@ Power doesn't vanish. It shifts to the rules, the code and the data. That's why 
 
 Any serious alternative must answer its strongest critics. Here are the most common objections, and CC's answers.
 
-<!-- @obj-communism | is this communism, socialism, name, commonwealth -->
+<!-- @obj-communism | is this communism, socialism, name, commons -->
 ## "Isn't this just communism?"
 
 CC belongs to the socialist tradition and doesn't hide it. Productive property is shared, no one can live off owning, the economy is planned, and money may eventually be retired (5.3). Distributing the basics by need is an idea communists share, and CC draws on Marx and on socialist economists where they help (2.4–2.6).
 
 But it isn't what most people mean by communism. CC rejects one-party rule, secrecy, assigned jobs and closed borders. It keeps contested elections, independent courts, free speech, independent unions and the right to strike, personal property, free choice of jobs and extras, and the right to leave (2.7–2.10, 2.19). Nor is it communism in Marx's fullest sense, a society without classes or a state: CC keeps a government, and pays people according to their work for everything beyond the basics.
 
-The name says what is meant: *commonwealth* is an old word for the common good, and for a community governed in its name. *Cybernetic* means steering by feedback, as in Chile's Cybersyn (2.1). Judge the design by its rules rather than its label.
+The name says what is meant: a *commons* is something a community holds and runs together for everyone's use, like the village pasture of old or, today, open-source software and Wikipedia. *Cybernetic* means steering by feedback, as in Chile's Cybersyn (2.1). Judge the design by its rules rather than its label.
 
 <!-- @obj-planning-failed | USSR, past failures -->
 ## "Central planning has always failed."
@@ -1364,7 +1364,7 @@ The transition in 5.3 is designed so that each of these is tested in practice be
 
 Capitalism has produced extraordinary wealth, but it ties survival to a paycheque, makes money from what people don't know and from claims it refuses to pay, burns resources on things no one needs, and lets wealth buy the power to protect itself. Reforms help, and they are always under attack.
 
-The Cybernetic Commonwealth keeps what works (price signals, choice, rewards for skill and effort, competition in ideas) and removes what doesn't: the fear, the waste, and the conversion of money into power. It guarantees everyone the basics, pays more for harder and more skilled work within limits, turns productivity gains into free time, and puts the system's decisions in public view under democratic control.
+The Cybernetic Commons keeps what works (price signals, choice, rewards for skill and effort, competition in ideas) and removes what doesn't: the fear, the waste, and the conversion of money into power. It guarantees everyone the basics, pays more for harder and more skilled work within limits, turns productivity gains into free time, and puts the system's decisions in public view under democratic control.
 
 It doesn't ask for a leap of faith. It asks us to start with steps already proven elsewhere, test each new piece openly, and go further only when the evidence says it works. The tools to plan an economy for everyone now exist. The question is whether we'll use them for shareholders or for all of us.
 
@@ -1738,7 +1738,7 @@ Numbers in square brackets in the text link to the source below.
 258. <a id="ref-258"></a>Bo Rothstein and Eric Uslaner, ["All for All: Equality and Social Trust"](https://ces.fas.harvard.edu/publications/000302-all-for-all-equality-and-social-trust), Center for European Studies Working Paper 117; a later version appeared in *World Politics*, 2005.
 
 <!-- @src-part2 -->
-**Part 2: How the Cybernetic Commonwealth Works**
+**Part 2: How the Cybernetic Commons Works**
 
 259. <a id="ref-259"></a>Project Cybersyn: Eden Medina, *Cybernetic Revolutionaries: Technology and Politics in Allende's Chile* (2011); truckers' strike via [Americas Quarterly](https://americasquarterly.org/article/allendes-strange-plan-to-connect-chile-long-before-the-internet/).
 260. <a id="ref-260"></a>OGAS: Benjamin Peters, [*How Not to Network a Nation*](https://www.porchlightbooks.com/products/how-not-to-network-a-nation-benjamin-peters-9780262534666) (MIT Press, 2016).
