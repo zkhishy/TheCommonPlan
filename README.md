@@ -99,7 +99,7 @@ Under capitalism, raising a child is a private expense, close to an investment d
 
 - **A record low there too:** the US fertility rate fell to 1.599 children per woman in 2024, its lowest ever.[[12]](#ref-12)
 - **The cost:** Brookings estimated in 2022 that a middle-income couple would spend about $310,600 raising a child to 17, not counting college and assuming inflation stayed high. Childcare alone averaged $13,128 a year in 2024, up 29% since 2020, and in most states centre care for two children costs more than a typical mortgage payment.[[13]](#ref-13)
-- **No paid leave:** the US is the only one of the OECD's 38 member countries with no national paid leave for new mothers working in the private sector (most federal employees get it). Federal law guarantees other workers only 12 weeks of *unpaid* leave, and only if they are eligible. As of March 2025, 10 states (counting Washington, DC) ran their own paid programmes and four more had passed laws to start one.[[14]](#ref-14)
+- **No paid leave:** the US is the only one of the OECD's 38 member countries with no national paid leave for new mothers working in the private sector (most federal employees get it). Federal law guarantees other workers only 12 weeks of *unpaid* leave, and only if they are eligible. As of March 2025, nine states and Washington, DC, ran their own paid programmes and four more had passed laws to start one.[[14]](#ref-14)
 - **Why people say no:** in Pew Research Center surveys, 47% of Americans under 50 without children said in 2023 that they were unlikely ever to have them, up 10 points since 2018. Most often they simply didn't want children (57%), but 36% named affordability as a major reason.[[15]](#ref-15)
 
 **Why it matters.** At 1.25, each generation is about 40% smaller than the one before, unless immigration fills the gap; in 2024, 42.3% of Canada's newborns already had a mother born abroad.[[9]](#ref-9) Fewer young people means fewer workers supporting more retirees, more strain on healthcare and pensions, and fewer people to do the care work an aging country needs. Capitalism adds a cruel loop: the costs that stop people having children also make the shrinking workforce more expensive to support. This doesn't threaten humanity's survival in the near term: the UN expects the world's population to peak at about 10.3 billion in the mid-2080s.[[16]](#ref-16) But a society that stays far below two children per woman for generations shrinks and ages until it can no longer sustain itself, and most rich countries are now on that path. Several are already further along: in 2024, Italy's rate fell to a record-low 1.18, Japan's to 1.15 and South Korea's to 0.75, the lowest in the world.[[17]](#ref-17)
@@ -211,7 +211,9 @@ Critics sum up the insurance industry's approach to claims in three words: **"de
 - **Deny:** reject claims on technicalities: pre-existing conditions, missed deadlines, exclusions buried in fine print. Most people never appeal. In 2021, insurers on the US HealthCare.gov marketplace denied about 17% of in-network claims, and patients appealed fewer than 1 in 500 of those denials (KFF).[[60]](#ref-60)
 - **Defend:** if you sue, the insurer can outlast you. Individuals can't afford to wait years, so they settle low.
 
-This isn't a few bad actors. Insurers are judged on how much of their premium income they keep, so **every dollar not paid out is profit**. The customer buys a promise; the seller profits by keeping as little of it as possible. Software now speeds this up. A 2024 report by the majority staff of a US Senate subcommittee found that in UnitedHealthcare's Medicare Advantage plans, the share of requests for post-acute care (such as rehab after a hospital stay) that were initially denied rose from 10.9% in 2020 to 22.7% in 2022, while the company was automating its reviews and handing these cases to naviHealth, maker of an algorithm called nH Predict. Its overall denial rate barely changed. UnitedHealthcare says nH Predict did not decide admissions to nursing facilities, and its documents indicate that only human reviewers could issue final denials. Another insurer, CVS, calculated that denying requests for inpatient facilities had saved it more than $660 million in 2018.[[61]](#ref-61) The best-documented case is Allstate's claims strategy, designed with McKinsey in the 1990s, which coached adjusters to offer low settlements and fight claimants who refused them.
+The best-documented case is Allstate's claims strategy, designed with McKinsey in the 1990s, which coached adjusters to offer low settlements and fight claimants who refused them.[[59]](#ref-59)
+
+This isn't a few bad actors. Insurers are judged on how much of their premium income they keep, so **every dollar not paid out is profit**. The customer buys a promise; the seller profits by keeping as little of it as possible. Software now speeds this up. A 2024 report by the majority staff of a US Senate subcommittee found that in UnitedHealthcare's Medicare Advantage plans, the share of requests for post-acute care (such as rehab after a hospital stay) that were initially denied rose from 10.9% in 2020 to 22.7% in 2022, while the company was automating its reviews and handing these cases to naviHealth, maker of an algorithm called nH Predict. Its overall denial rate barely changed. UnitedHealthcare says nH Predict did not decide admissions to nursing facilities, and its documents indicate that only human reviewers could issue final denials. Another insurer, CVS, calculated that denying requests for inpatient facilities had saved it more than $660 million in 2018.[[61]](#ref-61)
 
 **An example close to home: Ontario's Minor Injury Guideline (MIG).** Since 2010, Ontario auto insurers have had to pay no more than **$3,500 in total** for medical and rehab care for injuries classed as "minor": sprains, strains, whiplash, bruises and similar soft-tissue injuries. That $3,500 has to cover physiotherapy, massage, chiropractic care and psychotherapy combined. To escape the cap, you must prove with medical evidence that your injury isn't minor. Outside it, coverage goes up to $65,000.[[62]](#ref-62) Insurers have every incentive to classify injuries as minor, often through medical assessors they choose. Ontario drivers already pay some of the highest premiums in Canada.[[63]](#ref-63)
 
@@ -359,8 +361,8 @@ The deepest problem is a loop: **money buys political influence, influence shape
 
 The US spends around 3% of its GDP on its military.[[131]](#ref-131) Defense contractors profit from conflict, their share prices rise with military budgets, and towns that depend on bases and plants make cuts politically painful. War spending creates jobs in the economist's sense, but it is *destructive consumption*: bombs are built, used and replaced, and nothing lasting is left behind.
 
-- **A record and rising:** world military spending reached about $2.9 trillion in 2025, its 11th straight year of growth, according to the Stockholm International Peace Research Institute (SIPRI).[[132]](#ref-132)
-- **Record sales:** the 100 largest arms companies earned a record $679 billion from weapons in 2024, about half of it ($334 billion) at US firms.[[133]](#ref-133)
+- **A record and rising:** world military spending reached about US$2.9 trillion in 2025, its 11th straight year of growth, according to the Stockholm International Peace Research Institute (SIPRI).[[132]](#ref-132)
+- **Record sales:** the 100 largest arms companies earned a record US$679 billion from weapons in 2024, about half of it (US$334 billion) at US firms.[[133]](#ref-133)
 - **Spending locked in for decades:** the US Government Accountability Office puts the lifetime cost of the F-35 fighter programme at more than $1.7 trillion, most of it for keeping the planes flying.[[134]](#ref-134)
 - **Jobs as a reason to keep selling:** in 2014 Canada agreed to sell about $15 billion of armoured vehicles to Saudi Arabia. It kept the deal going through the Saudi-led war in Yemen, citing the penalties for cancelling and the jobs at the plant in London, Ontario.[[135]](#ref-135)
 
@@ -428,7 +430,7 @@ Science is meant to be how we find out what's true. Profit, together with the me
 
 - **Industry-funded trials.** Drug and device makers often pay for the studies of their own products. A 2017 Cochrane review found that manufacturer-sponsored studies were about 27% more likely to report favourable efficacy results than studies with other funding, a bias that standard quality checks didn't explain.[[157]](#ref-157) Trials with disappointing results are less likely to be published at all.
 - **Hidden conflicts of interest.** In 1998 Andrew Wakefield published a paper in *The Lancet* linking the MMR vaccine to autism; it was later shown to be fraudulent. Investigative reporting revealed that a lawyer preparing a lawsuit against vaccine makers had paid Wakefield hundreds of thousands of pounds, and that Wakefield had applied for a patent on a rival measles vaccine. He disclosed none of this. *The Lancet* retracted the paper in 2010, more than a decade after the vaccine fears it fed had taken hold.[[158]](#ref-158)
-- **Publishing as a business.** A handful of for-profit publishers (Elsevier, Springer Nature, Wiley, Taylor & Francis) dominate academic journals. Researchers write and peer-review the papers for free, often on public money. Universities then pay subscriptions to read them, or authors pay fees to make them free to read; *Nature* charges more than $10,000 per article.[[159]](#ref-159) In 2024 the division of RELX that includes Elsevier reported an adjusted operating margin of about 38% (the division also sells databases and reference tools).[[160]](#ref-160)
+- **Publishing as a business.** A handful of for-profit publishers (Elsevier, Springer Nature, Wiley, Taylor & Francis) dominate academic journals. Researchers write and peer-review the papers for free, often on public money. Universities then pay subscriptions to read them, or authors pay fees to make them free to read; *Nature* charges €9,500 per article.[[159]](#ref-159) In 2024 the division of RELX that includes Elsevier reported an adjusted operating margin of about 38% (the division also sells databases and reference tools).[[160]](#ref-160)
 - **Predatory journals** take authors' fees without doing the quality checks they promise, adding shoddy work to the literature. They can be hard to tell from honest journals short of money.[[161]](#ref-161)
 - **Publish or perish.** Careers and grants hinge on paper counts and journal prestige, and journals favour striking positive results. That rewards p-hacking (running tests until one comes out "significant") and quick, flashy studies over careful ones. In 2015 a team of 270 researchers tried to repeat 100 published psychology studies. Only 36% gave significant results again, and the effects were on average half their original size.[[162]](#ref-162)
 
@@ -547,7 +549,7 @@ The problems above aren't confined to a few bad sectors. Look at almost any indu
 **Utilities sold for profit.** Water and power are natural monopolies: customers can't switch to a rival pipe or wire. When they're run for shareholders, maintenance competes with dividends. England's water companies were sold in 1989 with no debt. By 2022 they owed £60.6 billion, after paying shareholders an estimated £72 billion or more in dividends (adjusted for inflation). The largest, Thames Water, built up more than £14 billion in debt and released at least 72 billion litres of sewage into the River Thames between 2020 and late 2023.[[221]](#ref-221) In California, an ageing PG&E power line started the 2018 Camp Fire, which killed 85 people. A grand jury found the company had ignored repeated warnings about its equipment, and in 2020 PG&E pleaded guilty to 84 counts of involuntary manslaughter; no executive went to jail.[[222]](#ref-222) Texas runs its own grid as a competitive market, and its power plants weren't required to prepare for extreme cold. When a winter storm hit in February 2021, almost 70% of customers on the state grid lost power at some point, and the state counted 246 deaths.[[223]](#ref-223)
 
 <!-- @ind-indigenous | Indigenous land, Grassy Narrows mercury, Reed Paper, Coastal GasLink, Wet'suwet'en -->
-**Indigenous land and resources.** Much of Canada's resource wealth comes from Indigenous territory, while the damage often stays there. In the 1960s and early '70s, Reed Paper's chemical plant in Dryden dumped about 9,000 kilograms of mercury into the English-Wabigoon River upstream of Grassy Narrows First Nation. People who ate the fish were poisoned, the effects pass from mother to child, and the community is still fighting for full compensation and care.[[224]](#ref-224) In northern BC, the Coastal GasLink gas pipeline was built through Wet'suwet'en territory over the opposition of the nation's hereditary chiefs, with RCMP arrests at blockades between 2019 and 2021. The pattern is the one in 1.26's climate entry: the profit leaves, and the cost stays with the people who live there.
+**Indigenous land and resources.** Much of Canada's resource wealth comes from Indigenous territory, while the damage often stays there. In the 1960s and early '70s, Reed Paper's chemical plant in Dryden dumped about 9,000 kilograms of mercury into the English-Wabigoon River upstream of Grassy Narrows First Nation. People who ate the fish were poisoned, the effects pass from mother to child, and the community is still fighting for full compensation and care.[[224]](#ref-224) In northern BC, the Coastal GasLink gas pipeline was built through Wet'suwet'en territory over the opposition of the nation's hereditary chiefs, with RCMP arrests at blockades between 2019 and 2021. The pattern is the one in the climate entry above: the profit leaves, and the cost stays with the people who live there.
 
 <!-- @ind-mining | boom-bust, cyanide, conflict minerals -->
 **Mining.** Mining follows boom-and-bust price cycles, leaving ghost towns and polluted land behind. Gold mining uses cyanide, and diamonds and other minerals have financed wars.
@@ -588,7 +590,7 @@ The problems above aren't confined to a few bad sectors. Look at almost any indu
 <!-- @ind-status | cosmetics, fashion, Rana Plaza, luxury, advertising, influencers -->
 **Selling status and insecurity.**
 - *Cosmetics* sell insecurity, in products designed to run out fast and wrapped in single-use plastic.
-- *Fashion* runs on constant new "seasons". Garment workers in Bangladesh earn a minimum of about $114 a month, and the 2013 Rana Plaza factory collapse killed more than 1,100 people.[[246]](#ref-246)
+- *Fashion* runs on constant new "seasons". Garment workers in Bangladesh earn a minimum of about US$114 a month, and the 2013 Rana Plaza factory collapse killed more than 1,100 people.[[246]](#ref-246)
 - *Luxury goods* are valuable *because* they're expensive; price is the point.
 - *Advertising and PR* manufacture demand and "greenwash" corporate harm.
 - *Influencers* sell "limited drops" that manufacture scarcity, while burning out chasing the algorithm.
@@ -695,7 +697,7 @@ The apartments themselves are Tier 1: the standard unit is free. Upgrades like m
 | | Money | Labour voucher |
 |---|---|---|
 | What it represents | A claim on other people's future labour | A receipt for labour already done |
-| When it's created | Before the work: a loan creates money against labour not yet done | After the work is done and verified, or as a public allowance (2.18–2.19); never lent into existence |
+| When it's created | Before the work: a loan creates money against labour not yet done | After the work is done and verified, or as a public allowance (2.18–2.19); never lent into existence, except capped advances (2.12) |
 | What it says to the waiter | "I have claims on your labour because I have claims on other people's labour" | "I've already done my share of work; this is the receipt" |
 
 The hardest part is unlearning "money = a promise of future work". In CC, a voucher earned by working is strictly a receipt for past work.
@@ -822,7 +824,7 @@ Removing money doesn't remove power. Whoever controls the code, the data or the 
 
 Eligibility checks use privacy-preserving methods: proving "this person qualifies" or "this balance is enough" without revealing the details.
 
-**Personal data is never for sale (1.8).** With no advertisers, lenders or investors to sell to, there's no market for it, and selling or buying personal data is banned outright, including by the state. The system keeps only what it needs: a purchase cancels the voucher and feeds anonymous district totals, and records of transfers between people are deleted after a short period. Personal files and messages are end-to-end encrypted, with the keys held only on their owners' devices, so not even system staff can read them (1.8). Any access to an individual's records needs a court order, is logged, and is shown to that person. Published statistics are released only in forms that can't be traced back to individuals, and the audit office tests them by trying to re-identify people. **The same privacy rules apply to everyone.** Whatever assemblies decide is visible about one person is equally visible about every other, officials and planners included, so no one can see more than they can be seen.
+**Personal data is never for sale (1.8).** With no advertisers, lenders or investors to sell to, there's no market for it, and selling or buying personal data is banned outright, including by the state. The system keeps only what it needs: a purchase cancels the voucher and feeds anonymous district totals, and records of transfers between people are kept only as long as the checks for coercion and resale (2.4, 2.8) need them, then deleted; after that, only any flags raised remain. Personal files and messages are end-to-end encrypted, with the keys held only on their owners' devices, so not even system staff can read them (1.8). Any access to an individual's records needs a court order, is logged, and is shown to that person. Published statistics are released only in forms that can't be traced back to individuals, and the audit office tests them by trying to re-identify people. **The same privacy rules apply to everyone.** Whatever assemblies decide is visible about one person is equally visible about every other, officials and planners included, so no one can see more than they can be seen.
 
 **Checking the data, not just the code.** Open-source code is only as honest as the data fed into it, so CC checks the physical world: steel delivered must match steel in finished buildings; hours logged must match output; important figures come from several independent sources (sensors, logs, sign-offs, random inspections). Independent fraud-hunting teams are rewarded for finding mismatches.
 
@@ -942,13 +944,14 @@ Public funding can still follow fashion or politics: grant committees can favour
 
 Removing ads lowers the pressure. It doesn't remove people's taste for drama, and public broadcasters sometimes chase ratings too. CC can't make people immune to outrage, but it can stop anyone from profiting by manufacturing it.
 
-<!-- @trade | foreign trade agency -->
-## 2.16 Trade with the rest of the world
+<!-- @trade | foreign trade agency, defence -->
+## 2.16 Trade and defence with the rest of the world
 
 - **Inside CC:** no currency, so no exchange-rate swings or debt in foreign currency inside the system.
 - **With other countries:** a public trading agency uses money or barter agreements, so vouchers never leave the system and no country builds up claims on another's future labour. Outside trade still has to balance: the agency can't spend foreign currency it hasn't earned, so imports are planned against exports and reserves (2.17). It buys only from suppliers whose labour and environmental standards are independently audited.
 - **Between CC countries:** exchange is simultaneous and reconciled. If Canada needs doctors and Cuba needs wheat, the wheat ships while the doctors serve, both are logged, and the books are settled together. No one owes anyone future work.
 - **Labour and resources are counted separately.** Workers earn vouchers for their hours, never for the fuel or materials they use up, while goods that use more resources or carbon cost more (2.5). Under capitalism, using up more resources often means more sales and more profit.
+- **Defence:** a defensive military under civilian control, its share of resources shown publicly. No arms industry profits from war, and no weapons are sold abroad.
 - **In the long run:** CC countries can form a voluntary federation that plans and trades together, and grow it until it spans the world, perhaps within this century. Members, including Indigenous nations, keep self-government and the right to leave. The federation coordinates only what nations can't do alone, such as climate, trade and shared research (2.6).
 
 <!-- @shortages | rationing, priority, queues -->
@@ -964,11 +967,10 @@ When oil runs short, CC responds in the open:
 
 Compare the 2022 diesel shortage, when soaring prices rationed fuel by ability to pay, squeezing small truckers and farmers while large buyers kept going.
 
-<!-- @inclusion | inclusion, defense, rollback -->
+<!-- @inclusion | inclusion, rollback -->
 ## 2.18 Everyone included, and a way back
 
 - **People who can't work** receive all the basics plus a voucher allowance for extras. Contribution never affects anyone's place in an essential queue.
-- **Defense:** a defensive military under civilian control, its share of resources shown publicly. No arms industry profits from war, and no weapons are sold abroad.
 - **A rollback mechanism:** the constitution includes a democratic way to pause, adjust or reverse the system, through the amendment process (2.10). CC has to keep earning its support.
 
 <!-- @life-borders | children's allowance, carers, retirement, university admission, newcomers, visitors, right to leave, brain drain -->
@@ -1009,7 +1011,7 @@ A quick index: each problem from Part 1, CC's answer in one line, and where to r
 | 1.6 | Duplicated design and idle staff | Open designs shared by all; freed time becomes a shorter week | 2.14, 5.2 |
 | 1.6 | Work stretched to bill more hours | Hours budgets; finishing early earns time off; no contractor markups | 2.4, 2.9 |
 | 1.7 | Housing speculation, land banking and empty units | No private land market; empty homes allocated first; housing by need | 3.4 |
-| 1.7 | Artificial scarcity of food and medicine; unprofitable generic drugs | Surplus goes to need; medicines made at cost, with reserves | 2.17 |
+| 1.7 | Artificial scarcity of food and medicine; unprofitable generic drugs | Surplus goes to need; medicines made at cost, with reserves | 2.6, 2.17 |
 | 1.8 | Information asymmetry, upselling and hidden risks | No commissions, sales targets or ads; prices public; buyers' reviews; drug and device trials published | 2.5, 2.7, 2.14, 2.15 |
 | 1.8 | Shrinkflation, junk fees and gouging | Public per-unit prices based on cost; shortages handled by priority, not price | 2.5, 2.17 |
 | 1.8 | Financial data sold; governments reaching into the cloud | No data market; end-to-end encryption; access only by court order, logged | 2.9 |
@@ -1048,7 +1050,7 @@ A quick index: each problem from Part 1, CC's answer in one line, and where to r
 | 1.26 | Bank fees, payday loans, landlords and rent | No interest or private rent; capped advances; housing by need | 2.12, 3.4 |
 | 1.26 | Concentrated meatpacking and ultra-processed food | A food allotment as a basic; ultra-processed foods priced with their health costs; no brand margins | 2.3, 2.15 |
 | 1.26 | Child labour in supply chains | The trade agency buys only from audited sources | 2.16 |
-| 1.26 | Repair locked to dealers; cars that sell their owners' data | Open manuals, parts and diagnostic software; no data for sale | 3.6, 2.9 |
+| 1.26 | Repair locked to dealers; cars that sell their owners' data | Open manuals, parts and diagnostic software; no data for sale | 2.9, 3.6 |
 | 1.26 | AI and data centres in a race for market share | Computing built as shared infrastructure, sized to need; its energy and water counted in the plan like any other input | 2.3, 2.6 |
 | 1.26 | Energy, water and utilities run for profit | Public infrastructure; maintenance first, no dividends; clean water a basic | 2.3, 2.17 |
 | 1.26 | Pollution, offsets, chemicals and lost wildlife | Physical emission budgets; safety data before use; habitat protected | 3.6 |
@@ -1063,7 +1065,7 @@ A quick index: each problem from Part 1, CC's answer in one line, and where to r
 | 1.27 | Status anxiety and poverty stigma | Small, capped gaps; no one is poor | 2.4, 3.2 |
 | 1.27 | Resentment, lost legitimacy and crime | Guaranteed basics; small, earned gaps; rules made in public | 2.10, 3.2, 3.8 |
 
-<!-- @financial-fear | security, stigma, service without servitude, $200 dinner, old age, Cuba doctors -->
+<!-- @financial-fear | security, stigma, service without servitude, $200 dinner, old age, burnout -->
 ## 3.2 Freedom from financial fear
 
 This may be CC's greatest gift.
@@ -1140,7 +1142,7 @@ Power doesn't vanish. It shifts to the rules, the code and the data. That's why 
 Any serious alternative must answer its strongest critics. Here are the most common objections, and CC's answers.
 
 <!-- @obj-communism | is this communism, socialism, name, commons -->
-## "Isn't this just communism?"
+## 4.1 "Isn't this just communism?"
 
 CC belongs to the socialist tradition and doesn't hide it. Productive property is shared, no one can live off owning, the economy is planned, and money may eventually be retired (5.3). Distributing the basics by need is an idea communists share, and CC draws on Marx and on socialist economists where they help (2.4–2.6).
 
@@ -1149,7 +1151,7 @@ But it isn't what most people mean by communism. CC rejects one-party rule, secr
 The name says what is meant: a *commons* is something a community holds and runs together for everyone's use, like the village pasture of old or, today, open-source software and Wikipedia. *Cybernetic* means steering by feedback, as in Chile's Cybersyn (2.1). Judge the design by its rules rather than its label.
 
 <!-- @obj-planning-failed | USSR, past failures -->
-## "Central planning has always failed."
+## 4.2 "Central planning has always failed."
 
 The Soviet Union, Maoist China and others produced shortages, black markets and repression. Part of that came from **one-party rule and secrecy**, which CC rejects outright. But the deeper failures were economic, and computers alone don't fix them:
 
@@ -1162,7 +1164,7 @@ Today's largest corporations already plan internal economies bigger than many co
 It's fair to say CC is untested at national scale, and how to start involves a trade-off. A small first rollout limits the damage if something fails, but it stays tangled up with the money economy around it (people shop outside it, and the prices of its inputs are set elsewhere), so it could fail for reasons that wouldn't apply to a whole economy. A large rollout has a better chance of working as designed, but more is at stake if it doesn't. Either way, the transition (Part 5) sets clear conditions for stopping if it doesn't work.
 
 <!-- @obj-calculation | calculation problem, Hayek, Mises -->
-## "No computer can plan an economy. Prices carry information no planner has."
+## 4.3 "No computer can plan an economy. Prices carry information no planner has."
 
 This is the most serious objection, raised by economists Ludwig von Mises and Friedrich Hayek. Mises's point was about **producer goods**: steel, machines, power. Without a market for them, he argued, planners can't tell whether steel is better spent on a bridge or on tractors. CC answers in three parts:
 
@@ -1173,57 +1175,57 @@ This is the most serious objection, raised by economists Ludwig von Mises and Fr
 What this doesn't capture is what Hayek stressed most: the local knowledge a market price pulls together, such as a cheaper substitute one factory has found. CC relies on local planning (2.6) and workplace self-management for that, and the plan carries reserves for the errors it will still make. Whether labour-and-resource accounting can match market prices at scale is an open question (5.5), which is why it is tested before it's relied on (Part 5).
 
 <!-- @obj-incentives | work incentives -->
-## "Why would anyone work hard?"
+## 4.4 "Why would anyone work hard?"
 
 For the same reasons people do now, minus the fear. Skilled and demanding work earns more vouchers, up to about four times the base, and those vouchers buy real rewards: a bigger home, travel, better equipment. Shortage bonuses draw people to the jobs that need them most. Hard jobs come with shorter hours. Beyond that, most people want to be useful, respected and good at something. Doctors, teachers, open-source programmers and Wikipedia editors show it every day.
 
 <!-- @obj-why-work | free basics, work incentives, Finland basic income, OpenResearch -->
-## "If the basics are free, why would anyone work at all?"
+## 4.5 "If the basics are free, why would anyone work at all?"
 
-Because the basics are a floor, not a lifestyle. A standard home, a food allotment and free services are enough to live with dignity, but almost everything people want beyond that (a bigger home, travel, restaurants, hobbies, gadgets) costs vouchers, and apart from fixed allowances for children, retirees and people who can't work, vouchers come only from work. The evidence from guaranteed-income experiments points the same way. In Finland's 2017–18 basic income trial, recipients worked slightly *more* than the control group (about six more days of employment over the trial's second year) and reported better wellbeing. The researchers caution that the extra work can't be credited to basic income alone, because Finland tightened its job-search rules at the same time.[[272]](#ref-272) In a large US study, people given $1,000 a month for three years were two percentage points less likely to be employed in the second and third years than a comparison group. Those who worked put in about 1.3 fewer hours a week, and earned income fell about 5%, which the authors call small relative to the support. There were signs that younger recipients drove the drop and that more of them were studying. The study covered lower-income younger adults, so it can't settle how everyone would respond.[[273]](#ref-273) Some people will work less under CC, and that is partly the point: more free time (5.2). If too few people take up a kind of work, its shortage bonus rises automatically, and assemblies can adjust the basics standard or the work week if the numbers stop adding up.
+Because the basics are a floor, not a lifestyle. A standard home, a food allotment and free services are enough to live with dignity, but almost everything people want beyond that (a bigger home, travel, restaurants, hobbies, gadgets) costs vouchers, and apart from fixed allowances for children, retirees, people who can't work and students in training, and prizes for inventors and artists, vouchers come only from work. The evidence from guaranteed-income experiments points the same way. In Finland's 2017–18 basic income trial, recipients worked slightly *more* than the control group (about six more days of employment over the trial's second year) and reported better wellbeing. The researchers caution that the extra work can't be credited to basic income alone, because Finland tightened its job-search rules at the same time.[[272]](#ref-272) In a large US study, people given $1,000 a month for three years were two percentage points less likely to be employed in the second and third years than a comparison group. Those who worked put in about 1.3 fewer hours a week, and earned income fell about 5%, which the authors call small relative to the support. There were signs that younger recipients drove the drop and that more of them were studying. The study covered lower-income younger adults, so it can't settle how everyone would respond.[[273]](#ref-273) Some people will work less under CC, and that is partly the point: more free time (5.2). If too few people take up a kind of work, its shortage bonus rises automatically, and assemblies can adjust the basics standard or the work week if the numbers stop adding up.
 
 <!-- @obj-black-markets | black markets, side deals, gaming the rules -->
-## "People will just find ways around the rules."
+## 4.6 "People will just find ways around the rules."
 
 Some will, as they do under every system. CC's defences are layered. Free basics remove the desperation that drives most black markets. Extras are sold openly at fair prices, so there's little reason to go underground. Nothing that brings power (land, firms, media, influence) can be bought at any price, so there's nothing big to scheme for. And the audit office checks the physical world against the records: steel delivered against steel used, hours logged against output (2.9). Small side deals will survive; large fortunes can't be built from them (2.8).
 
 <!-- @obj-brain-drain | emigration, brain drain, right to leave -->
-## "Talented people will leave for higher pay elsewhere."
+## 4.7 "Talented people will leave for higher pay elsewhere."
 
 Some will, and CC lets them, because the right to leave is constitutional. In place of a bigger paycheque it offers no student debt, free basics for the whole family, shorter hours and security, and because training is free and paid, it can train enough people to make up the loss (2.19).
 
 <!-- @obj-majority | tyranny of the majority, minority rights -->
-## "A majority could vote away a minority's rights."
+## 4.8 "A majority could vote away a minority's rights."
 
 Not without passing a constitutional amendment, which takes a supermajority in parliament and a referendum, and the courts can strike down any rule or plan that violates rights (2.10). The basics floor itself can only be cut the same way. These are the same protections the best democracies use today; CC adds a ban on paid campaigns and a public work record for every official, so no faction can buy its way into power or hide what it does once there.
 
 <!-- @obj-innovation | innovation -->
-## "Without competition, innovation will stall."
+## 4.9 "Without competition, innovation will stall."
 
 CC keeps competition where it drives progress: competing public research teams, prizes for ideas that get adopted, and co-operatives competing for customers. What it removes is the waste: patents that lock up discoveries, a hundred companies each re-inventing the same part, and research steered toward what's profitable rather than what's needed (chronic treatments over cures, new antibiotics left undeveloped).
 
 <!-- @obj-surveillance | privacy -->
-## "This means total surveillance."
+## 4.10 "This means total surveillance."
 
 No. CC's rule is **transparency for institutions, privacy for people.** The system's allocations, decisions and code are public. Your purchases, balance and household are not, and the system doesn't collect what it doesn't need. Because extras are simply priced, no one monitors whether you "really need" a second TV. Compare this with today, when your bank, card network, phone and apps already collect and trade far more about you than CC ever would (1.8).
 
 <!-- @obj-elite | new elite, nomenklatura -->
-## "The planners will become the new elite."
+## 4.11 "The planners will become the new elite."
 
 This is the right worry, and CC is built around it. Planners can't accumulate wealth. Decisions are public and signed. Elected assemblies with term limits and public work records, not career officials, set the rules. An independent audit office checks the data and the code. The planning workforce is capped and tracked on a public dashboard. And a constitutional rollback mechanism means the public can always change course.
 
 <!-- @obj-human-nature | greed, envy -->
-## "Human nature is greedy and envious."
+## 4.12 "Human nature is greedy and envious."
 
 Humans are capable of greed, but also of cooperation, generosity and fairness, and systems shape which comes out. Capitalism rewards the first and penalizes the second. CC doesn't need saints: it pays more for harder work, keeps choice and some competition, and guards against abuse with transparency and audits. It simply removes the extremes: no one is desperate, and no one can buy power.
 
 <!-- @obj-reform | reform capitalism, social democracy -->
-## "Why not just reform capitalism?"
+## 4.13 "Why not just reform capitalism?"
 
 We should, and Part 5 starts there. Public healthcare, public auto insurance and strong mortgage rules show reform works. But reforms are constantly eroded, because wealth funds the pushback (1.17). Every gain has to be defended forever against people with far more resources. CC is the point where the gains stop being temporary.
 
 <!-- @keeps-from-markets | what capitalism does well -->
-## What CC keeps from markets
+## 4.14 What CC keeps from markets
 
 | What markets get right | How CC keeps it |
 |---|---|
@@ -1302,11 +1304,11 @@ The worst use would be to move everyone into planning and administration. That w
 <!-- @phase1 | guaranteed basics, first CC rollout, rollout scope -->
 ### Phase 1: Guaranteed basics (about years 1–5)
 
-- **Universal basic services:** healthcare, food security and transit guaranteed to everyone, and a home for everyone who has none, starting at once with vacant units and conversions. Better homes for everyone else follow the build-out (5.2), from a public waiting list ranked by need.
+- **Universal basic services:** healthcare, food security, childcare, education, basic utilities and transit guaranteed to everyone, and a home for everyone who has none, starting at once with vacant units and conversions. Better homes for everyone else follow the build-out (5.2), from a public waiting list ranked by need.
 - **A bridge for workers:** paid retraining for people in shrinking sectors, aimed at real shortages, plus a job guarantee in public works for anyone who wants one.
 - **A shorter working week**, toward about 36 hours, only where the gain is real: in workplaces where trials show output holds with shorter hours, and as the paperwork Phase 0 removes (healthcare billing, insurance claims, tax filing) frees labour. Cuts that need more freed labour follow as jobs that exist only because of money disappear (5.2).
 - **Institutions before the rollout:** adopt the constitution (2.10) and set up the economic assemblies, the planning agency and the audit office. Before the rollout begins, the assemblies set a first pay formula and basics list.
-- **The first CC rollout:** a voucher system runs alongside money. How far it reaches (a city, a region, a few sectors or the entire economy) is left open, as a choice for voters and assemblies. A wider rollout depends less on the money economy around it; a narrower one limits the damage if something fails. Either way, it's fully open source, with public dashboards and independent evaluation.
+- **The first CC rollout:** a voucher system runs alongside money. How far it reaches (a city, a region, a few sectors or the entire economy) is left open, as a choice for voters and assemblies; what matters most is that several countries adopt CC together (5.4). A wider rollout depends less on the money economy around it; a narrower one limits the damage if something fails. Either way, it's fully open source, with public dashboards and independent evaluation.
 - **Natural monopolies in public hands:** power grids, rail, water.
 
 **Move on when** the rollout runs for several years without major fraud or shortages, keeps public support, passes independent security audits, keeps its voucher books balanced without runaway prices (2.6), and keeps its planning staff under the cap. **Stop and rethink if** shortages or queues are worse than before, the system is widely gamed, or people leave it in large numbers.
@@ -1337,7 +1339,7 @@ The worst use would be to move everyone into planning and administration. That w
   - **Your own home stays yours to live in.** Owner-occupiers keep their home for life, on the same secure terms as 2.8. When they sell or leave, the public housing agency can buy it at fair value.
   - **Pensions and savings are honoured** in money while money exists. At conversion they become voucher pensions and balances, within the same cap, on top of free basics for life (2.19), so retirement stays secure.
 - **A lasting mandate:** a change this big needs majority support across several elections, not a single vote.
-- **Outside pressure, above all from the US:** investors leaving, sanctions and covert action. The US has a long record of undermining governments it saw as socialist. The CIA helped overthrow Guatemala's elected government in 1954.[[282]](#ref-282) After Chile elected Salvador Allende in 1970, President Nixon told the CIA, according to its director's notes, to "make the economy scream,"[[283]](#ref-283) and the US funded Allende's opponents and squeezed Chile's credit until the 1973 coup ended his government and Cybersyn with it (2.1). To be fair, the Soviet Union crushed reform governments too, in Hungary in 1956 and Czechoslovakia in 1968.[[284]](#ref-284) This is why CC has to be adopted by several rich, powerful countries at once, starting with Canada, the UK and the US: a small country trying it alone would face what Chile faced.
+- **Outside pressure, above all from the US:** investors leaving, sanctions and covert action. The US has a long record of undermining governments it saw as socialist. The CIA helped overthrow Guatemala's elected government in 1954.[[282]](#ref-282) After Chile elected Salvador Allende in 1970, President Nixon told the CIA, according to its director's notes, to "make the economy scream,"[[283]](#ref-283) and the US funded Allende's opponents and squeezed Chile's credit until the 1973 coup ended his government and Cybersyn with it (2.1). To be fair, the Soviet Union crushed reform governments too, in Hungary in 1956 and Czechoslovakia in 1968.[[284]](#ref-284) This is why CC has to be adopted by several rich, powerful countries at once, starting with Canada, the UK and the US: a small country trying it alone would face what Chile faced. What matters most is that these countries adopt it together; how far each one's first rollout reaches, and how long the full rollout takes, matter far less (5.3).
 - **Protecting minorities:** every rule that decides who gets what (homes, places in queues, jobs, places in education) must respect constitutional rights, so no majority can, for example, give one group worse housing or push it to the back of a queue.
 - **The system has to allow it.** Phase 0 and Phase 1 need laws passed within today's system, and people who hold wealth and power will use it to block them: lobbying, media campaigns, capital flight and, as Chile showed, worse. It has been done before. Canada's medicare, Britain's National Health Service and the US New Deal were won through elections backed by unions, strikes and mass movements, over the resistance of the powerful. CC will need the same: organized majorities that keep winning, not permission.
 - **Those who lose status:** executives, landlords and others who lose wealth and prestige will resist. A fair transition offers them what it offers everyone (security, meaningful work, a respected place) but not continued power over others.
