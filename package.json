@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "node build.ts && tsc -p site",
+    "start": "npm run build && python3 -m http.server 8000 --bind 127.0.0.1 -d dist",
     "typecheck": "tsc --noEmit && tsc --noEmit -p site"
   },
   "dependencies": {
