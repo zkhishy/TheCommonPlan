@@ -856,7 +856,7 @@ Corruption doesn't vanish under CC, but it changes form. **It moves from hidden 
 | Body | Chosen how | What it does |
 |---|---|---|
 | Parliament | Elected by rating ballot (below) for fixed terms, with term limits and publicly provided campaigns | General laws, criminal law, foreign affairs and defence; approves the plan framework with the assemblies; can propose constitutional amendments |
-| Economic assemblies | Elected by rating ballot (below) for fixed terms, with term limits and publicly provided campaigns | Economic rules: the plan shares (2.6), the basics list, the pay formula, the voucher balance and cap, privacy limits; can propose constitutional amendments |
+| Economic assemblies | Elected by rating ballot (below) for fixed terms, with term limits and publicly provided campaigns | Economic rules: the plan shares and the standard work week (2.6), within the plan framework they approve with parliament; the basics list, the pay formula, the voucher balance and cap, privacy limits; can propose constitutional amendments |
 | Planning agency | Professional public service; leaders appointed by parliament, confirmed by a majority in the economic assemblies, for single fixed terms | Runs the planning software and applies the published rules, with no discretion beyond them |
 | Audit office | Head appointed by a two-thirds vote of parliament; citizen members elected by rating ballot for short terms | Checks the data, the code and the planners (2.9); its panels review failing co-ops (2.7) |
 | Courts | Judges appointed by an independent, non-partisan commission | Enforce rights; a constitutional court can strike down any rule or plan; legal help is free for everyone |
@@ -1274,7 +1274,7 @@ We should, and Part 5 starts there. Public healthcare, public auto insurance and
 | Choice: you don't need a vote to buy a blue shirt | Free choice of extras with your vouchers; constitutional consumer freedom |
 | Experimentation: many independent bets | Competing research teams, prizes and co-operatives |
 | Rewards for effort and skill | Skill multiplier and shortage bonus, capped |
-| No single owner controls everything | Regional systems, independent audit, elected assemblies with public work records, constitutional rights |
+| No single owner controls everything | Regional systems, independent audit, an elected parliament and assemblies with public work records, constitutional rights |
 
 ---
 
@@ -1356,7 +1356,7 @@ The worst use would be to move everyone into planning and administration. That w
 - **Universal basic services:** healthcare, food security, childcare, education, basic utilities, transit and disaster rebuilding guaranteed to every resident, and a home for every resident who has none, starting at once with vacant units and conversions. Better homes for everyone else follow the build-out (5.2), from a public waiting list ranked by need.
 - **A bridge for workers:** paid retraining for people in shrinking sectors, aimed at real shortages, plus a job guarantee in public works for anyone who wants one.
 - **A shorter working week**, only where the gain is real: in workplaces where trials show output holds with shorter hours, and as the paperwork Phase 0 removes (healthcare billing, insurance claims, tax filing) frees labour. Cuts that need more freed labour follow as jobs that exist only because of money disappear (5.2).
-- **Institutions before the rollout:** adopt the constitution (2.10) and set up the economic assemblies, the planning agency and the audit office. Before the rollout begins, the assemblies set a first pay formula and basics list.
+- **Institutions before the rollout:** adopt the constitution (2.10), elect parliament under its rules, and set up the economic assemblies, the planning agency and the audit office. Before the rollout begins, the assemblies set a first pay formula and basics list.
 - **The first CC rollout:** a voucher system runs alongside money. How far it reaches (a city, a region, a few sectors or the entire economy) is left open, as a choice for voters and assemblies; what matters most is that several countries adopt CC together (5.4). A wider rollout depends less on the money economy around it; a narrower one limits the damage if something fails. Either way, it's fully open source, with public dashboards and independent evaluation.
 - **Natural monopolies in public hands:** power grids, rail, water.
 
