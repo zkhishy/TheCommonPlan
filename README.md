@@ -1157,6 +1157,7 @@ Power doesn't vanish. It shifts to the rules, the code and the data. That's why 
 - **Resentment (1.27):** guaranteed basics remove material desperation, and small, earned gaps with no unearned fortunes leave less to resent. Because everyone uses the same basics, with no means test, they may also build trust: some research finds universal services do this better than aid targeted at the poor.[[258]](#ref-258) Rules made in public by elected assemblies give people a way to change what they think is unfair. None of this ends anger or vandalism: people will still clash with institutions, and CC has to earn its legitimacy like any other system.
 - **War:** no arms industry profits from conflict, no resource grabs for shareholders, and no hiding military spending: every hour of labour diverted to weapons is visible to everyone.
 - **Prisons:** prisons and detention centres are public only. No one is paid per inmate or per bed, or profits from prisoners' phone calls and purchases, so no one has a reason to fill them (1.21, 1.26). And since much of today's crime is committed for money, the crimes that shrink under CC (above) shrink the prison population with them.
+- **Fines and bail:** fines are set in days of the offender's earnings, so they weigh the same on everyone, and they're paid from the offender's balance, a share of future earnings, or community work. They never touch anyone's basics, and the vouchers are cancelled, so no police force or city can budget on fines (1.26). There is no bail: people charged with a crime are released until trial, with conditions where needed, unless a judge finds at a public hearing that they are likely to flee or to harm someone.
 - **Guns:** firearms for hunting and sport are made and distributed as a public service under rules set openly by assemblies, with no one selling more guns by selling fear and no marketing at all. CC can't by itself settle how many guns a society should allow; that remains a democratic choice. But it removes the industry that profits from the answer.
 
 ---
@@ -1302,7 +1303,7 @@ The worst use would be to move everyone into planning and administration. That w
 3. **A shorter working week for everyone,** from the rest of the pool. Its share grows as shortages are filled and the build-out winds down. If 10% of work were no longer needed and all of it went to shorter hours, a 40-hour week could become 36 hours with the same output. Four-day-week trials in the UK, Iceland and elsewhere have also found that many workplaces keep their output with shorter hours,[[275]](#ref-275) which doesn't draw on the pool at all.
 4. **Earlier retirement and longer education** for those who want them.
 5. **Recognized voluntary and creative work:** arts, research, caring for family, community projects.
-6. **A small, capped planning and audit function**, with citizen members elected for short terms, and automated as far as possible.
+6. **A small, capped planning and audit function**, automated as far as possible, with citizen members elected to the audit office for short terms (2.10).
 
 <!-- @phases | phases -->
 ## 5.3 The phases
@@ -1346,7 +1347,7 @@ The worst use would be to move everyone into planning and administration. That w
 <!-- @phase1 | guaranteed basics, first CC rollout, rollout scope -->
 ### Phase 1: Guaranteed basics (about years 1–5)
 
-- **Universal basic services:** healthcare, food security, childcare, education, basic utilities and transit guaranteed to everyone, and a home for everyone who has none, starting at once with vacant units and conversions. Better homes for everyone else follow the build-out (5.2), from a public waiting list ranked by need.
+- **Universal basic services:** healthcare, food security, childcare, education, basic utilities, transit and disaster rebuilding guaranteed to everyone, and a home for everyone who has none, starting at once with vacant units and conversions. Better homes for everyone else follow the build-out (5.2), from a public waiting list ranked by need.
 - **A bridge for workers:** paid retraining for people in shrinking sectors, aimed at real shortages, plus a job guarantee in public works for anyone who wants one.
 - **A shorter working week**, only where the gain is real: in workplaces where trials show output holds with shorter hours, and as the paperwork Phase 0 removes (healthcare billing, insurance claims, tax filing) frees labour. Cuts that need more freed labour follow as jobs that exist only because of money disappear (5.2).
 - **Institutions before the rollout:** adopt the constitution (2.10) and set up the economic assemblies, the planning agency and the audit office. Before the rollout begins, the assemblies set a first pay formula and basics list.
