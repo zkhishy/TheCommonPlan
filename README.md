@@ -15,7 +15,7 @@ Capitalism ties survival to a paycheque, turns information gaps and claim denial
 
 The **Cybernetic Commons (CC)** is an alternative built on tools that didn't exist the last time planning was tried at scale: real-time data, open-source software and modern computing. Its core ideas are simple:
 
-- **Basics are free.** Housing, food, healthcare, childcare, education, utilities and transit are guaranteed to everyone.
+- **Basics are free.** Housing, food, healthcare, childcare, education, utilities, transit and disaster rebuilding are guaranteed to every resident.
 - **Work earns labour vouchers**, receipts for work done, which buy everything beyond the basics. Skilled and demanding work earns more, within limits.
 - **Vouchers can't become power.** They can't be invested, lent at interest, inherited or used to buy land, companies, media or influence, and they slowly lose value instead of piling up.
 - **Institutions are transparent; people are private.** Every allocation, decision and rule the system makes is public. Individuals' purchases and balances are not.
@@ -679,7 +679,7 @@ What those projects lacked was computing power. Chile had fewer than fifty compu
 
 | Tier | What | How it's allocated | Examples |
 |---|---|---|---|
-| 1. Basics | Survival and dignity | Free, by need | Housing sized to your household, a food allotment, healthcare, childcare, education through university, basic utilities including clean water, transit |
+| 1. Basics | Survival and dignity | Free, by need | Housing sized to your household, a food allotment, healthcare, childcare, education through university, basic utilities including clean water, transit, disaster rebuilding |
 | 2. Extras | Everything beyond the basics | Labour vouchers | Extra space, a waterfront home, restaurant meals, electronics, travel, hobby gear, wine |
 | 3. Scarce services | Things that can't be scaled up quickly | Queues by need only | Surgery, organ transplants, specialist care |
 | Shared projects | Infrastructure | Planned democratically; materials assigned directly | Hospitals, apartment buildings, bridges, transit lines |
@@ -855,7 +855,7 @@ Corruption doesn't vanish under CC, but it changes form. **It moves from hidden 
 
 | Body | Chosen how | What it does |
 |---|---|---|
-| Parliament | Elected by rating ballot (below), with publicly funded campaigns | General laws, criminal law, foreign affairs and defence; approves the plan framework with the assemblies |
+| Parliament | Elected by rating ballot (below), with publicly funded campaigns | General laws, criminal law, foreign affairs and defence; approves the plan framework with the assemblies; can propose constitutional amendments |
 | Economic assemblies | Elected by rating ballot (below) for fixed terms, with term limits and publicly funded campaigns | Economic rules: the plan shares (2.6), the basics list, the pay formula, the voucher balance and cap, privacy limits; can propose constitutional amendments |
 | Planning agency | Professional public service; leaders appointed by parliament, confirmed by a majority in the economic assemblies, for single fixed terms | Runs the planning software and applies the published rules, with no discretion beyond them |
 | Audit office | Head appointed by a two-thirds vote of parliament; citizen members elected by rating ballot for short terms | Checks the data, the code and the planners (2.9); its panels review failing co-ops (2.7) |
@@ -867,7 +867,7 @@ Every member of these bodies, elected or appointed, has a public work record (2.
 
 **How elections work.** Every election, from local councils to parliament, the economic assemblies and the audit office's citizen members, works the same way. Candidates can be nominated by any workplace, union or community group, or by a public petition with enough signatures, so people who aren't in a workplace, such as retirees, students and people who can't work, can nominate too, and workers can put forward peers they know to be capable. Every eligible voter then rates each candidate from 0 to 10, and can leave a candidate unrated. Seats are filled by a published counting algorithm that uses every rating and keeps the result proportional, so a large group of voters can't take every seat (reweighted range voting is one such method). The algorithm is open source like all CC code. Ballots are counted with cryptographically verifiable methods: each voter can check that their ballot was counted as cast, and anyone can check that the published result follows from all the ballots, without the ballots themselves being published. That matters because a ballot rating many candidates is almost always unique, so a published one could prove to a buyer or a boss how someone voted. Doing this for proportional rating methods at national scale is still being worked out (5.5).
 
-**Rights the constitution guarantees:** privacy; free speech and a free press; freedom of association, assembly and religion; the right to organize and strike; the right to leave the country and return; equal treatment in essential queues; consumer freedom; minority protections; and the Tier 1 basics, which can be expanded by ordinary vote but cut only by a supermajority of the economic assemblies and a referendum, or by ending CC as a whole through the rollback referendum (below).
+**Rights the constitution guarantees:** privacy; free speech and a free press; freedom of association, assembly and religion; the right to organize and strike; the right to leave the country and return; equal treatment in essential queues; consumer freedom; minority protections; and the Tier 1 basics, which the economic assemblies can expand by an ordinary vote, with no referendum, but can be cut only by a supermajority in both parliament and the assemblies and a referendum, or by ending CC as a whole through the rollback referendum (below).
 
 **Changing code is changing law.** Code that applies the rules can only change after public review: the changes are published, there is a waiting period, independent teams test them, and the audit office signs off. Builds are reproducible, so anyone can confirm that the running software matches the published code.
 
@@ -919,6 +919,7 @@ Sewers still need cleaning, and someone has to do the night shift in elder care.
 - The **shortage bonus** automatically raises pay for jobs few people want.
 - **Shorter hours for hard jobs:** for example, 24 hours a week of sewer maintenance or night-shift care counts as full time.
 - **Automation priority:** dangerous and unpleasant jobs are first in line for automation research.
+- **Earlier retirement:** years spent in hard jobs bring retirement forward (2.19).
 - **Rotation is voluntary**, encouraged by community norms, never required.
 
 <!-- @innovation | patents, prizes, reserve antibiotics, co-ops, open science, replication, public trials -->
@@ -946,6 +947,7 @@ Public funding can still follow fashion or politics: grant committees can favour
 - Harmful products (alcohol, tobacco, gambling, high-sugar and ultra-processed foods) carry **voucher prices that include their health costs**, much like today's sin taxes.
 - **Commercial advertising is banned**, removing the main way harmful products are pushed today.
 - Support, like addiction treatment and nutrition advice, is free as a basic.
+- **Health products need evidence.** Supplements and other health products need evidence of safety before they go on sale, and evidence for any health claim they make (1.26).
 - Culture, entertainment and travel are ordinary choices, not privileges to be justified.
 
 **Media without the attention trap (1.22):**
@@ -1076,7 +1078,7 @@ A quick index: each problem from Part 1, CC's answer in one line, and where to r
 | 1.26 | AI and data centres in a race for market share | Computing built as shared infrastructure, sized to need; its energy and water counted in the plan like any other input | 2.3, 2.6 |
 | 1.26 | Energy, water and utilities run for profit | Public infrastructure; maintenance first, no dividends; clean water a basic | 2.3, 2.17 |
 | 1.26 | Pollution, offsets, chemicals and lost wildlife | Physical emission budgets; safety data before use; habitat protected | 3.6 |
-| 1.26 | Resource profits leaving Indigenous land, damage staying | Consent of affected communities; least damaging methods even when they take more work | 2.10 |
+| 1.26 | Resource profits leaving Indigenous land, damage staying | Indigenous self-government and consent over projects on their lands | 2.10 |
 | 1.26 | Legal and tax help for whoever can pay | No money to hide and no tax returns; free legal help | 2.10 |
 | 1.26 | Fee-for-service medicine, medical debt, elder care and therapy | Free healthcare planned around health, not billing | 3.3 |
 | 1.26 | Supplements sold without proof | Health products judged on evidence; no advertising | 2.15 |
@@ -1154,6 +1156,7 @@ Power doesn't vanish. It shifts to the rules, the code and the data. That's why 
 - **Crime:** drug trafficking, extortion, money laundering and loan-sharking run on money that can be stored without limit and moved freely. Vouchers can't be: they're created only from verified work, public allowances or, during the transition, capped conversions of money (2.4), they decay, balances are capped and large transfers are reviewed (2.4), and nothing that brings power is for sale (2.8). Profits from crime become hard to keep and hard to spend, so these crimes shrink, though they don't vanish: black markets will still trade goods, favours and foreign currency (2.8), and until money is retired (5.3) the old fuel is still there. Crimes of passion, status or ideology remain, and CC still needs police and courts.
 - **Resentment (1.27):** guaranteed basics remove material desperation, and small, earned gaps with no unearned fortunes leave less to resent. Because everyone uses the same basics, with no means test, they may also build trust: some research finds universal services do this better than aid targeted at the poor.[[258]](#ref-258) Rules made in public by elected assemblies give people a way to change what they think is unfair. None of this ends anger or vandalism: people will still clash with institutions, and CC has to earn its legitimacy like any other system.
 - **War:** no arms industry profits from conflict, no resource grabs for shareholders, and no hiding military spending: every hour of labour diverted to weapons is visible to everyone.
+- **Prisons:** prisons and detention centres are public only. No one is paid per inmate or per bed, or profits from prisoners' phone calls and purchases, so no one has a reason to fill them (1.21, 1.26). And since much of today's crime is committed for money, the crimes that shrink under CC (above) shrink the prison population with them.
 - **Guns:** firearms for hunting and sport are made and distributed as a public service under rules set openly by assemblies, with no one selling more guns by selling fear and no marketing at all. CC can't by itself settle how many guns a society should allow; that remains a democratic choice. But it removes the industry that profits from the answer.
 
 ---
@@ -1213,7 +1216,7 @@ For the same reasons people do now, minus the fear. Skilled and demanding work e
 <!-- @obj-why-work | free basics, work incentives, Finland basic income, OpenResearch -->
 ## 4.5 "If the basics are free, why would anyone work at all?"
 
-Because the basics are a floor, not a lifestyle. A standard home, a food allotment and free services are enough to live with dignity, but almost everything people want beyond that (a bigger home, travel, restaurants, hobbies, gadgets) costs vouchers, and apart from the public allowances and transition conversions listed in 2.4, vouchers come only from work. The evidence from guaranteed-income experiments points the same way. In Finland's 2017–18 basic income trial, recipients worked slightly *more* than the control group (about six more days of employment over the trial's second year) and reported better wellbeing. The researchers caution that the extra work can't be credited to basic income alone, because Finland tightened its job-search rules at the same time.[[272]](#ref-272) In a large US study, people given $1,000 a month for three years were two percentage points less likely to be employed in the second and third years than a comparison group. Those who worked put in about 1.3 fewer hours a week, and earned income fell about 5%, which the authors call small relative to the support. There were signs that younger recipients drove the drop and that more of them were studying. The study covered lower-income younger adults, so it can't settle how everyone would respond.[[273]](#ref-273) Some people will work less under CC, and that is partly the point: more free time (5.2). If too few people take up a kind of work, its shortage bonus rises automatically, and assemblies can adjust the basics standard or the work week if the numbers stop adding up.
+Because the basics are a floor, not a lifestyle. A standard home, a food allotment and free services are enough to live with dignity, but almost everything people want beyond that (a bigger home, travel, restaurants, hobbies, gadgets) costs vouchers, and apart from the public allowances and transition conversions listed in 2.4, vouchers come only from work. The evidence from guaranteed-income experiments points the same way. In Finland's 2017–18 basic income trial, recipients worked slightly *more* than the control group (about six more days of employment over the trial's second year) and reported better wellbeing. The researchers caution that the extra work can't be credited to basic income alone, because Finland tightened its job-search rules at the same time.[[272]](#ref-272) In a large US study, people given $1,000 a month for three years were two percentage points less likely to be employed in the second and third years than a comparison group. Those who worked put in about 1.3 fewer hours a week, and earned income fell about 5%, which the authors call small relative to the support. There were signs that younger recipients drove the drop and that more of them were studying. The study covered lower-income younger adults, so it can't settle how everyone would respond.[[273]](#ref-273) Some people will work less under CC, and that is partly the point: more free time (5.2). If too few people take up a kind of work, its shortage bonus rises automatically, and assemblies can adjust the work week if the numbers stop adding up, while cutting the basics standard takes supermajorities in both parliament and the assemblies and a referendum (2.10).
 
 <!-- @obj-black-markets | black markets, side deals, gaming the rules -->
 ## 4.6 "People will just find ways around the rules."
@@ -1228,7 +1231,7 @@ Some will, and CC lets them, because the right to leave is constitutional. In pl
 <!-- @obj-majority | tyranny of the majority, minority rights -->
 ## 4.8 "A majority could vote away a minority's rights."
 
-No. Apart from the Tier 1 basics, the rights the constitution lists can't be removed by any amendment or rollback, and the courts can strike down any rule or plan that violates them (2.10). The basics floor itself can be cut only by a supermajority of the assemblies and a referendum, or by ending CC as a whole through the rollback referendum (2.10). Most democracies let a large enough majority amend rights away; a few, like Germany, put their core principles beyond amendment altogether, and CC goes further by entrenching every listed right. It also adds a ban on paid campaigns and a public work record for every official, so no faction can buy its way into power or hide what it does once there.
+No. Apart from the Tier 1 basics, the rights the constitution lists can't be removed by any amendment or rollback, and the courts can strike down any rule or plan that violates them (2.10). The basics floor itself can be cut only by supermajorities in both parliament and the assemblies and a referendum, or by ending CC as a whole through the rollback referendum (2.10). Most democracies let a large enough majority amend rights away; a few, like Germany, put their core principles beyond amendment altogether, and CC goes further by entrenching every listed right. It also adds a ban on paid campaigns and a public work record for every official, so no faction can buy its way into power or hide what it does once there.
 
 <!-- @obj-innovation | innovation -->
 ## 4.9 "Without competition, innovation will stall."
