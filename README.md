@@ -650,7 +650,7 @@ Capitalism doesn't assume people are only selfish; it assumes they respond to in
 - Voucher prices for extras follow cost and demand, and a yearly plan, made locally where possible, balances labour, resources and vouchers (2.5–2.6).
 - Workers run their workplaces, choose their jobs and can strike. Personal property and second-hand trade stay; private ownership of productive property doesn't (2.7–2.8).
 - Elected assemblies, a constitution, courts and an independent audit office watch the planners. Institutions are transparent, people are private, and the software is built not to fail all at once (2.9–2.11).
-- Risk and credit are pooled publicly with no interest, hard jobs earn more for shorter hours, and innovation runs on prizes and open designs instead of patents (2.12–2.14).
+- Risk is pooled publicly and there's no debt market, hard jobs earn more for shorter hours, and innovation runs on prizes and open designs instead of patents (2.12–2.14).
 - Adults keep consumer freedom without advertising, trade goes through a public agency, and shortages are handled openly by priority (2.15–2.17).
 - Everyone is included from birth to old age, anyone can leave, and the system can be rolled back democratically (2.18–2.19).
 
@@ -709,7 +709,7 @@ The apartments themselves are Tier 1: the standard unit is free. Upgrades like m
 | | Money | Labour voucher |
 |---|---|---|
 | What it represents | A claim on other people's future labour | A receipt for labour already done |
-| When it's created | Before the work: a loan creates money against labour not yet done | After the work is done and verified, as a public allowance (2.18–2.19), or converted from compensation, pensions and savings during the transition (5.4); never lent into existence, except capped advances (2.12) |
+| When it's created | Before the work: a loan creates money against labour not yet done | After the work is done and verified, as a public allowance (2.18–2.19), or converted from compensation, pensions and savings during the transition (5.4); never lent into existence |
 | What it says to the waiter | "I have claims on your labour because I have claims on other people's labour" | "I've already done my share of work; this is the receipt" |
 
 The hardest part is unlearning "money = a promise of future work". In CC, a voucher earned by working is strictly a receipt for past work.
@@ -717,7 +717,7 @@ The hardest part is unlearning "money = a promise of future work". In CC, a vouc
 **How vouchers work:**
 
 - **Earned only after work is verified**, by supervisors, peers and records.
-- **Traceable at the source, destroyed when spent.** Each voucher is created from a verified work record (who did what, and for how long) or from an allowance set in public by the assemblies (for children, retirement, people who can't work, training and prizes), or, during the transition, from buyout compensation, pensions and savings converted from money, up to the balance cap (5.4), so vouchers can't be forged or created from nothing. When you spend one at a workplace or public service, the system cancels it and it's gone. What you bought isn't attached to your name; it feeds only anonymous totals (2.9). Transfers between people (gifts, and second-hand sales in 2.8) are different: they move vouchers from one account to another, so the system sees them.
+- **Traceable at the source, destroyed when spent.** Each voucher is created from a verified work record (who did what, and for how long), from an allowance set in public by the assemblies (for children, retirement, people who can't work, training and prizes) or, during the transition, from buyout compensation, pensions and savings converted from money, up to the balance cap (5.4), so vouchers can't be forged or created from nothing. When you spend one at a workplace or public service, the system cancels it and it's gone. What you bought isn't attached to your name; it feeds only anonymous totals (2.9). Transfers between people (gifts, and second-hand sales in 2.8) are different: they move vouchers from one account to another, so the system sees them.
 - **Slowly lose value** (around 5–10% a year), and balances are capped at a level the assemblies set (2.10). The more you earn, the sooner you reach the cap, so higher earners spend sooner. You can save for a trip or furniture without a deadline, but no one can hoard.
 - **Can be gifted, within limits.** Parents can help their children; friends can pool for a shared purchase. Large or patterned transfers are reviewed for coercion or resale.
 - **No interest, no investment, no inheritance.** Nothing that confers power is for sale at any price: land, companies, media and political influence aren't on the menu. What happens to a person's balance when they die is still an open question (5.5).
@@ -850,14 +850,14 @@ Eligibility checks use privacy-preserving methods: proving "this person qualifie
 
 Corruption doesn't vanish under CC, but it changes form. **It moves from hidden bank accounts to code changes and data that everyone can inspect.** Under capitalism, buying influence is legal, routine and largely invisible. Under CC, the means to buy it don't exist, and any attempt to rig the system leaves a public trail.
 
-<!-- @institutions | constitution, rating ballot, nominations, reweighted range voting, amendment process, law under version control, Washington DC code, parliament, economic assemblies, elections, term limits, planning agency, audit office, courts, local government, Indigenous self-government, rights list, code changes, emergency powers, amendments -->
+<!-- @institutions | constitution, rating ballot, nominations, reweighted range voting, verifiable counting, amendment process, rollback route, law under version control, Washington DC code, parliament, economic assemblies, elections, term limits, planning agency, audit office, courts, local government, Indigenous self-government, rights list, code changes, emergency powers, amendments -->
 ## 2.10 The constitution and its institutions
 
 | Body | Chosen how | What it does |
 |---|---|---|
 | Parliament | Elected by rating ballot (below), with publicly funded campaigns | General laws, criminal law, foreign affairs and defence; approves the plan framework with the assemblies |
 | Economic assemblies | Elected by rating ballot (below) for fixed terms, with term limits and publicly funded campaigns | Economic rules: the plan shares (2.6), the basics list, the pay formula, the voucher balance and cap, privacy limits; can propose constitutional amendments |
-| Planning agency | Professional public service; leaders appointed by parliament, confirmed by an assembly, for single fixed terms | Runs the planning software and applies the published rules, with no discretion beyond them |
+| Planning agency | Professional public service; leaders appointed by parliament, confirmed by a majority in the economic assemblies, for single fixed terms | Runs the planning software and applies the published rules, with no discretion beyond them |
 | Audit office | Head appointed by a two-thirds vote of parliament; citizen members elected by rating ballot for short terms | Checks the data, the code and the planners (2.9); its panels review failing co-ops (2.7) |
 | Courts | Judges appointed by an independent, non-partisan commission | Enforce rights; a constitutional court can strike down any rule or plan; legal help is free for everyone |
 | Local and regional governments | Elected by rating ballot (below) | Run local plans, housing and services (2.6) |
@@ -865,7 +865,7 @@ Corruption doesn't vanish under CC, but it changes form. **It moves from hidden 
 
 Every member of these bodies, elected or appointed, has a public work record (2.9), so voters can judge them on what they actually did.
 
-**How elections work.** Every election, from local councils to parliament, the economic assemblies and the audit office's citizen members, works the same way. Candidates can be nominated by any workplace, union or community group, or by a public petition with enough signatures, so people who aren't in a workplace, such as retirees, students and people who can't work, can nominate too, and workers can put forward peers they know to be capable. Every eligible voter then rates each candidate from 0 to 10, and can leave a candidate unrated. Seats are filled by a published counting algorithm that uses every rating and keeps the result proportional, so a large group of voters can't take every seat (reweighted range voting is one such method). The algorithm is open source like all CC code, and anyone can recount an election from the published, anonymized ballots.
+**How elections work.** Every election, from local councils to parliament, the economic assemblies and the audit office's citizen members, works the same way. Candidates can be nominated by any workplace, union or community group, or by a public petition with enough signatures, so people who aren't in a workplace, such as retirees, students and people who can't work, can nominate too, and workers can put forward peers they know to be capable. Every eligible voter then rates each candidate from 0 to 10, and can leave a candidate unrated. Seats are filled by a published counting algorithm that uses every rating and keeps the result proportional, so a large group of voters can't take every seat (reweighted range voting is one such method). The algorithm is open source like all CC code. Ballots are counted with cryptographically verifiable methods: each voter can check that their ballot was counted as cast, and anyone can check that the published result follows from all the ballots, without the ballots themselves being published. That matters because a ballot rating many candidates is almost always unique, so a published one could prove to a buyer or a boss how someone voted. Doing this for proportional rating methods at national scale is still being worked out (5.5).
 
 **Rights the constitution guarantees:** privacy; free speech and a free press; freedom of association, assembly and religion; the right to organize and strike; the right to leave the country and return; equal treatment in essential queues; consumer freedom; minority protections; and the Tier 1 basics, which can be expanded by ordinary vote but cut only by a supermajority of the economic assemblies and a referendum.
 
@@ -884,9 +884,9 @@ Every member of these bodies, elected or appointed, has a public work record (2.
 
 To be fair, law isn't software. Words still need interpreting, and judges and assemblies still decide what a law means in a hard case. Version control makes the text, its history and its authors transparent; it doesn't replace judgment.
 
-**Emergency powers have limits.** In a war, disaster or pandemic, parliament can temporarily override plan shares and priorities. Emergency orders expire after 60 days unless renewed by a supermajority and an assembly, and they can never suspend the courts, elections, free speech or anyone's basics.
+**Emergency powers have limits.** In a war, disaster or pandemic, parliament can temporarily override plan shares and priorities. Emergency orders expire after 60 days unless renewed by a supermajority in parliament and a majority in the economic assemblies, and they can never suspend the courts, elections, free speech or anyone's basics.
 
-**Changing the constitution:** parliament or the economic assemblies can propose an amendment. It goes to a referendum only after a supermajority in parliament and a majority in the assemblies approve it, and it takes effect only if the referendum passes. That protects rights from both a takeover by the planners and a narrow, temporary majority, and it is also how the rollback mechanism (2.18) works.
+**Changing the constitution:** parliament or the economic assemblies can propose an amendment. It goes to a referendum only after a supermajority in parliament and a majority in the assemblies approve it, and it takes effect only if the referendum passes. That protects rights from both a takeover by the planners and a narrow, temporary majority. **Rolling back the system itself** (2.18) has a second route, so the bodies CC creates can't block their own repeal: a proposal to pause, adjust or reverse CC also goes to a referendum on a supermajority in parliament alone, or on a citizen petition with enough signatures.
 
 <!-- @software | resilience, open source, failover -->
 ## 2.11 Software that can't fail all at once
@@ -899,17 +899,17 @@ A whole society running on software must be built to survive failure.
 - **Regular outage drills**, like fire drills.
 - **Serious security:** red teams, public bug bounties, formal verification of critical code, and protection of infrastructure, because in CC a cyberattack threatens food and medicine, not just profits.
 
-<!-- @risk-credit | public risk pool, no-fault, interest-free advances -->
+<!-- @risk-credit | public risk pool, no-fault, liability, no debt market, voucher advances question -->
 ## 2.12 Accidents, losses and credit
 
 **Risk is pooled publicly, under open rules.**
 
 - **Injury care and disaster rebuilding are basics**, run as one public no-fault pool. There is no cap on medically necessary care, no $3,500 MIG-style limit. Independent clinicians set treatment standards, not the budget office.
 - **Every decision is logged, with public statistics:** approval rates, waiting times and appeal outcomes by region and type of injury. Appeals go to an independent tribunal, free and without a lawyer. A rising denial rate triggers an automatic audit.
-- **Personal belongings** like a car or electronics aren't basics, and how their loss or damage is covered is still an open question (5.5).
-- **Responsibility without premiums:** reckless driving brings licence penalties and paying part of the repair cost in vouchers. It never affects your basics or your medical care.
+- **Personal belongings** like a car or electronics aren't basics. When someone else damages them, the system pays for the repair (below); how other loss or damage is covered is still an open question (5.5).
+- **Responsibility without premiums:** a reckless driver pays part of the repair cost in vouchers, and the system pays the rest. Licence penalties, suspensions and bans keep dangerous drivers off the road, as they do today. None of it affects anyone's basics or medical care.
 
-**Credit without a debt market.** No one needs a mortgage, because housing is allocated, not bought. For large extras, people can take **interest-free voucher advances** from a public fund, repaid from future earnings. Advances are capped and can't be sold or transferred, so nothing like the 2008 securities market can ever form. An advance is the one place a voucher is spent before it is earned, which is why it is capped, interest-free and impossible to trade.
+**No debt market.** No one needs a mortgage, because housing is allocated, not bought. Whether people should be able to take voucher advances for large extras, spending vouchers before they've earned them, is still an open question (5.5).
 
 <!-- @hard-work | unpleasant work, rotation, bonuses -->
 ## 2.13 Hard and unpleasant work
@@ -985,7 +985,7 @@ Compare the 2022 diesel shortage, when soaring prices rationed fuel by ability t
 ## 2.18 Everyone included, and a way back
 
 - **People who can't work** receive all the basics plus a voucher allowance for extras. Contribution never affects anyone's place in an essential queue.
-- **A rollback mechanism:** the constitution includes a democratic way to pause, adjust or reverse the system, through the amendment process (2.10). CC has to keep earning its support.
+- **A rollback mechanism:** the constitution includes a democratic way to pause, adjust or reverse the system, through a referendum that the economic assemblies can't block (2.10). CC has to keep earning its support.
 
 <!-- @life-borders | children's allowance, carers, retirement, university admission, newcomers, visitors, right to leave, brain drain -->
 ## 2.19 From birth to old age, and across borders
@@ -1019,7 +1019,7 @@ A quick index: each problem from Part 1, CC's answer in one line, and where to r
 
 | Part 1 | Problem | CC's answer | More |
 |---|---|---|---|
-| 1.1 | Debt as a claim on your future | No interest, no mortgages; capped interest-free advances only | 2.12 |
+| 1.1 | Debt as a claim on your future | No interest, no mortgages, no debt market | 2.12 |
 | 1.2 | Spending that acts out class hierarchy (the $200 dinner) | Vouchers record work already done; small, earned gaps; no unearned income | 3.2 |
 | 1.3 | Survival tied to a job; paycheque-to-paycheque living | Basics guaranteed regardless of work | 2.3, 3.2 |
 | 1.3 | Financial barriers to training | Free education plus a training allowance | 2.4 |
@@ -1069,7 +1069,7 @@ A quick index: each problem from Part 1, CC's answer in one line, and where to r
 | 1.25 | Greenwashing; recycling only where it pays | No ads; every green claim linked to audited data; repair and material limits | 2.9, 3.6 |
 | 1.25 | Projects justified by "jobs" alone | Labour counted as a cost; projects judged on what they produce | 5.2 |
 | 1.26 | Gig platforms, airlines and transport run for profit | Transport planned as a public service; workers paid by the hour | 2.3 |
-| 1.26 | Bank fees, payday loans, landlords and rent | No interest or private rent; capped advances; housing by need | 2.12, 3.4 |
+| 1.26 | Bank fees, payday loans, landlords and rent | No interest or private rent; housing by need | 2.12, 3.4 |
 | 1.26 | Concentrated meatpacking and ultra-processed food | A food allotment as a basic; ultra-processed foods priced with their health costs; no brand margins | 2.3, 2.15 |
 | 1.26 | Child labour in supply chains | The trade agency buys only from audited sources | 2.16 |
 | 1.26 | Repair locked to dealers; cars that sell their owners' data | Open manuals, parts and diagnostic software; no data for sale | 2.9, 3.6 |
@@ -1277,7 +1277,7 @@ We should, and Part 5 starts there. Public healthcare, public auto insurance and
 - Labour freed from jobs that exist only because of money goes first to real shortages and a build-out, then to a shorter week (5.2).
 - Phase 0 starts now with reforms, Phase 1 guarantees the basics and runs a first voucher rollout, Phase 2 scales up, and Phase 3 keeps money only where it's still useful (5.3).
 - Several countries have to adopt CC together to withstand outside pressure. Owners are bought out at fair value, and homes, pensions and savings are honoured (5.4).
-- Some questions only practice can answer, and the transition is designed to test them (5.5).
+- Some design choices are still open and some questions only practice can answer; the transition is designed to test both (5.5).
 
 <!-- @transition-principles | principles -->
 ## 5.1 Principles
@@ -1386,21 +1386,28 @@ The worst use would be to move everyone into planning and administration. That w
 <!-- @open-questions | unknowns, honest limits, testing in practice -->
 ## 5.5 What we still don't know
 
-No design is bulletproof before it's tested, and claiming otherwise would be the kind of faith CC rejects (5.1). These are the questions only practice can answer:
+No design is bulletproof before it's tested, and claiming otherwise would be the kind of faith CC rejects (5.1). Two kinds of question are still open.
 
-- **Planning at scale:** whether the yearly plan and the voucher balance (2.6) work for millions of products and people.
+**Design choices still to be made:**
+
 - **Accounting for nature:** land, minerals and ecosystems belong to everyone, but the plan still needs a consistent way to count what using them up costs, alongside labour hours. Without one, anything that takes little labour but destroys a forest or uses up a mineral would look cheap.
 - **Defining need fairly:** how much housing space each household needs, how large a share of high-demand homes to set aside for need (2.8), and who decides when needs conflict.
-- **Keeping assemblies independent:** whether elected members can resist being steered by the experts and staff who brief them.
-- **Software risk:** whether the security described in 2.11 can be achieved at a cost society will accept.
 - **Visitors:** how visitors get vouchers for extras during a stay, and on what terms (2.19).
 - **Foreign currency:** whether foreign currency can buy vouchers at all and, if it can, how: at what rate, up to what limit, and how to stop money earned abroad from becoming a way around the voucher cap (2.4, 2.8).
-- **Balances at death:** vouchers can't be inherited, so what happens to a person's balance when they die: whether it is erased, or part of it can pass on as a gift, within the limits on gifts (2.4).
-- **Insuring belongings:** how to cover the loss of personal belongings, such as a car or electronics. Optional non-profit pools paid in vouchers are one answer, with any surplus returned to members, but if joining is voluntary, the people most likely to claim join and careful owners stay out, the spiral described in 1.10 (2.12).
+- **Voucher advances:** can there be voucher advances, letting people spend vouchers before they've earned them for large extras? Capped, interest-free advances that can't be traded wouldn't create a debt market, but someone could take one and then stop working for good, or die before repaying it, and someone would have to absorb the loss (2.12). The case against is simple: advances can only buy extras, and extras are wants, not needs, because every need is covered by the basics. The case for is that some extras may cost more than the balance cap lets anyone save, but the assemblies can deal with that by setting the cap (2.4) rather than by lending.
+- **Balances at death:** vouchers can't be inherited, so what happens to a person's balance when they die? The answer may depend on whether the death was expected: someone who knows they are dying can still give vouchers away within the usual limits on gifts (2.4), while an unexpected death leaves no chance to.
+- **Insuring belongings:** how to cover the loss of personal belongings, such as a car or electronics, when no one else caused it. Optional non-profit pools paid in vouchers are one answer, with any surplus returned to members, but if joining is voluntary, the people most likely to claim join and careful owners stay out, the spiral described in 1.10 (2.12).
+
+**Questions only practice can answer:**
+
+- **Planning at scale:** whether the yearly plan and the voucher balance (2.6) work for millions of products and people.
+- **Keeping assemblies independent:** whether elected members can resist being steered by the experts and staff who brief them.
+- **Software risk:** whether the security described in 2.11 can be achieved at a cost society will accept.
+- **Verifiable elections:** whether cryptographic counting that keeps ballots secret can run proportional rating methods for a whole country (2.10).
 - **A hostile world:** how a CC country trades, defends itself and survives sanctions while its neighbours remain capitalist. This is why CC has to start in several countries together (5.4).
 - **Public platforms and politics:** whether publicly run media and social networks can stay free of government influence in practice.
 
-The transition in 5.3 is designed so that each of these is tested in practice before it's relied on, with clear conditions for stopping if the answers come back wrong.
+The open choices have to be settled before the pieces they affect are built, and the transition in 5.3 is designed so that every answer, chosen or found, is tested in practice before it's relied on, with clear conditions for stopping if it comes back wrong.
 
 ---
 
