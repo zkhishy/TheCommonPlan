@@ -731,7 +731,7 @@ The hardest part is unlearning "money = a promise of future work". In CC, a vouc
 - Members of co-operatives whose goods are in demand can also earn a **demand bonus** (2.7).
 - Total pay is **capped at about 4× the base** for any job (an illustrative figure; the actual cap is decided collectively).
 - Training is paid: students in long programs receive a training allowance, so no one needs to be wealthy to become a doctor.
-- **Pay is planned like everything else.** Unions and workplace councils propose and negotiate changes, and the assemblies set the formula's factors and the cap each planning cycle (2.6). They set the formula, not each occupation's pay, so there's no endless political fight over every job.
+- **Pay is planned like everything else.** Unions and workplace councils propose and negotiate changes, and the assemblies set the formula's factors and the pay cap each planning cycle (2.6). They set the formula, not each occupation's pay, so there's no endless political fight over every job.
 
 **An example month** (basics free for both):
 
@@ -886,7 +886,7 @@ To be fair, law isn't software. Words still need interpreting, and judges and as
 
 **Emergency powers have limits.** In a war, disaster or pandemic, parliament can temporarily override plan shares and priorities. Emergency orders expire after 60 days unless renewed by a supermajority in parliament and a majority in the economic assemblies, and they can never suspend the courts, elections, free speech or anyone's basics.
 
-**Changing the constitution:** parliament or the economic assemblies can propose an amendment. It goes to a referendum only after a supermajority in parliament and a majority in the assemblies approve it, and it takes effect only if the referendum passes. That protects rights from both a takeover by the planners and a narrow, temporary majority. **Rolling back the system itself** (2.18) has a second route, so the bodies CC creates can't block their own repeal: a proposal to pause or end CC as a whole also goes to a referendum on a supermajority in parliament alone, or on a citizen petition with enough signatures. Partial changes go through the normal amendment process, and neither route can remove the rights that don't depend on CC's economy: free speech, the courts, elections, the right to leave and minority protections.
+**Changing the constitution:** parliament or the economic assemblies can propose an amendment. It goes to a referendum only after a supermajority in parliament and a majority in the assemblies approve it, and it takes effect only if the referendum passes. That protects rights from both a takeover by the planners and a narrow, temporary majority. **Rolling back the system itself** (2.18) has a second route, so the bodies CC creates can't block their own repeal: a proposal to pause or end CC as a whole also goes to a referendum on a supermajority in parliament alone, or on a citizen petition with enough signatures. Partial changes go through the normal amendment process, and neither route can remove the courts, elections or any right listed above except the Tier 1 basics, the only one tied to CC's economy.
 
 <!-- @software | resilience, open source, failover -->
 ## 2.11 Software that can't fail all at once
@@ -1019,7 +1019,7 @@ A quick index: each problem from Part 1, CC's answer in one line, and where to r
 
 | Part 1 | Problem | CC's answer | More |
 |---|---|---|---|
-| 1.1 | Debt as a claim on your future | No interest, no mortgages, no debt market | 2.12 |
+| 1.1 | Debt as a claim on your future | No interest, no mortgages, no debt market | 2.4, 2.12 |
 | 1.2 | Spending that acts out class hierarchy (the $200 dinner) | Vouchers record work already done; small, earned gaps; no unearned income | 3.2 |
 | 1.3 | Survival tied to a job; paycheque-to-paycheque living | Basics guaranteed regardless of work | 2.3, 3.2 |
 | 1.3 | Financial barriers to training | Free education plus a training allowance | 2.4 |
@@ -1069,7 +1069,7 @@ A quick index: each problem from Part 1, CC's answer in one line, and where to r
 | 1.25 | Greenwashing; recycling only where it pays | No ads; every green claim linked to audited data; repair and material limits | 2.9, 3.6 |
 | 1.25 | Projects justified by "jobs" alone | Labour counted as a cost; projects judged on what they produce | 5.2 |
 | 1.26 | Gig platforms, airlines and transport run for profit | Transport planned as a public service; workers paid by the hour | 2.3 |
-| 1.26 | Bank fees, payday loans, landlords and rent | No interest or private rent; housing by need | 2.12, 3.4 |
+| 1.26 | Bank fees, payday loans, landlords and rent | No interest or private rent; housing by need | 2.4, 2.12, 3.4 |
 | 1.26 | Concentrated meatpacking and ultra-processed food | A food allotment as a basic; ultra-processed foods priced with their health costs; no brand margins | 2.3, 2.15 |
 | 1.26 | Child labour in supply chains | The trade agency buys only from audited sources | 2.16 |
 | 1.26 | Repair locked to dealers; cars that sell their owners' data | Open manuals, parts and diagnostic software; no data for sale | 2.9, 3.6 |
@@ -1213,7 +1213,7 @@ For the same reasons people do now, minus the fear. Skilled and demanding work e
 <!-- @obj-why-work | free basics, work incentives, Finland basic income, OpenResearch -->
 ## 4.5 "If the basics are free, why would anyone work at all?"
 
-Because the basics are a floor, not a lifestyle. A standard home, a food allotment and free services are enough to live with dignity, but almost everything people want beyond that (a bigger home, travel, restaurants, hobbies, gadgets) costs vouchers, and apart from fixed allowances for children, retirees, people who can't work and students in training, prizes for inventors and artists, and money converted during the transition, vouchers come only from work. The evidence from guaranteed-income experiments points the same way. In Finland's 2017–18 basic income trial, recipients worked slightly *more* than the control group (about six more days of employment over the trial's second year) and reported better wellbeing. The researchers caution that the extra work can't be credited to basic income alone, because Finland tightened its job-search rules at the same time.[[272]](#ref-272) In a large US study, people given $1,000 a month for three years were two percentage points less likely to be employed in the second and third years than a comparison group. Those who worked put in about 1.3 fewer hours a week, and earned income fell about 5%, which the authors call small relative to the support. There were signs that younger recipients drove the drop and that more of them were studying. The study covered lower-income younger adults, so it can't settle how everyone would respond.[[273]](#ref-273) Some people will work less under CC, and that is partly the point: more free time (5.2). If too few people take up a kind of work, its shortage bonus rises automatically, and assemblies can adjust the basics standard or the work week if the numbers stop adding up.
+Because the basics are a floor, not a lifestyle. A standard home, a food allotment and free services are enough to live with dignity, but almost everything people want beyond that (a bigger home, travel, restaurants, hobbies, gadgets) costs vouchers, and apart from the public allowances and transition conversions listed in 2.4, vouchers come only from work. The evidence from guaranteed-income experiments points the same way. In Finland's 2017–18 basic income trial, recipients worked slightly *more* than the control group (about six more days of employment over the trial's second year) and reported better wellbeing. The researchers caution that the extra work can't be credited to basic income alone, because Finland tightened its job-search rules at the same time.[[272]](#ref-272) In a large US study, people given $1,000 a month for three years were two percentage points less likely to be employed in the second and third years than a comparison group. Those who worked put in about 1.3 fewer hours a week, and earned income fell about 5%, which the authors call small relative to the support. There were signs that younger recipients drove the drop and that more of them were studying. The study covered lower-income younger adults, so it can't settle how everyone would respond.[[273]](#ref-273) Some people will work less under CC, and that is partly the point: more free time (5.2). If too few people take up a kind of work, its shortage bonus rises automatically, and assemblies can adjust the basics standard or the work week if the numbers stop adding up.
 
 <!-- @obj-black-markets | black markets, side deals, gaming the rules -->
 ## 4.6 "People will just find ways around the rules."
