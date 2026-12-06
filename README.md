@@ -822,7 +822,7 @@ Removing money doesn't remove power. Whoever controls the code, the data or the 
 - **Audit:** an **independent audit office**, separate from the planners, with expert staff and citizen members elected for short terms.
 - **Appeals:** human panels handle appeals and edge cases. ("My child's disability means they need a specially adapted computer for school.")
 
-**Every official's work is on the record.** Each elected member and senior official has a public work record: every vote, proposal, speech and decision, their attendance, and what came of the plans they backed, linked to the live data. Anyone can review it, and volunteer reviewers (citizens' groups, unions, experts, journalists) publish signed assessments alongside it, which can themselves be checked and answered. Since paid campaigns don't exist, voters choose on the record rather than on advertising, and a member who serves badly can be voted out.
+**Every official's work is on the record.** Each elected member and senior official has a public work record: every vote, proposal, speech and decision, their attendance, and what came of the plans they backed, linked to the live data. Anyone can review it, and volunteer reviewers (citizens' groups, unions, experts, journalists) publish signed assessments alongside it, which can themselves be checked and answered. Since no one can buy a campaign, voters choose on the record rather than on advertising, and a member who serves badly can be voted out.
 
 **Transparency where it matters:**
 
@@ -844,7 +844,7 @@ Eligibility checks use privacy-preserving methods: proving "this person qualifie
 
 **Lobbying becomes public persuasion.** Anyone can make a proposal and argue for it, but proposals, arguments and evidence are logged with names attached. There's no money to pay for influence and no official with discretion to sell.
 
-**No paid campaigns.** Campaigns for every elected office (2.10) are publicly funded, every candidate gets equal platform space, and paid political advertising doesn't exist. There's no private industry for officials to move into after office, and their decisions stay on the public record with their names attached.
+**Campaigns are publicly provided.** Every candidate for elected office (2.10) gets the same public resources: platform space, debate time, a published statement and the help needed to run them. No one can add to that with private resources, and paid political advertising doesn't exist. Campaigning is paid work: a candidate's nomination has to be earned (2.10), and once it is, their campaign time earns vouchers like any other work, so no one needs savings to run. There's no private industry for officials to move into after office, and their decisions stay on the public record with their names attached.
 
 **Reports, not ads.** Public bodies don't advertise themselves (1.25). They publish plain reports, each linked to the live data: what was promised, what was spent, what was built, and what happened to emissions. Any environmental claim about a product or project must point to audited figures. Slogans like "world-class" or "net zero by 2050" with no yearly budget behind them have nowhere to hide, because the record is one click away.
 
@@ -855,8 +855,8 @@ Corruption doesn't vanish under CC, but it changes form. **It moves from hidden 
 
 | Body | Chosen how | What it does |
 |---|---|---|
-| Parliament | Elected by rating ballot (below), with publicly funded campaigns | General laws, criminal law, foreign affairs and defence; approves the plan framework with the assemblies; can propose constitutional amendments |
-| Economic assemblies | Elected by rating ballot (below) for fixed terms, with term limits and publicly funded campaigns | Economic rules: the plan shares (2.6), the basics list, the pay formula, the voucher balance and cap, privacy limits; can propose constitutional amendments |
+| Parliament | Elected by rating ballot (below), with publicly provided campaigns | General laws, criminal law, foreign affairs and defence; approves the plan framework with the assemblies; can propose constitutional amendments |
+| Economic assemblies | Elected by rating ballot (below) for fixed terms, with term limits and publicly provided campaigns | Economic rules: the plan shares (2.6), the basics list, the pay formula, the voucher balance and cap, privacy limits; can propose constitutional amendments |
 | Planning agency | Professional public service; leaders appointed by parliament, confirmed by a majority in the economic assemblies, for single fixed terms | Runs the planning software and applies the published rules, with no discretion beyond them |
 | Audit office | Head appointed by a two-thirds vote of parliament; citizen members elected by rating ballot for short terms | Checks the data, the code and the planners (2.9); its panels review failing co-ops (2.7) |
 | Courts | Judges appointed by an independent, non-partisan commission | Enforce rights; a constitutional court can strike down any rule or plan; legal help is free for everyone |
@@ -1058,7 +1058,7 @@ A quick index: each problem from Part 1, CC's answer in one line, and where to r
 | 1.15 | Small firms competing on thin margins and failing first | Co-ops compete for customers; failing ones are reviewed, not bankrupted, and members keep their basics | 2.7, 2.14 |
 | 1.16 | Shareholder primacy and quarterly short-termism | No shareholders or financial assets; plans judged on long-term needs | 2.6 |
 | 1.16 | Private equity loading companies with debt | No one can buy, borrow against or strip a workplace | 2.8 |
-| 1.17 | Money buying political power, elections and media | No private wealth; publicly funded campaigns; public work records | 3.7 |
+| 1.17 | Money buying political power, elections and media | No private wealth; publicly provided campaigns; public work records | 3.7 |
 | 1.17 | Reforms rolled back by the wealthy | No private fortunes to fund the rollback | 3.7 |
 | 1.18 | Profit-driven war lobbying | No arms profits; military spending visible to all | 3.8 |
 | 1.19 | Dollar dominance and foreign owners | No currency inside; production owned in common; a public trade agency | 2.16 |
@@ -1231,7 +1231,7 @@ Some will, and CC lets them, because the right to leave is constitutional. In pl
 <!-- @obj-majority | tyranny of the majority, minority rights -->
 ## 4.8 "A majority could vote away a minority's rights."
 
-No. Apart from the Tier 1 basics, the rights the constitution lists can't be removed by any amendment or rollback, and the courts can strike down any rule or plan that violates them (2.10). The basics floor itself can be cut only by supermajorities in both parliament and the assemblies and a referendum, or by ending CC as a whole through the rollback referendum (2.10). Most democracies let a large enough majority amend rights away; a few, like Germany, put their core principles beyond amendment altogether, and CC goes further by entrenching every listed right. It also adds a ban on paid campaigns and a public work record for every official, so no faction can buy its way into power or hide what it does once there.
+No. Apart from the Tier 1 basics, the rights the constitution lists can't be removed by any amendment or rollback, and the courts can strike down any rule or plan that violates them (2.10). The basics floor itself can be cut only by supermajorities in both parliament and the assemblies and a referendum, or by ending CC as a whole through the rollback referendum (2.10). Most democracies let a large enough majority amend rights away; a few, like Germany, put their core principles beyond amendment altogether, and CC goes further by entrenching every listed right. It also provides every campaign publicly, with no private resources allowed, and keeps a public work record for every official, so no faction can buy its way into power or hide what it does once there.
 
 <!-- @obj-innovation | innovation -->
 ## 4.9 "Without competition, innovation will stall."
