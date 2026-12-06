@@ -688,7 +688,7 @@ What those projects lacked was computing power. Chile had fewer than fifty compu
 
 **Tier 2 is free choice.** Want a second TV? It costs vouchers. No one asks why you want it.
 
-**Tier 3 queues run on need, never on wealth or status.** A janitor and a minister wait in the same line for surgery, ordered by medical urgency.
+**Tier 3 queues run on need, never on wealth or status.** A janitor and a member of parliament wait in the same line for surgery, ordered by medical urgency.
 
 **Shared projects** don't use vouchers for materials. No individual could ever hold enough vouchers for 2,000 tonnes of steel. Instead:
 
@@ -783,7 +783,7 @@ CC takes the honest version of the first option: it issues about a third of a vo
 - **Choosing a job:** people choose their own occupation. Vacancies are posted publicly, anyone can apply, and workplaces select on qualifications through published criteria. The shortage bonus (2.4) steers people toward the jobs that most need filling. No one is assigned a job.
 - **Leaving or losing a job:** you can quit at any time, and your basics don't change. A workplace can dismiss someone for misconduct or persistent poor work, through a fair process with an appeal. Dismissal costs vouchers, never basics. When the plan shrinks a workplace, its workers keep full pay while they retrain (5.2) for posted vacancies, for a period set by the assemblies. The same period applies when a co-op fails (below). When the period ends, anyone still without work can take a guaranteed job in public works at the base rate.
 - **When there's more labour than work:** if automation or a shrinking need leaves more workers than the plan requires, no one is pushed into unemployment. The plan first puts the spare hours into what's still short (housing, care, transit, research), then shortens the standard week for everyone (5.2). Under capitalism the same spare labour becomes layoffs, and the fear of layoffs holds wages down (1.12).
-- **Rewarding good work in co-ops:** co-operatives that make extras are paid for their hours like everyone else. When their goods are in demand (selling above cost), members also earn a bonus, within the 4× pay cap, and the rest of the surplus goes back to the common pool. That keeps a reason to make things people want, without creating owners.
+- **Rewarding good work in co-ops:** co-operatives that make extras are paid for their hours like everyone else. When their goods are in demand (selling above cost, judged before any health charge, 2.15), members also earn a bonus, within the 4× pay cap, and the rest of the surplus goes back to the common pool. That keeps a reason to make things people want, without creating owners.
 - **Public product reviews:** anyone who has bought a co-op's goods can rate and review them in public. Each purchase issues an anonymous token kept on the buyer's own device, so only buyers can review, with one review per purchase that they can update, and no central record links it to them (2.9). Co-ops can reply but can't remove or pay for reviews, and the audit office checks for fake ones. Every score shows how many reviews it rests on, so a thin or suddenly inflated rating is easy to spot. Reviews cover the product or service, not named workers; complaints about a person go through the workplace's fair process. Durability counts as well as first impressions, so the buyer's device can remind them to update it later, and repair and return rates are shown alongside. Reviews inform buyers and flag problems; they don't set pay or close a co-op by themselves, because ratings can be gamed, can reflect prejudice, and say little about goods few people buy.
 - **When a co-op fails:** with no lenders or owners, a co-op can't go bankrupt. It fails when people stop wanting what it makes. The danger is the opposite of capitalism's: if its members are paid whether or not anyone wants their goods, a weak co-op can run forever. The economist János Kornai called this the **soft budget constraint**: the more a firm expects someone else to cover its losses, the less it has to live within its means, a problem Kornai first described in socialist economies, though capitalist firms get rescued too, as banks were in 2008 (1.11).[[265]](#ref-265) So CC is firm with the co-op and gentle with its people.
   - **An automatic review:** if its goods sell well below cost for a set period (for example, a year; longer for new co-ops), or cost far more to make than similar goods from other co-ops, a panel under the audit office (2.9) reviews it in public, hearing members and customers and weighing its product reviews.
@@ -1071,6 +1071,7 @@ A quick index: each problem from Part 1, CC's answer in one line, and where to r
 | 1.25 | Greenwashing; recycling only where it pays | No ads; every green claim linked to audited data; repair and material limits | 2.9, 3.6 |
 | 1.25 | Projects justified by "jobs" alone | Labour counted as a cost; projects judged on what they produce | 5.2 |
 | 1.26 | Gig platforms, airlines and transport run for profit | Transport planned as a public service; workers paid by the hour | 2.3 |
+| 1.26 | Commissions that reward upselling; stores built for impulse buying | No commissions or sales targets; pay set by the public formula; no advertising | 2.4, 2.15 |
 | 1.26 | Bank fees, payday loans, landlords and rent | No interest or private rent; housing by need | 2.4, 2.12, 3.4 |
 | 1.26 | Concentrated meatpacking and ultra-processed food | A food allotment as a basic; ultra-processed foods priced with their health costs; no brand margins | 2.3, 2.15 |
 | 1.26 | Child labour in supply chains | The trade agency buys only from audited sources | 2.16 |
@@ -1079,12 +1080,17 @@ A quick index: each problem from Part 1, CC's answer in one line, and where to r
 | 1.26 | Energy, water and utilities run for profit | Public infrastructure; maintenance first, no dividends; clean water a basic | 2.3, 2.17 |
 | 1.26 | Pollution, offsets, chemicals and lost wildlife | Physical emission budgets; safety data before use; habitat protected | 3.6 |
 | 1.26 | Resource profits leaving Indigenous land, damage staying | Indigenous self-government and consent over projects on their lands | 2.10 |
+| 1.26 | Mining booms and busts; minerals that finance wars | Extraction planned to need, with land and materials priced in; workers keep their basics when a mine closes; imports only from audited sources | 2.5, 2.7, 2.16 |
 | 1.26 | Legal and tax help for whoever can pay | No money to hide and no tax returns; free legal help | 2.10 |
 | 1.26 | Fee-for-service medicine, medical debt, elder care and therapy | Free healthcare planned around health, not billing | 3.3 |
+| 1.26 | Schools funded by local property taxes; teaching to tests | Education is a basic planned for everyone, so no school depends on local property values; institutions judged on several public measures | 2.3, 3.5 |
 | 1.26 | Supplements sold without proof | Health products judged on evidence; no advertising | 2.15 |
 | 1.26 | Fines, bail, private prisons and paid-per-bed detention | No one profits from punishment; basics shrink poverty crime | 3.8 |
 | 1.26 | Journalism starved by platform ad capture | News funded by a formula set in law | 2.15 |
 | 1.26 | Billionaire philanthropy; stadiums; VC and crypto speculation | No private fortunes or investment returns; priorities and facilities planned in public | 2.6, 2.14 |
+| 1.26 | Tourism emissions; short-term rentals pushing up local rents | Travel's carbon priced in and counted in emission budgets; no private rent | 2.5, 3.4, 3.6 |
+| 1.26 | Cosmetics, fashion, luxury and influencers selling status and insecurity | No advertising; durability standards; imports only from audited suppliers; small, capped gaps leave less status to buy | 2.15, 2.16, 3.2, 3.6 |
+| 1.26 | Lotteries, dating apps and other businesses that profit from vulnerability | No advertising; gambling priced with its health costs; platforms not run for engagement; no personal data for sale; basics remove the desperation that draws people in | 2.9, 2.15, 3.2 |
 | 1.26 | Artists paid fractions of a cent | Creative work earns vouchers like any other work | 2.15 |
 | 1.27 | Status anxiety and poverty stigma | Small, capped gaps; no one is poor | 2.4, 3.2 |
 | 1.27 | Resentment, lost legitimacy and crime | Guaranteed basics; small, earned gaps; rules made in public | 2.10, 3.2, 3.8 |
@@ -1347,7 +1353,7 @@ The worst use would be to move everyone into planning and administration. That w
 <!-- @phase1 | guaranteed basics, first CC rollout, rollout scope -->
 ### Phase 1: Guaranteed basics (about years 1–5)
 
-- **Universal basic services:** healthcare, food security, childcare, education, basic utilities, transit and disaster rebuilding guaranteed to everyone, and a home for everyone who has none, starting at once with vacant units and conversions. Better homes for everyone else follow the build-out (5.2), from a public waiting list ranked by need.
+- **Universal basic services:** healthcare, food security, childcare, education, basic utilities, transit and disaster rebuilding guaranteed to every resident, and a home for every resident who has none, starting at once with vacant units and conversions. Better homes for everyone else follow the build-out (5.2), from a public waiting list ranked by need.
 - **A bridge for workers:** paid retraining for people in shrinking sectors, aimed at real shortages, plus a job guarantee in public works for anyone who wants one.
 - **A shorter working week**, only where the gain is real: in workplaces where trials show output holds with shorter hours, and as the paperwork Phase 0 removes (healthcare billing, insurance claims, tax filing) frees labour. Cuts that need more freed labour follow as jobs that exist only because of money disappear (5.2).
 - **Institutions before the rollout:** adopt the constitution (2.10) and set up the economic assemblies, the planning agency and the audit office. Before the rollout begins, the assemblies set a first pay formula and basics list.
