@@ -816,7 +816,7 @@ Removing money doesn't remove power. Whoever controls the code, the data or the 
 
 **Separation of powers:**
 
-- **Rules:** **elected economic assemblies**, chosen by the public for fixed terms with term limits (2.10), decide the major rules: the basics list, the pay formula, privacy limits.
+- **Rules:** an elected **parliament** makes general law, and **elected economic assemblies** decide the major economic rules: the basics list, the pay formula, privacy limits. Both are chosen by the public for fixed terms with term limits (2.10).
 - **Rights:** a **constitution** guarantees privacy, consumer freedom, equal treatment in essential queues, free speech and minority protections. Independent courts can strike down rules that violate it.
 - **Execution:** the software applies the rules automatically, with no official exercising personal discretion. AI is used **only to forecast**; every allocation decision follows rules written in plain language that anyone can read and challenge.
 - **Audit:** an **independent audit office**, separate from the planners, with expert staff and citizen members elected for short terms.
@@ -855,7 +855,7 @@ Corruption doesn't vanish under CC, but it changes form. **It moves from hidden 
 
 | Body | Chosen how | What it does |
 |---|---|---|
-| Parliament | Elected by rating ballot (below), with publicly provided campaigns | General laws, criminal law, foreign affairs and defence; approves the plan framework with the assemblies; can propose constitutional amendments |
+| Parliament | Elected by rating ballot (below) for fixed terms, with term limits and publicly provided campaigns | General laws, criminal law, foreign affairs and defence; approves the plan framework with the assemblies; can propose constitutional amendments |
 | Economic assemblies | Elected by rating ballot (below) for fixed terms, with term limits and publicly provided campaigns | Economic rules: the plan shares (2.6), the basics list, the pay formula, the voucher balance and cap, privacy limits; can propose constitutional amendments |
 | Planning agency | Professional public service; leaders appointed by parliament, confirmed by a majority in the economic assemblies, for single fixed terms | Runs the planning software and applies the published rules, with no discretion beyond them |
 | Audit office | Head appointed by a two-thirds vote of parliament; citizen members elected by rating ballot for short terms | Checks the data, the code and the planners (2.9); its panels review failing co-ops (2.7) |
@@ -1253,7 +1253,7 @@ No. CC's rule is **transparency for institutions, privacy for people.** The syst
 <!-- @obj-elite | new elite, nomenklatura -->
 ## 4.11 "The planners will become the new elite."
 
-This is the right worry, and CC is built around it. Planners can't accumulate wealth. Decisions are public and signed. Elected assemblies with term limits and public work records, not career officials, set the rules. An independent audit office checks the data and the code. The planning workforce is capped and tracked on a public dashboard. And a constitutional rollback mechanism means the public can always change course.
+This is the right worry, and CC is built around it. Planners can't accumulate wealth. Decisions are public and signed. An elected parliament and assemblies, with term limits and public work records, not career officials, set the rules. An independent audit office checks the data and the code. The planning workforce is capped and tracked on a public dashboard. And a constitutional rollback mechanism means the public can always change course.
 
 <!-- @obj-human-nature | greed, envy -->
 ## 4.12 "Human nature is greedy and envious."
