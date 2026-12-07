@@ -860,7 +860,7 @@ Corruption doesn't vanish under CC, but it changes form. **It moves from hidden 
 | Planning agency | Professional public service; leaders appointed by parliament, confirmed by a majority in the economic assemblies, for single fixed terms | Runs the planning software and applies the published rules, with no discretion beyond them |
 | Audit office | Head appointed by a two-thirds vote of parliament; citizen members elected by rating ballot for short terms | Checks the data, the code and the planners (2.9); its panels review failing co-ops (2.7) |
 | Courts | Judges appointed by an independent, non-partisan commission | Enforce rights; a constitutional court can strike down any rule or plan; legal help is free for everyone |
-| Local and regional governments | Elected by rating ballot (below) for fixed terms, with publicly provided campaigns | Run local plans, housing and services (2.6) |
+| Local and regional governments | Elected by rating ballot (below) for fixed terms, with term limits and publicly provided campaigns | Run local plans, housing and services (2.6) |
 | Indigenous nations | Their own governments, under treaty | Self-government, and consent over projects on their lands |
 
 Every elected member and senior official of these bodies, apart from Indigenous nations' own governments, has a public work record (2.9), so voters can judge them on what they actually did.
