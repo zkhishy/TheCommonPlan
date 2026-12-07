@@ -1,6 +1,6 @@
 <!-- NAV: each section has a hidden tag of the form "@id | topics" in an HTML comment on the line above it. IDs are stable and survive renumbering. Source blocks are tagged @src-id. List all tags: grep -n 'TAG @' with TAG being the comment opener. Jump to one: grep -n '@id ' FILE. -->
 <!-- @title | title, date -->
-# Beyond Capitalism: The Case for a Cybernetic Commons
+# Beyond Capitalism: The Case for The Common Plan
 
 **Democratic planning, guaranteed basics, and no way to turn wealth into power**
 
@@ -13,7 +13,7 @@
 
 Capitalism ties survival to a paycheque, turns information gaps and claim denials into profit, rewards waste, and lets money buy political power. Reforms help, but they are pushed back for as long as wealth can fund the pushback.
 
-The **Cybernetic Commons (CC)** is an alternative built on tools that didn't exist the last time planning was tried at scale: real-time data, open-source software and modern computing. Its core ideas are simple:
+**The Common Plan (TCP)** is an alternative built on tools that didn't exist the last time planning was tried at scale: real-time data, open-source software and modern computing. Its core ideas are simple:
 
 - **Basics are free.** Housing, food, healthcare, childcare, education, utilities, transit and disaster rebuilding are guaranteed to every resident.
 - **Work earns labour vouchers**, receipts for work done, which buy everything beyond the basics. Skilled and demanding work earns more, within limits.
@@ -21,7 +21,7 @@ The **Cybernetic Commons (CC)** is an alternative built on tools that didn't exi
 - **Institutions are transparent; people are private.** Every allocation, decision and rule the system makes is public. Individuals' purchases and balances are not.
 - **Citizens, not owners, set the rules**, through an elected parliament and assemblies whose members' work is on the public record, a constitution with enforceable rights, and an independent audit office.
 
-This document sets out the problems with capitalism (Part 1), how CC works (Part 2), how it solves those problems (Part 3), answers to the strongest objections (Part 4), and a step-by-step way to get there that tests each piece before going further (Part 5). Its examples come mostly from Canada and the US, two of the countries where CC has to take hold together (5.4). Dollar figures are in the currency of the country being described: Canadian dollars for Canada, US dollars for the US, and US$ wherever it could be unclear.
+This document sets out the problems with capitalism (Part 1), how TCP works (Part 2), how it solves those problems (Part 3), answers to the strongest objections (Part 4), and a step-by-step way to get there that tests each piece before going further (Part 5). Its examples come mostly from Canada and the US, two of the countries where TCP has to take hold together (5.4). Dollar figures are in the currency of the country being described: Canadian dollars for Canada, US dollars for the US, and US$ wherever it could be unclear.
 
 ---
 
@@ -200,7 +200,7 @@ Some of the most reliable profits come from **information asymmetry**: one side 
 
 **Governments can reach what's stored in the cloud.** Most cloud services encrypt your files, but the company usually holds the keys, so it can unlock them, and a government can order it to. Leaked documents in 2013 showed the US National Security Agency collecting emails, chats and files from major tech companies under a program called PRISM; it targeted foreigners, but it swept up other people's data too.[[56]](#ref-56) In 2025 the UK government ordered Apple to give it a way into iCloud accounts protected by Advanced Data Protection, where only the user holds the keys; Apple withdrew the feature from the UK rather than build one.[[57]](#ref-57) Access is supposed to be limited by law, but limits get broken: in 2013 the NSA's inspector general reported 12 confirmed cases since 2003 of staff deliberately misusing its surveillance tools, several to spy on partners or lovers.[[58]](#ref-58) Only end-to-end encryption, where the keys never leave your own devices, keeps a provider and a government out.
 
-**In other words, money buys a view into other people's finances, and the people with the least money are the most exposed**, because they're the ones who must open their accounts to lenders, cash-advance apps and means-tested benefit programs just to get by. Under CC, individuals' purchases and balances are private, and whatever the assemblies decide can be seen about one person can be seen about everyone, officials included (2.9). No one can buy a look at anyone else, and no one can buy their way out of being seen: **it's a two-way street.**
+**In other words, money buys a view into other people's finances, and the people with the least money are the most exposed**, because they're the ones who must open their accounts to lenders, cash-advance apps and means-tested benefit programs just to get by. Under TCP, individuals' purchases and balances are private, and whatever the assemblies decide can be seen about one person can be seen about everyone, officials included (2.9). No one can buy a look at anyone else, and no one can buy their way out of being seen: **it's a two-way street.**
 
 <!-- @insurance | delay deny defend, claim denials, KFF, Ontario MIG, auto insurance, UnitedHealthcare, nH Predict, Medicare Advantage -->
 ## 1.9 Profit from not paying: insurance
@@ -217,7 +217,7 @@ This isn't a few bad actors. Insurers are judged on how much of their premium in
 
 **An example close to home: Ontario's Minor Injury Guideline (MIG).** Since 2010, Ontario auto insurers have had to pay no more than **$3,500 in total** for medical and rehab care for injuries classed as "minor": sprains, strains, whiplash, bruises and similar soft-tissue injuries. That $3,500 has to cover physiotherapy, massage, chiropractic care and psychotherapy combined. To escape the cap, you must prove with medical evidence that your injury isn't minor. Outside it, coverage goes up to $65,000.[[62]](#ref-62) Insurers have every incentive to classify injuries as minor, often through medical assessors they choose. Ontario drivers already pay some of the highest premiums in Canada.[[63]](#ref-63)
 
-Provinces with public auto insurance (BC, Saskatchewan, Manitoba, and Quebec for injuries) show that the profit layer can be removed. But public insurers working under tight budgets still face pressure to delay and deny. **The root problem is a payer with a fixed budget facing open-ended claims, made worse when the payer also profits from refusing.** CC removes the profit entirely and changes where the budget pressure lands (2.12): there's no cap on necessary care, clinicians rather than the budget office set treatment standards, and every denial rate is public. The pressure doesn't vanish, since care still competes with everything else for the plan's labour, but it's settled openly in the plan's shares (2.6), not by denying claims one at a time.
+Provinces with public auto insurance (BC, Saskatchewan, Manitoba, and Quebec for injuries) show that the profit layer can be removed. But public insurers working under tight budgets still face pressure to delay and deny. **The root problem is a payer with a fixed budget facing open-ended claims, made worse when the payer also profits from refusing.** TCP removes the profit entirely and changes where the budget pressure lands (2.12): there's no cap on necessary care, clinicians rather than the budget office set treatment standards, and every denial rate is public. The pressure doesn't vanish, since care still competes with everything else for the plan's labour, but it's settled openly in the plan's shares (2.6), not by denying claims one at a time.
 
 <!-- @underproduction | market failure, externalities, vaccines, antibiotics, Achaogen, public goods, free riders, lighthouse, Coase, lemons, Akerlof, adverse selection, Harvard death spiral -->
 ## 1.10 What markets leave unmade
@@ -228,7 +228,7 @@ A market makes what someone can be charged for. Economists call the cases where 
 - **Public goods.** Streetlights, flood defences and basic science can't easily be limited to those who pay, and one person's use leaves no less for others. Everyone can wait for someone else to pay: the **free-rider problem**. The textbook example is the lighthouse. To be fair, the economist Ronald Coase showed in 1974 that private individuals had built 34 of the 46 lighthouses in existence in 1820; apart from minor "local lights", the last in private hands passed to Trinity House, a chartered body with public duties, by 1842. But they relied on the state: owners needed a Crown patent or an Act of Parliament to charge ships, and the tolls were collected at the ports, commonly by customs officials. Coase called this no more than enforcing property rights; critics dispute that the system was really private, or as efficient as he claimed.[[65]](#ref-65)
 - **Quality no one can check.** In 1970 the economist George Akerlof described the market for "lemons". Used-car buyers who can't tell good cars from bad will pay only an average price, so owners of good cars withdraw, and the average gets worse.[[66]](#ref-66) Information gaps don't only let sellers profit (1.8); they can shrink or destroy a market. Insurance has a version, **adverse selection**: if healthier people leave a plan because its premiums reflect the average risk, premiums rise and more leave. When Harvard University began contributing the same amount to every employee health plan in the 1990s, those who left its most generous plan were younger and healthier, the extra charge for it rose from about $500 to more than $2,000 a year, and the plan was dropped within three years: what economists call a "death spiral".[[67]](#ref-67)
 
-Capitalist countries patch these gaps with taxes, subsidies, warranties, licensing and public services, and the patches often work. But each has to be won and defended against whoever profits from the gap (1.17). Planning doesn't make the problem vanish, since planners can also overlook needs. But CC starts from need, so paying for what can't be billed is the normal case rather than a patch.
+Capitalist countries patch these gaps with taxes, subsidies, warranties, licensing and public services, and the patches often work. But each has to be won and defended against whoever profits from the gap (1.17). Planning doesn't make the problem vanish, since planners can also overlook needs. But TCP starts from need, so paying for what can't be billed is the normal case rather than a patch.
 
 <!-- @crisis-2008 | 2008, subprime, securitization, CDS, AIG, bailout -->
 ## 1.11 Debt and crisis: what happened in 2008
@@ -278,7 +278,7 @@ A raise is worth only what it buys. If pay rises 3% and prices rise 5%, workers 
 
 **Even mild inflation shifts bargaining power.** Workers resist pay cuts, but with prices rising 2% a year, no raise is a 2% cut that no one has to announce. Some economists count this in favour of a 2% target, because it lets real wages adjust without layoffs; Bank of Canada research found evidence against that benefit.[[84]](#ref-84) The main case for the target is the fear of falling prices (1.5).
 
-CC doesn't abolish prices, so it can't simply declare inflation impossible: vouchers issued beyond the extras on offer would push prices up. It handles the problem in two ways. Basics are free, so no price rise can put them out of reach (shortages are handled by need, 2.17), and the voucher balance is public and corrected each year (2.6).
+TCP doesn't abolish prices, so it can't simply declare inflation impossible: vouchers issued beyond the extras on offer would push prices up. It handles the problem in two ways. Basics are free, so no price rise can put them out of reach (shortages are handled by need, 2.17), and the voucher balance is public and corrected each year (2.6).
 
 <!-- @wealth | wealth inequality, StatCan top 20%, PBO top 1%, US Federal Reserve top 1%, UBS global wealth, Piketty, r > g, inheritance, tax havens, profit shifting, global minimum tax -->
 ## 1.14 Wealth that piles up
@@ -639,12 +639,12 @@ Capitalism doesn't assume people are only selfish; it assumes they respond to in
 
 ---
 
-<!-- @part2 | CC design -->
-# Part 2: How the Cybernetic Commons Works
+<!-- @part2 | TCP design -->
+# Part 2: How The Common Plan Works
 
 **In short:**
 
-- CC grows out of Chile's Cybersyn and the Soviet OGAS proposal, with the computing power they lacked (2.1–2.2).
+- TCP grows out of Chile's Cybersyn and the Soviet OGAS proposal, with the computing power they lacked (2.1–2.2).
 - Basics are free by need, extras cost labour vouchers, scarce services are queued by need, and infrastructure is planned as shared projects (2.3).
 - Vouchers are receipts for work done: capped, slowly losing value, and unable to buy power. Skilled, demanding and short-staffed work earns more, up to about 4× the base (2.4).
 - Voucher prices for extras follow cost and demand, and a yearly plan, made locally where possible, balances labour, resources and vouchers (2.5–2.6).
@@ -659,7 +659,7 @@ Capitalism doesn't assume people are only selfish; it assumes they respond to in
 
 In 1971–73, Chile's government built **Project Cybersyn** under the British cybernetician Stafford Beer: a network of telex machines feeding factory data to an operations room in Santiago. During a 1972 truckers' strike, it helped keep supplies moving.[[259]](#ref-259) It ended with the 1973 military coup, after three years of US efforts to undermine Allende's government (5.4). In the Soviet Union, Viktor Glushkov had already proposed **OGAS**, a nationwide computer network for planning, in the 1960s; it was never built, stalled by infighting among rival Soviet ministries and institutions.[[260]](#ref-260)
 
-What those projects lacked was computing power. Chile had fewer than fifty computers in 1968, and Cybersyn ran on one mainframe at a time; a modern phone has more computing power than all of them combined.[[259]](#ref-259) Real-time logistics, supply-chain software and large-scale data analysis now run the world's biggest companies. Amazon and Walmart already plan enormous internal economies without using markets inside the firm.[[261]](#ref-261) **The Cybernetic Commons asks: why not use those tools for everyone, under democratic control, instead of for shareholders?**
+What those projects lacked was computing power. Chile had fewer than fifty computers in 1968, and Cybersyn ran on one mainframe at a time; a modern phone has more computing power than all of them combined.[[259]](#ref-259) Real-time logistics, supply-chain software and large-scale data analysis now run the world's biggest companies. Amazon and Walmart already plan enormous internal economies without using markets inside the firm.[[261]](#ref-261) **The Common Plan asks: why not use those tools for everyone, under democratic control, instead of for shareholders?**
 
 <!-- @principles | core principles -->
 ## 2.2 Core principles
@@ -672,7 +672,7 @@ What those projects lacked was computing power. Chile had fewer than fifty compu
 6. **Open-source software, with no single point of failure.**
 7. **Productivity gains become free time**, not layoffs.
 8. **Decisions are made as locally as possible**, and nationally only when they must be (2.6).
-9. **No one is held in.** Anyone can leave and return; CC has to keep people by being better (2.19).
+9. **No one is held in.** Anyone can leave and return; TCP has to keep people by being better (2.19).
 
 <!-- @tiers | basics, Tier 2, shared projects, steel example -->
 ## 2.3 Three tiers, plus shared projects
@@ -712,7 +712,7 @@ The apartments themselves are Tier 1: the standard unit is free. Upgrades like m
 | When it's created | Before the work: a loan creates money against labour not yet done | After the work is done and verified, as a public allowance (2.8, 2.14, 2.18–2.19), or converted from compensation, pensions and savings during the transition (5.4); never lent into existence |
 | What it says to the waiter | "I have claims on your labour because I have claims on other people's labour" | "I've already done my share of work; this is the receipt" |
 
-The hardest part is unlearning "money = a promise of future work". In CC, a voucher earned by working is strictly a receipt for past work.
+The hardest part is unlearning "money = a promise of future work". In TCP, a voucher earned by working is strictly a receipt for past work.
 
 **How vouchers work:**
 
@@ -745,13 +745,13 @@ The gap is real, so a surgeon's decade of training, skill and responsibility is 
 <!-- @prices | price signals, Cockshott, Cottrell, voucher prices, carbon -->
 ## 2.5 Prices as information, not profit
 
-One of capitalism's real strengths is that prices carry information: when something is scarce, its price rises, and people adjust. CC keeps that signal and removes the profit.
+One of capitalism's real strengths is that prices carry information: when something is scarce, its price rises, and people adjust. TCP keeps that signal and removes the profit.
 
 - Each Tier 2 good starts at a voucher price based on what it takes to make: the labour, plus the carbon, land and scarce materials it uses up. The resources themselves are never for sale. The plan assigns them to workplaces and projects (2.3, 2.6), and no one can buy land, materials or the right to emit with vouchers (they can pay for the use of a home or location, 2.8, never for owning it). Counting them in the price of what's made from them means an extra that uses up more of the commons, like beef or a power-hungry gadget, costs more than one that doesn't (how best to weigh resources against labour is still an open question, 5.5). Vouchers are issued to match the extras on offer (2.6), so prices can stay at cost.
 - If demand outruns supply, the price rises; if goods pile up, it falls.
 - **Planners read the gap as data.** A good whose voucher price sits well above its cost needs more production; one below cost needs less. No shareholder captures the difference.
 
-The economists Paul Cockshott and Allin Cottrell, whose work on labour-time planning underpins CC, propose essentially this mechanism.[[263]](#ref-263) It gives planners the information markets provide, without profit, ownership or speculation.
+The economists Paul Cockshott and Allin Cottrell, whose work on labour-time planning underpins TCP, propose essentially this mechanism.[[263]](#ref-263) It gives planners the information markets provide, without profit, ownership or speculation.
 
 <!-- @planning | annual plan, labour-hour budget, investment share, reserves, subsidiarity, input-output, voucher balance rule, Gotha deductions -->
 ## 2.6 How the plan is made
@@ -764,15 +764,15 @@ Planning runs on a yearly cycle, adjusted continuously in between.
 4. **During the year, extras follow demand** through voucher prices (2.5), and basics follow measured need: waiting lists, births, population, and wear on housing and infrastructure.
 5. **Slack is built in.** Reserve stocks of food, medicine, fuel and spare parts, and spare capacity in key industries, so that forecasting errors become delays, not shortages.
 
-**Keeping the voucher books balanced.** Everyone earns vouchers for their work, but vouchers buy only extras. Much of society's work goes into things no one pays for at the counter: the free basics, investment, public services. Marx called these the "deductions" taken before anything is shared out.[[262]](#ref-262) If every hour of work earned a voucher worth an hour of extras, there would always be far more vouchers than extras to buy, and prices would rise without end. So CC follows one rule: **over each year, the vouchers issued equal the planned value of the extras on offer**, adjusted for savings, decay and any vouchers converted from money during the transition (5.4). The balance doesn't have to hold week by week: because vouchers keep most of their value for a year or more, a summer's wages can buy a winter coat, and timing gaps even out. What a voucher's lifespan can't fix is a gap in quantity. If more vouchers are issued than there are extras to buy, the extra vouchers end up as higher prices, empty shelves or vouchers that expire unspent, and the gap returns every year. In practice, the base rate is set each year so that the vouchers earned match the extras produced. If a third of all work goes into extras, an hour of base work buys about a third of an hour's worth of extras, and your housing, food, healthcare, childcare and education come free on top. The balance is shown on a public dashboard. If vouchers start to outrun goods, prices rise (2.5), and the plan adds extras or the rate is corrected the following year. The voucher stays an honest receipt: it records your share of the work that went into extras.
+**Keeping the voucher books balanced.** Everyone earns vouchers for their work, but vouchers buy only extras. Much of society's work goes into things no one pays for at the counter: the free basics, investment, public services. Marx called these the "deductions" taken before anything is shared out.[[262]](#ref-262) If every hour of work earned a voucher worth an hour of extras, there would always be far more vouchers than extras to buy, and prices would rise without end. So TCP follows one rule: **over each year, the vouchers issued equal the planned value of the extras on offer**, adjusted for savings, decay and any vouchers converted from money during the transition (5.4). The balance doesn't have to hold week by week: because vouchers keep most of their value for a year or more, a summer's wages can buy a winter coat, and timing gaps even out. What a voucher's lifespan can't fix is a gap in quantity. If more vouchers are issued than there are extras to buy, the extra vouchers end up as higher prices, empty shelves or vouchers that expire unspent, and the gap returns every year. In practice, the base rate is set each year so that the vouchers earned match the extras produced. If a third of all work goes into extras, an hour of base work buys about a third of an hour's worth of extras, and your housing, food, healthcare, childcare and education come free on top. The balance is shown on a public dashboard. If vouchers start to outrun goods, prices rise (2.5), and the plan adds extras or the rate is corrected the following year. The voucher stays an honest receipt: it records your share of the work that went into extras.
 
 **Why not just make more extras?** If there are always enough extras for every voucher, everyone can redeem theirs, but that's the same rule seen from the other side. Suppose a year's work is 100 hours, and 67 of them go into basics and investment. Only 33 hours are left to make extras. If every hour of work earned one voucher, 100 vouchers would be chasing 33 hours of goods. There are three ways out:
 
 1. **Let prices rise:** shortages push prices up until 100 vouchers buy the 33 hours of goods, so a good that took 3 hours sells for about 9 vouchers. Everyone can spend their vouchers, but each buys only a third of what it says. That's the balance rule in disguise, since an hour of work still buys a third of an hour of extras. The difference is that every price now sits about three times above its cost, so planners can no longer tell which goods are really in short supply (2.5).
 2. **Move labour away from the basics:** then free housing, healthcare and infrastructure shrink.
-3. **Work longer hours:** that eats the free time CC promises (5.2).
+3. **Work longer hours:** that eats the free time TCP promises (5.2).
 
-CC takes the honest version of the first option: it issues about a third of a voucher per base hour from the start, so a 3-hour good costs 3 vouchers, prices match costs, and a price above cost signals a real shortage. And making more extras than people want just leaves unsold stock, the waste CC is meant to end (1.5). Prices handle this instead (2.5): goods that pile up get cheaper and are made less, and goods that sell out get more production, so shelves stay full enough without overflowing.
+TCP takes the honest version of the first option: it issues about a third of a voucher per base hour from the start, so a 3-hour good costs 3 vouchers, prices match costs, and a price above cost signals a real shortage. And making more extras than people want just leaves unsold stock, the waste TCP is meant to end (1.5). Prices handle this instead (2.5): goods that pile up get cheaper and are made less, and goods that sell out get more production, so shelves stay full enough without overflowing.
 
 **What if most work is automated?** The gap is a share, not a fixed amount. If machines make most of the basics and only a tenth of all work goes into basics and investment, an hour of base work buys about nine-tenths of an hour of extras. If extras are automated too, each hour of human work makes far more goods, so each good costs fewer vouchers and an hour's vouchers buy much more. As goods become cheap and reliable to make, they can move into the free basics (5.3, Phase 2), and the work week can shrink. When a product takes little human labour, its price comes mostly from the energy, materials and carbon it uses (2.5), so vouchers come to ration scarce resources more than hours of work.
 
@@ -785,13 +785,13 @@ CC takes the honest version of the first option: it issues about a third of a vo
 - **When there's more labour than work:** if automation or a shrinking need leaves more workers than the plan requires, no one is pushed into unemployment. The plan first puts the spare hours into what's still short (housing, care, transit, research), then shortens the standard week for everyone (5.2). Under capitalism the same spare labour becomes layoffs, and the fear of layoffs holds wages down (1.12).
 - **Rewarding good work in co-ops:** co-operatives that make extras are paid for their hours like everyone else. When their goods are in demand (selling above cost, judged before any health charge, 2.15), members also earn a bonus, within the 4× pay cap, and the rest of the surplus goes back to the common pool. That keeps a reason to make things people want, without creating owners.
 - **Public product reviews:** anyone who has bought a co-op's goods can rate and review them in public. Each purchase issues an anonymous token kept on the buyer's own device, so only buyers can review, with one review per purchase that they can update, and no central record links it to them (2.9). Co-ops can reply but can't remove or pay for reviews, and the audit office checks for fake ones. Every score shows how many reviews it rests on, so a thin or suddenly inflated rating is easy to spot. Reviews cover the product or service, not named workers; complaints about a person go through the workplace's fair process. Durability counts as well as first impressions, so the buyer's device can remind them to update it later, and repair and return rates are shown alongside. Reviews inform buyers and flag problems; they don't set pay or close a co-op by themselves, because ratings can be gamed, can reflect prejudice, and say little about goods few people buy.
-- **When a co-op fails:** with no lenders or owners, a co-op can't go bankrupt. It fails when people stop wanting what it makes. The danger is the opposite of capitalism's: if its members are paid whether or not anyone wants their goods, a weak co-op can run forever. The economist János Kornai called this the **soft budget constraint**: the more a firm expects someone else to cover its losses, the less it has to live within its means, a problem Kornai first described in socialist economies, though capitalist firms get rescued too, as banks were in 2008 (1.11).[[265]](#ref-265) So CC is firm with the co-op and gentle with its people.
+- **When a co-op fails:** with no lenders or owners, a co-op can't go bankrupt. It fails when people stop wanting what it makes. The danger is the opposite of capitalism's: if its members are paid whether or not anyone wants their goods, a weak co-op can run forever. The economist János Kornai called this the **soft budget constraint**: the more a firm expects someone else to cover its losses, the less it has to live within its means, a problem Kornai first described in socialist economies, though capitalist firms get rescued too, as banks were in 2008 (1.11).[[265]](#ref-265) So TCP is firm with the co-op and gentle with its people.
   - **An automatic review:** if its goods sell well below cost for a set period (for example, a year; longer for new co-ops), or cost far more to make than similar goods from other co-ops, a panel under the audit office (2.9) reviews it in public, hearing members and customers and weighing its product reviews.
   - **Possible outcomes:** improve by a deadline, change product, shrink, merge or close. If a few people truly depend on the good, assemblies can keep it as a public service, with its cost shown openly.
   - **Closing:** premises and equipment go back to the common pool, designs stay open, and unfilled orders are passed on or their vouchers returned.
   - **Members:** they keep full pay while they retrain, for the same period and on the same terms as workers whose workplace the plan shrinks, and their basics never change. Failing isn't misconduct: they can start another co-op.
 - **Verification without surveillance:** work is verified by teams and results, not by watching people. For work that is hard to measure (teaching, research, care, management), peers and the people served review it periodically, and random audits check the records. Software that tracks keystrokes or monitors workers continuously is banned except where safety requires it. Trust is the default, and mismatches trigger a review.
-- **The right to organize and strike:** workers can form unions independent of the planners, and strikes are protected by the constitution. Under CC the plan is in effect everyone's employer, and workers need a way to push back on it. The Soviet Union banned independent unions;[[266]](#ref-266) CC must not.
+- **The right to organize and strike:** workers can form unions independent of the planners, and strikes are protected by the constitution. Under TCP the plan is in effect everyone's employer, and workers need a way to push back on it. The Soviet Union banned independent unions;[[266]](#ref-266) TCP must not.
 
 <!-- @property | personal vs productive property, self-employment, second-hand trade, used-goods inspection, item history, return window, foreign currency, black markets, housing tenure, prime locations, location charge -->
 ## 2.8 What you can own and trade
@@ -805,14 +805,14 @@ CC takes the honest version of the first option: it issues about a third of a vo
   - **A return window.** The platform holds the buyer's vouchers for a short period. If the item doesn't match its inspection report, the buyer returns it and gets them back, after a check that it's the same item and hasn't been damaged.
 
   People can still sell to each other directly, but without these protections. Sellers of good items therefore have a reason to use the platform, and skipping inspection becomes a warning sign. Some lemons will still get through: no inspection finds every fault.
-- **No shadow currencies.** Holding foreign currency, gold or crypto isn't a crime, but they can't buy goods or labour inside CC. Whether they can be converted into vouchers, and how, is still an open question (5.5). Since nothing that brings power is for sale, there's little worth buying with them. Some black-market trade will exist, as it does everywhere; the defence is that free basics remove desperation, and extras are affordable to buy legally.
+- **No shadow currencies.** Holding foreign currency, gold or crypto isn't a crime, but they can't buy goods or labour inside TCP. Whether they can be converted into vouchers, and how, is still an open question (5.5). Since nothing that brings power is for sale, there's little worth buying with them. Some black-market trade will exist, as it does everywhere; the defence is that free basics remove desperation, and extras are affordable to buy legally.
 - **Your home is secure.** A home, once allocated, is yours to live in for as long as you want. No one is moved out because their children have left; downsizing is voluntary, and people who do it are offered a voucher allowance (2.4) or a better-located smaller home. Household members who live there can stay on: when a parent dies, the children living in the home keep it. When the last resident dies or moves out, the home returns to the shared pool and is reallocated by need. Belongings pass to family and friends like any gift, but the home itself isn't inherited, because no one owns it to pass on. Space beyond what your household needed when the home was allocated carries an ongoing voucher charge, which you can end by moving. A home that fit your family when you got it never becomes chargeable because the children grew up.
 - **Homes in high-demand places.** Where more people want to live somewhere than it has homes (downtown, the waterfront), a share of its homes is set aside for need: people who work or study nearby, care for someone close by, or need the location because of a disability. The rest go to the households that offer the highest ongoing location charge in vouchers, with no cap on the charge. That keeps vouchers worth earning: a prime location is one of the clearest rewards for skilled and demanding work. Unlike rent, the charge goes to no landlord, because the vouchers are cancelled (2.4). The assemblies set the size of the need share and the factors that count.
 
 <!-- @governance | elected economic assemblies, public work records, volunteer reviewers, constitution, audit office, AI forecasts, transparency table, data checks, bureaucracy cap, lobbying, campaigns, reports not ads -->
 ## 2.9 Who watches the planners?
 
-Removing money doesn't remove power. Whoever controls the code, the data or the infrastructure could become a new elite. **CC is designed around that risk.**
+Removing money doesn't remove power. Whoever controls the code, the data or the infrastructure could become a new elite. **TCP is designed around that risk.**
 
 **Separation of powers:**
 
@@ -838,9 +838,9 @@ Eligibility checks use privacy-preserving methods: proving "this person qualifie
 
 **Personal data is never for sale (1.8).** With no advertisers, lenders or investors to sell to, there's no market for it, and selling or buying personal data is banned outright, including by the state. The system keeps only what it needs: a purchase cancels the voucher and feeds anonymous district totals, and records of transfers between people are kept only as long as the checks for coercion, resale and tipping (2.4, 2.8) need them, then deleted; after that, only any flags raised remain. Personal files and messages are end-to-end encrypted, with the keys held only on their owners' devices, so not even system staff can read them (1.8). Any access to an individual's records needs a court order, is logged, and is shown to that person. Published statistics are released only in forms that can't be traced back to individuals, and the audit office tests them by trying to re-identify people. **The same privacy rules apply to everyone.** Whatever assemblies decide is visible about one person is equally visible about every other, officials and planners included, so no one can see more than they can be seen. Officials' public work records cover what they do in office, not their private lives.
 
-**Checking the data, not just the code.** Open-source code is only as honest as the data fed into it, so CC checks the physical world: steel delivered must match steel in finished buildings; hours logged must match output; important figures come from several independent sources (sensors, logs, sign-offs, random inspections). Independent fraud-hunting teams are rewarded for finding mismatches.
+**Checking the data, not just the code.** Open-source code is only as honest as the data fed into it, so TCP checks the physical world: steel delivered must match steel in finished buildings; hours logged must match output; important figures come from several independent sources (sensors, logs, sign-offs, random inspections). Independent fraud-hunting teams are rewarded for finding mismatches.
 
-**A cap on bureaucracy.** Planning, checking and administration are limited to a small, fixed share of the workforce, shown live on a public dashboard. Every paid hour of that work counts, whoever does it: the planning agency, the audit office, inspectors, fraud teams, review and appeal panels, and the time workers spend verifying each other's hours. Exceeding the cap triggers an automatic review. **Every check has to earn its keep:** each one publishes what it costs in hours and what it catches, and a check that catches little for its cost is cut or replaced by random sampling. CC must not breed a new class of planners, or a new class of box-tickers (1.6).
+**A cap on bureaucracy.** Planning, checking and administration are limited to a small, fixed share of the workforce, shown live on a public dashboard. Every paid hour of that work counts, whoever does it: the planning agency, the audit office, inspectors, fraud teams, review and appeal panels, and the time workers spend verifying each other's hours. Exceeding the cap triggers an automatic review. **Every check has to earn its keep:** each one publishes what it costs in hours and what it catches, and a check that catches little for its cost is cut or replaced by random sampling. TCP must not breed a new class of planners, or a new class of box-tickers (1.6).
 
 **Lobbying becomes public persuasion.** Anyone can make a proposal and argue for it, but proposals, arguments and evidence are logged with names attached. There's no money to pay for influence and no official with discretion to sell.
 
@@ -848,7 +848,7 @@ Eligibility checks use privacy-preserving methods: proving "this person qualifie
 
 **Reports, not ads.** Public bodies don't advertise themselves (1.25). They publish plain reports, each linked to the live data: what was promised, what was spent, what was built, and what happened to emissions. Any environmental claim about a product or project must point to audited figures. Slogans like "world-class" or "net zero by 2050" with no yearly budget behind them have nowhere to hide, because the record is one click away.
 
-Corruption doesn't vanish under CC, but it changes form. **It moves from hidden bank accounts to code changes and data that everyone can inspect.** Under capitalism, buying influence is legal, routine and largely invisible. Under CC, the means to buy it don't exist, and any attempt to rig the system leaves a public trail.
+Corruption doesn't vanish under TCP, but it changes form. **It moves from hidden bank accounts to code changes and data that everyone can inspect.** Under capitalism, buying influence is legal, routine and largely invisible. Under TCP, the means to buy it don't exist, and any attempt to rig the system leaves a public trail.
 
 <!-- @institutions | constitution, rating ballot, nominations, reweighted range voting, verifiable counting, amendment process, rollback route, law under version control, Washington DC code, parliament, economic assemblies, elections, term limits, planning agency, audit office, courts, local government, Indigenous self-government, rights list, code changes, emergency powers, amendments -->
 ## 2.10 The constitution and its institutions
@@ -865,9 +865,9 @@ Corruption doesn't vanish under CC, but it changes form. **It moves from hidden 
 
 Every elected member and senior official of these bodies, apart from Indigenous nations' own governments, has a public work record (2.9), so voters can judge them on what they actually did.
 
-**How elections work.** Every election, from local councils to parliament, the economic assemblies and the audit office's citizen members, works the same way. Candidates can be nominated by any workplace, union or community group, or by a public petition with enough signatures, so people who aren't in a workplace, such as retirees, students and people who can't work, can nominate too, and workers can put forward peers they know to be capable. Every eligible voter then rates each candidate from 0 to 10, and can leave a candidate unrated. Seats are filled by a published counting algorithm that uses every rating and keeps the result proportional, so a large group of voters can't take every seat (reweighted range voting is one such method). The algorithm is open source like all CC code. Ballots are counted with cryptographically verifiable methods: each voter can check that their ballot was counted as cast, and anyone can check that the published result follows from all the ballots, without the ballots themselves being published. That matters because a ballot rating many candidates is almost always unique, so a published one could prove to a buyer or a boss how someone voted. Doing this for proportional rating methods at national scale is still being worked out (5.5).
+**How elections work.** Every election, from local councils to parliament, the economic assemblies and the audit office's citizen members, works the same way. Candidates can be nominated by any workplace, union or community group, or by a public petition with enough signatures, so people who aren't in a workplace, such as retirees, students and people who can't work, can nominate too, and workers can put forward peers they know to be capable. Every eligible voter then rates each candidate from 0 to 10, and can leave a candidate unrated. Seats are filled by a published counting algorithm that uses every rating and keeps the result proportional, so a large group of voters can't take every seat (reweighted range voting is one such method). The algorithm is open source like all TCP code. Ballots are counted with cryptographically verifiable methods: each voter can check that their ballot was counted as cast, and anyone can check that the published result follows from all the ballots, without the ballots themselves being published. That matters because a ballot rating many candidates is almost always unique, so a published one could prove to a buyer or a boss how someone voted. Doing this for proportional rating methods at national scale is still being worked out (5.5).
 
-**Rights the constitution guarantees:** privacy; free speech and a free press; freedom of association, assembly and religion; the right to organize and strike; the right to leave the country and return; equal treatment in essential queues; consumer freedom; minority protections; and the Tier 1 basics, which the economic assemblies can expand by an ordinary vote, with no referendum, but can be cut only by a supermajority in both parliament and the assemblies and a referendum, or by ending CC as a whole through the rollback referendum (below).
+**Rights the constitution guarantees:** privacy; free speech and a free press; freedom of association, assembly and religion; the right to organize and strike; the right to leave the country and return; equal treatment in essential queues; consumer freedom; minority protections; and the Tier 1 basics, which the economic assemblies can expand by an ordinary vote, with no referendum, but can be cut only by a supermajority in both parliament and the assemblies and a referendum, or by ending TCP as a whole through the rollback referendum (below).
 
 **Changing code is changing law.** Code that applies the rules can only change after public review: the changes are published, there is a waiting period, independent teams test them, and the audit office signs off. Builds are reproducible, so anyone can confirm that the running software matches the published code.
 
@@ -878,7 +878,7 @@ Every elected member and senior official of these bodies, apart from Indigenous 
 - **Names stay attached.** Each change is signed by the people who proposed and approved it, and it links to their public work record (2.9), so voters can see who wrote what.
 - **The law and the software that applies it can't drift apart.** A change to a rule and the matching change to the code travel together and are approved together, so the system never runs on a rule that no one voted for.
 - **Changes are tested before they pass.** A proposal can be run against the plan's data first: how many households gain or lose eligibility, what it costs in labour hours, which other laws it touches. Automated checks flag conflicts with the constitution, contradictions with other laws and broken cross-references.
-- **Anyone can propose and comment.** A citizen, union, or member of parliament or the assemblies can submit a change for review, and the review happens in the open, with every comment and objection on the record. Formally proposing a constitutional amendment is narrower: only parliament or the assemblies can, apart from a citizen petition to pause or end CC (below).
+- **Anyone can propose and comment.** A citizen, union, or member of parliament or the assemblies can submit a change for review, and the review happens in the open, with every comment and objection on the record. Formally proposing a constitutional amendment is narrower: only parliament or the assemblies can, apart from a citizen petition to pause or end TCP (below).
 - **Mistakes can be undone.** If a law fails, returning to the earlier version is a single, visible step, still subject to the same vote and constitutional limits. Temporary laws carry their expiry date in the record, so they can't quietly become permanent (emergency orders, for example).
 - **The record can't be tampered with.** Every version is cryptographically signed and copied across the independent regional systems (2.11), so no official or hacker can secretly alter the text.
 
@@ -886,7 +886,7 @@ To be fair, law isn't software. Words still need interpreting, and judges and la
 
 **Emergency powers have limits.** In a war, disaster or pandemic, parliament can temporarily override plan shares and priorities. Emergency orders expire after 60 days unless renewed by a supermajority in parliament and a majority in the economic assemblies, and they can never suspend the courts, elections, free speech or anyone's basics.
 
-**Changing the constitution:** parliament or the economic assemblies can propose an amendment. It goes to a referendum only after a supermajority in parliament and a majority in the assemblies approve it, and it takes effect only if the referendum passes. That protects the rest of the constitution from both a takeover by the planners and a narrow, temporary majority. **Rolling back the system itself** (2.18) has a second route, so the bodies CC creates can't block their own repeal: a proposal to pause or end CC as a whole also goes to a referendum on a supermajority in parliament alone, or on a citizen petition with enough signatures. Partial changes go through the normal amendment process. **Rights are entrenched:** no amendment or rollback can remove the courts, elections or any right listed above except the Tier 1 basics, the only one that needs CC's economy to provide it.
+**Changing the constitution:** parliament or the economic assemblies can propose an amendment. It goes to a referendum only after a supermajority in parliament and a majority in the assemblies approve it, and it takes effect only if the referendum passes. That protects the rest of the constitution from both a takeover by the planners and a narrow, temporary majority. **Rolling back the system itself** (2.18) has a second route, so the bodies TCP creates can't block their own repeal: a proposal to pause or end TCP as a whole also goes to a referendum on a supermajority in parliament alone, or on a citizen petition with enough signatures. Partial changes go through the normal amendment process. **Rights are entrenched:** no amendment or rollback can remove the courts, elections or any right listed above except the Tier 1 basics, the only one that needs TCP's economy to provide it.
 
 <!-- @software | resilience, open source, failover -->
 ## 2.11 Software that can't fail all at once
@@ -897,7 +897,7 @@ A whole society running on software must be built to survive failure.
 - **At least two independently built versions** of the core software, so a single bug or compromised supplier can't bring everything down.
 - **Offline fallbacks:** local depots and paper procedures that keep basics flowing for weeks during an outage or attack.
 - **Regular outage drills**, like fire drills.
-- **Serious security:** red teams, public bug bounties, formal verification of critical code, and protection of infrastructure, because in CC a cyberattack threatens food and medicine, not just profits.
+- **Serious security:** red teams, public bug bounties, formal verification of critical code, and protection of infrastructure, because in TCP a cyberattack threatens food and medicine, not just profits.
 
 <!-- @risk-credit | public risk pool, no-fault, liability, no debt market, voucher advances question -->
 ## 2.12 Accidents, losses and credit
@@ -925,7 +925,7 @@ Sewers still need cleaning, and someone has to do the night shift in elder care.
 <!-- @innovation | patents, prizes, reserve antibiotics, co-ops, open science, replication, public trials -->
 ## 2.14 Innovation without patents
 
-- **Competing teams:** public research funds several independent teams on each major problem (batteries, engines, drugs), not one central lab. This kind of duplication is worth paying for. When no one knows which approach will work, several teams trying different paths is how you find out, and when separate teams reach the same result, that confirms it's real. What CC drops is the commercial kind: dozens of firms secretly re-designing a product that's already been solved (1.6).
+- **Competing teams:** public research funds several independent teams on each major problem (batteries, engines, drugs), not one central lab. This kind of duplication is worth paying for. When no one knows which approach will work, several teams trying different paths is how you find out, and when separate teams reach the same result, that confirms it's real. What TCP drops is the commercial kind: dozens of firms secretly re-designing a product that's already been solved (1.6).
 - **Prizes for ideas that get used**, paid in vouchers, scaled to adoption. Things that are valuable because they are held back, such as reserve antibiotics, are rewarded for being ready instead.
 - **Worker co-operatives** can design and make Tier 2 goods and compete for customers' vouchers, which keeps variety and choice.
 - **Everything is open source**, so the best design is free for everyone. Competition stays; monopolies go.
@@ -958,22 +958,22 @@ Public funding can still follow fashion or politics: grant committees can favour
 - **No jackpot for going viral.** Creative work earns vouchers like any other work. Where reward depends on audience, it counts lasting use and ratings rather than raw clicks, and it's capped like all pay.
 - **No state editor.** Public ownership must not mean government control of speech. Free speech is constitutional, parliament sets moderation rules in public, and courts can overturn them. News organizations get stable base funding by a formula set in law, so no official decides who gets paid for what they publish, and no government can squeeze a newsroom by cutting its budget. Today's public broadcasters show why that matters: they depend on governments for money, and critics on many sides accuse them of steering clear of stories that would anger the powerful.
 
-Removing ads lowers the pressure. It doesn't remove people's taste for drama, and public broadcasters sometimes chase ratings too. CC can't make people immune to outrage, but it can stop anyone from profiting by manufacturing it.
+Removing ads lowers the pressure. It doesn't remove people's taste for drama, and public broadcasters sometimes chase ratings too. TCP can't make people immune to outrage, but it can stop anyone from profiting by manufacturing it.
 
 <!-- @trade | foreign trade agency, defence -->
 ## 2.16 Trade and defence with the rest of the world
 
-- **Inside CC:** no currency, so no exchange-rate swings or debt in foreign currency inside the system.
+- **Inside TCP:** no currency, so no exchange-rate swings or debt in foreign currency inside the system.
 - **With other countries:** a public trade agency uses money or barter agreements, so vouchers never leave the system and no country builds up claims on another's future labour. Outside trade still has to balance: the agency can't spend foreign currency it hasn't earned, so imports are planned against exports and reserves (2.6). It buys only from suppliers whose labour and environmental standards are independently audited.
-- **Between CC countries:** exchange is simultaneous and reconciled. If the UK needs wheat and Canada needs doctors, the wheat ships while the doctors serve, both are logged, and the books are settled together. No one owes anyone future work.
+- **Between TCP countries:** exchange is simultaneous and reconciled. If the UK needs wheat and Canada needs doctors, the wheat ships while the doctors serve, both are logged, and the books are settled together. No one owes anyone future work.
 - **Labour and resources are counted separately.** Workers earn vouchers for their hours, never for the fuel or materials they use up, while goods that use more resources or carbon cost more (2.5). Under capitalism, using up more resources often means more sales and more profit.
 - **Defence:** a defensive military under civilian control, its share of resources shown publicly. No arms industry profits from war, and no weapons are sold abroad.
-- **In the long run:** CC countries can form a voluntary federation that plans and trades together, and grow it until it spans the world, perhaps within this century. Members, including Indigenous nations, keep self-government and the right to leave. The federation coordinates only what nations can't do alone, such as climate, trade and shared research (2.6).
+- **In the long run:** TCP countries can form a voluntary federation that plans and trades together, and grow it until it spans the world, perhaps within this century. Members, including Indigenous nations, keep self-government and the right to leave. The federation coordinates only what nations can't do alone, such as climate, trade and shared research (2.6).
 
 <!-- @shortages | rationing, priority, queues -->
 ## 2.17 Handling shortages
 
-When oil runs short, CC responds in the open:
+When oil runs short, TCP responds in the open:
 
 1. **Audit:** "We have 30 days of oil if essentials come first."
 2. **Prioritize publicly:** ambulances before food trucks before buses before private cars; heating for elderly people in winter before summer cottages.
@@ -987,7 +987,7 @@ Compare the 2022 diesel shortage, when soaring prices rationed fuel by ability t
 ## 2.18 Everyone included, and a way back
 
 - **People who can't work** receive all the basics plus a voucher allowance for extras. Contribution never affects anyone's place in an essential queue.
-- **A rollback mechanism:** the constitution includes a democratic way to pause or end the system as a whole, through a referendum that the economic assemblies can't block, and to adjust it through the normal amendment process (2.10). CC has to keep earning its support.
+- **A rollback mechanism:** the constitution includes a democratic way to pause or end the system as a whole, through a referendum that the economic assemblies can't block, and to adjust it through the normal amendment process (2.10). TCP has to keep earning its support.
 
 <!-- @life-borders | children's allowance, carers, retirement, university admission, newcomers, visitors, right to leave, brain drain -->
 ## 2.19 From birth to old age, and across borders
@@ -998,17 +998,17 @@ Compare the 2022 diesel shortage, when soaring prices rationed fuel by ability t
 - **Scarce places in education:** programs with limited places, such as medicine, admit students by aptitude through public criteria, never by wealth or family connections. Where the plan shows a shortage, places expand.
 - **Living near family.** Households can ask to be housed near relatives, such as aging parents or grandchildren, and the allocation rules give that weight. Since your home and basics don't depend on your job, no one has to keep moving to chase work; moving becomes a choice, not a condition of survival.
 - **Newcomers:** immigration levels are set by parliament, and refugees are protected under international law. Newcomers earn vouchers from their first day of work and receive emergency care, shelter and food from arrival, then full basics on becoming residents. How visitors get vouchers for extras is still an open question (5.5).
-- **The right to leave.** Anyone can emigrate and return. A system people aren't allowed to leave isn't legitimate: East Germany had to build a wall.[[269]](#ref-269) Training allowances come with no exit penalty. CC has to keep people by being a better place to live, not by force.
-- **Brain drain.** A surgeon can earn several times more in the US than CC's 4× cap allows. CC's offer is different: no student debt, free basics for the whole family, shorter hours, security and work without billing. Some people will still leave. Because training is free and paid, CC can train more of them, and it plans for that loss rather than pretending it won't happen.
+- **The right to leave.** Anyone can emigrate and return. A system people aren't allowed to leave isn't legitimate: East Germany had to build a wall.[[269]](#ref-269) Training allowances come with no exit penalty. TCP has to keep people by being a better place to live, not by force.
+- **Brain drain.** A surgeon can earn several times more in the US than TCP's 4× cap allows. TCP's offer is different: no student debt, free basics for the whole family, shorter hours, security and work without billing. Some people will still leave. Because training is free and paid, TCP can train more of them, and it plans for that loss rather than pretending it won't happen.
 
 ---
 
-<!-- @part3 | how CC solves the problems -->
-# Part 3: How CC Solves Capitalism's Problems
+<!-- @part3 | how TCP solves the problems -->
+# Part 3: How TCP Solves Capitalism's Problems
 
 **In short:**
 
-- A table matches each problem in Part 1 with CC's answer (3.1).
+- A table matches each problem in Part 1 with TCP's answer (3.1).
 - Free basics end financial fear and poverty stigma, and a $200 dinner becomes service without servitude (3.2).
 - Doctors stop billing, homes stop being assets, and schools stop chasing revenue (3.3–3.5).
 - Physical pollution limits, durability rules and open data replace offsets and greenwashing (3.6).
@@ -1017,9 +1017,9 @@ Compare the 2022 diesel shortage, when soaring prices rationed fuel by ability t
 <!-- @solutions-table | problem to answer table -->
 ## 3.1 Problem by problem
 
-A quick index: each problem from Part 1, CC's answer in one line, and where to read more. The sections after it (3.2–3.8) go deeper on the themes that need more than a line.
+A quick index: each problem from Part 1, TCP's answer in one line, and where to read more. The sections after it (3.2–3.8) go deeper on the themes that need more than a line.
 
-| Part 1 | Problem | CC's answer | More |
+| Part 1 | Problem | TCP's answer | More |
 |---|---|---|---|
 | 1.1 | Debt as a claim on your future | No interest, no mortgages, no debt market | 2.4, 2.12 |
 | 1.2 | Spending that acts out class hierarchy (the $200 dinner) | Vouchers record work already done; small, earned gaps; no unearned income | 3.2 |
@@ -1100,11 +1100,11 @@ A quick index: each problem from Part 1, CC's answer in one line, and where to r
 <!-- @financial-fear | security, stigma, service without servitude, $200 dinner, old age, burnout -->
 ## 3.2 Freedom from financial fear
 
-This may be CC's greatest gift.
+This may be TCP's greatest gift.
 
 - **No more financial anxiety:** no rent for a standard home, no medical bills, no debt collectors. People sleep better, think more clearly and take creative risks.
 - **No more poverty stigma:** when no one is destitute and income gaps are small, there's little left to look down on.
-- **Service without servitude (1.2):** a $200 dinner reads differently under CC.
+- **Service without servitude (1.2):** a $200 dinner reads differently under TCP.
   - **Both sides have already worked.** A voucher is a receipt for work done (2.4). The diner's vouchers are cancelled when spent, and the server is paid for their hours by the system, so the meal isn't one person's claim on another's labour.
   - **The gap is small and earned.** Pay differences are capped at about 4×, and they come only from work. No one dines on rent, dividends or inheritance.
   - **The server's life is as secure as the diner's.** Housing, food, healthcare and their children's education don't depend on tonight's customers.
@@ -1113,14 +1113,14 @@ This may be CC's greatest gift.
   Envy won't disappear: a surgeon will still eat out more often than a barista. But the gap is modest, it reflects work rather than ownership, and it can't be turned into power over anyone.
 - **More time for each other:** no second jobs to survive; fewer fights about money, one of the leading causes of relationship strain; moving for love or family no longer risks ruin.
 - **Less scarcity thinking:** people who aren't afraid hoard less and share more.
-- **Children by choice, not by budget (1.4):** a family that has a child gets a home sized for it, and childcare, healthcare and education are free through university. Parental leave is paid in vouchers like any other work (2.19), and a parent's basics never depend on keeping a job. The Nordic evidence suggests this alone won't bring fertility back to 2.1, and CC doesn't try to push anyone to have children. The aim is to close the gap between the children people want and the children they have.
+- **Children by choice, not by budget (1.4):** a family that has a child gets a home sized for it, and childcare, healthcare and education are free through university. Parental leave is paid in vouchers like any other work (2.19), and a parent's basics never depend on keeping a job. The Nordic evidence suggests this alone won't bring fertility back to 2.1, and TCP doesn't try to push anyone to have children. The aim is to close the gap between the children people want and the children they have.
 - **Dignified old age:** multi-generational homes without mortgage pressure, community care networks that visit daily, and care homes run without profit-driven understaffing.
-- **Better work:** burnout research finds that people burn out not only from poor reward but from too much work, too little control over it, unfair treatment, a lack of community and work that clashes with their values.[[270]](#ref-270) CC's shorter hours, self-managed workplaces and open, rule-based pay address several of these at once.
+- **Better work:** burnout research finds that people burn out not only from poor reward but from too much work, too little control over it, unfair treatment, a lack of community and work that clashes with their values.[[270]](#ref-270) TCP's shorter hours, self-managed workplaces and open, rule-based pay address several of these at once.
 
 <!-- @sol-healthcare | surgeons, no billing -->
 ## 3.3 Healthcare: letting doctors be doctors
 
-Under CC, a surgeon never touches an insurance form. The hours now lost to billing go to more surgeries, to mentoring residents, and to visiting schools to inspire the next generation. Training is free and paid, so the only limit on how many surgeons we have is how many teachers and operating rooms we build, which is a problem society can solve directly.
+Under TCP, a surgeon never touches an insurance form. The hours now lost to billing go to more surgeries, to mentoring residents, and to visiting schools to inspire the next generation. Training is free and paid, so the only limit on how many surgeons we have is how many teachers and operating rooms we build, which is a problem society can solve directly.
 
 <!-- @sol-housing | housing by need -->
 ## 3.4 Housing: homes, not assets
@@ -1149,24 +1149,24 @@ No one can buy five houses to flip. No one profits from keeping units empty: hom
 - **Room for wildlife.** Land is counted as a scarce resource, so goods that need a lot of it, such as beef, carry that in their voucher price (2.5). Public land-use plans protect forests, wetlands and habitat, and their area is tracked publicly like emissions. No owner gains anything by clearing a forest.
 - **Claims backed by data.** There's no advertising, and any environmental claim about a product or project links to audited figures (2.9).
 
-Removing profit doesn't guarantee clean air. The Soviet Union had no private profit, yet it drained the Aral Sea[[271]](#ref-271) and badly polluted its industrial cities, because planners were judged on output targets and no one could object in public. CC's safeguards are aimed at exactly that failure: public data, independent audits, free speech, and citizens setting the limits.
+Removing profit doesn't guarantee clean air. The Soviet Union had no private profit, yet it drained the Aral Sea[[271]](#ref-271) and badly polluted its industrial cities, because planners were judged on output targets and no one could object in public. TCP's safeguards are aimed at exactly that failure: public data, independent audits, free speech, and citizens setting the limits.
 
 <!-- @sol-money-power | money-power loop, corruption -->
 ## 3.7 Breaking the money–power loop
 
-Under capitalism, wealth buys influence, influence protects wealth, and every reform is on borrowed time (1.17). CC breaks the loop at its root: **there is no private wealth to convert into power.** Vouchers can't buy media, lobbyists, land or companies, and they lose value if left unspent. Nor can they buy a campaign, an ad or a network of fake accounts, so public debate is no longer a contest of budgets.
+Under capitalism, wealth buys influence, influence protects wealth, and every reform is on borrowed time (1.17). TCP breaks the loop at its root: **there is no private wealth to convert into power.** Vouchers can't buy media, lobbyists, land or companies, and they lose value if left unspent. Nor can they buy a campaign, an ad or a network of fake accounts, so public debate is no longer a contest of budgets.
 
-Power doesn't vanish. It shifts to the rules, the code and the data. That's why CC puts those under public control: an elected parliament and assemblies with public work records, constitutional rights, independent audits, public decision logs and a cap on the planning bureaucracy. No system can guarantee freedom from corruption. CC makes it far harder to hide, and removes the legal, routine buying of influence that capitalism treats as normal.
+Power doesn't vanish. It shifts to the rules, the code and the data. That's why TCP puts those under public control: an elected parliament and assemblies with public work records, constitutional rights, independent audits, public decision logs and a cap on the planning bureaucracy. No system can guarantee freedom from corruption. TCP makes it far harder to hide, and removes the legal, routine buying of influence that capitalism treats as normal.
 
 <!-- @sol-crime-war | crime, resentment, war, guns, public prisons, day-fines, no bail -->
 ## 3.8 Crime and war
 
-- **Crime:** drug trafficking, extortion, money laundering and loan-sharking run on money that can be stored without limit and moved freely. Vouchers can't be: they're created only from verified work, public allowances or, during the transition, capped conversions of money (2.4), they decay, balances are capped and large transfers are reviewed (2.4), and nothing that brings power is for sale (2.8). Profits from crime become hard to keep and hard to spend, so these crimes shrink, though they don't vanish: black markets will still trade goods, favours and foreign currency (2.8), and until money is retired (5.3) the old fuel is still there. Crimes of passion, status or ideology remain, and CC still needs police and courts.
-- **Resentment (1.27):** guaranteed basics remove material desperation, and small, earned gaps with no unearned fortunes leave less to resent. Because everyone uses the same basics, with no means test, they may also build trust: some research finds universal services do this better than aid targeted at the poor.[[258]](#ref-258) Rules made in public by an elected parliament and assemblies give people a way to change what they think is unfair. None of this ends anger or vandalism: people will still clash with institutions, and CC has to earn its legitimacy like any other system.
+- **Crime:** drug trafficking, extortion, money laundering and loan-sharking run on money that can be stored without limit and moved freely. Vouchers can't be: they're created only from verified work, public allowances or, during the transition, capped conversions of money (2.4), they decay, balances are capped and large transfers are reviewed (2.4), and nothing that brings power is for sale (2.8). Profits from crime become hard to keep and hard to spend, so these crimes shrink, though they don't vanish: black markets will still trade goods, favours and foreign currency (2.8), and until money is retired (5.3) the old fuel is still there. Crimes of passion, status or ideology remain, and TCP still needs police and courts.
+- **Resentment (1.27):** guaranteed basics remove material desperation, and small, earned gaps with no unearned fortunes leave less to resent. Because everyone uses the same basics, with no means test, they may also build trust: some research finds universal services do this better than aid targeted at the poor.[[258]](#ref-258) Rules made in public by an elected parliament and assemblies give people a way to change what they think is unfair. None of this ends anger or vandalism: people will still clash with institutions, and TCP has to earn its legitimacy like any other system.
 - **War:** no arms industry profits from conflict, no resource grabs for shareholders, and no hiding military spending: every hour of labour diverted to weapons is visible to everyone.
-- **Prisons:** prisons and detention centres are public only. No one is paid per inmate or per bed, or profits from prisoners' phone calls and purchases, so no one has a reason to fill them (1.21, 1.26). And since much of today's crime is committed for money, the crimes that shrink under CC (above) shrink the prison population with them.
+- **Prisons:** prisons and detention centres are public only. No one is paid per inmate or per bed, or profits from prisoners' phone calls and purchases, so no one has a reason to fill them (1.21, 1.26). And since much of today's crime is committed for money, the crimes that shrink under TCP (above) shrink the prison population with them.
 - **Fines and bail:** fines are set in days of the offender's income (earnings, pension or allowance), so they weigh the same on everyone, and they're paid from the offender's balance, then from a share of income as it's earned, or by community work. A fine is a penalty, not a loan: nothing is advanced against future work, and anything unpaid at death lapses. Fines never touch anyone's basics, and the vouchers are cancelled, so no police force or city can budget on fines (1.26). There is no bail: people charged with a crime are released until trial, with conditions where needed, unless a judge finds at a public hearing that they are likely to flee or to harm someone.
-- **Guns:** firearms for hunting and sport are made and distributed as a public service under rules set openly by parliament, with no one selling more guns by selling fear and no marketing at all. CC can't by itself settle how many guns a society should allow; that remains a democratic choice. But it removes the industry that profits from the answer.
+- **Guns:** firearms for hunting and sport are made and distributed as a public service under rules set openly by parliament, with no one selling more guns by selling fear and no marketing at all. TCP can't by itself settle how many guns a society should allow; that remains a democratic choice. But it removes the industry that profits from the answer.
 
 ---
 
@@ -1175,47 +1175,47 @@ Power doesn't vanish. It shifts to the rules, the code and the data. That's why 
 
 **In short:**
 
-- CC is socialist, but not one-party communism: it keeps elections, courts, free speech, independent unions and the right to leave (4.1).
+- TCP is socialist, but not one-party communism: it keeps elections, courts, free speech, independent unions and the right to leave (4.1).
 - It answers past planning failures and the calculation problem with public reviews of failing co-ops, audited data, prices that follow demand and input–output planning, while admitting it is untested at national scale (4.2–4.3).
 - People still have reasons to work: harder and scarcer work pays more, and extras cost vouchers. Basic-income trials suggest free basics don't stop most people working (4.4–4.5).
 - Gaming the rules, emigration, majority rule, stalled innovation, surveillance and a new planning elite each meet specific safeguards (4.6–4.11).
-- CC doesn't need saints, and reform is where the transition starts, but reforms under capitalism keep being rolled back (4.12–4.13).
-- CC keeps what markets do well: price signals, choice, experimentation, rewards and no single point of control (4.14).
+- TCP doesn't need saints, and reform is where the transition starts, but reforms under capitalism keep being rolled back (4.12–4.13).
+- TCP keeps what markets do well: price signals, choice, experimentation, rewards and no single point of control (4.14).
 
-Any serious alternative must answer its strongest critics. Here are the most common objections, and CC's answers.
+Any serious alternative must answer its strongest critics. Here are the most common objections, and TCP's answers.
 
-<!-- @obj-communism | is this communism, socialism, name, commons -->
+<!-- @obj-communism | is this communism, socialism, name, common plan -->
 ## 4.1 "Isn't this just communism?"
 
-CC belongs to the socialist tradition and doesn't hide it. Productive property is shared, no one can live off owning, the economy is planned, and money may eventually be retired (5.3). Distributing the basics by need is an idea communists share, and CC draws on Marx and on socialist economists where they help (2.4–2.6).
+TCP belongs to the socialist tradition and doesn't hide it. Productive property is shared, no one can live off owning, the economy is planned, and money may eventually be retired (5.3). Distributing the basics by need is an idea communists share, and TCP draws on Marx and on socialist economists where they help (2.4–2.6).
 
-But it isn't what most people mean by communism. CC rejects one-party rule, secrecy, assigned jobs and closed borders. It keeps contested elections, independent courts, free speech, independent unions and the right to strike, personal property, free choice of jobs and extras, and the right to leave (2.7–2.10, 2.19). Nor is it communism in Marx's fullest sense, a society without classes or a state: CC keeps a government, and pays people according to their work for everything beyond the basics.
+But it isn't what most people mean by communism. TCP rejects one-party rule, secrecy, assigned jobs and closed borders. It keeps contested elections, independent courts, free speech, independent unions and the right to strike, personal property, free choice of jobs and extras, and the right to leave (2.7–2.10, 2.19). Nor is it communism in Marx's fullest sense, a society without classes or a state: TCP keeps a government, and pays people according to their work for everything beyond the basics.
 
-The name says what is meant: a *commons* is something a community holds and runs together for everyone's use, like the village pasture of old or, today, open-source software and Wikipedia. *Cybernetic* means steering by feedback, as in Chile's Cybersyn (2.1). Judge the design by its rules rather than its label.
+The name says what is meant: the economy runs on a *plan*, steered by real-time feedback as Chile's Cybersyn was (2.1), and the plan is *common*, made in public, under democratic control, for everyone's use, like a commons such as the village pasture of old or, today, open-source software and Wikipedia. Judge the design by its rules rather than its label.
 
 <!-- @obj-planning-failed | USSR, past failures -->
 ## 4.2 "Central planning has always failed."
 
-The Soviet Union, Maoist China and others produced shortages, black markets and repression. Part of that came from **one-party rule and secrecy**, which CC rejects outright. But the deeper failures were economic, and computers alone don't fix them:
+The Soviet Union, Maoist China and others produced shortages, black markets and repression. Part of that came from **one-party rule and secrecy**, which TCP rejects outright. But the deeper failures were economic, and computers alone don't fix them:
 
-- **Losses were always covered.** Firms knew the state would bail them out, so they hoarded labour and materials and had little reason to make what people wanted. Kornai called this the soft budget constraint (2.7).[[265]](#ref-265) In CC, a co-op whose goods don't sell is reviewed in public and can be shrunk, merged or closed, while its members keep their pay as they retrain.
-- **Managers reported their own results.** Judged on targets they could game, they understated what their plants could do and overstated what they made. In CC, the data is public and checked by an audit office independent of the planners (2.9).
-- **Planners couldn't see demand.** Consumer prices were fixed for years, so queues were the only signal. In CC, prices for extras move with demand (2.5).
+- **Losses were always covered.** Firms knew the state would bail them out, so they hoarded labour and materials and had little reason to make what people wanted. Kornai called this the soft budget constraint (2.7).[[265]](#ref-265) In TCP, a co-op whose goods don't sell is reviewed in public and can be shrunk, merged or closed, while its members keep their pay as they retrain.
+- **Managers reported their own results.** Judged on targets they could game, they understated what their plants could do and overstated what they made. In TCP, the data is public and checked by an audit office independent of the planners (2.9).
+- **Planners couldn't see demand.** Consumer prices were fixed for years, so queues were the only signal. In TCP, prices for extras move with demand (2.5).
 
 Today's largest corporations already plan internal economies bigger than many countries, with software. The real question isn't whether planning can work; it's who the plan serves.
 
-It's fair to say CC is untested at national scale, and how to start involves a trade-off. A small first rollout limits the damage if something fails, but it stays tangled up with the money economy around it (people shop outside it, and the prices of its inputs are set elsewhere), so it could fail for reasons that wouldn't apply to a whole economy. A large rollout has a better chance of working as designed, but more is at stake if it doesn't. Either way, the transition (Part 5) sets clear conditions for stopping if it doesn't work.
+It's fair to say TCP is untested at national scale, and how to start involves a trade-off. A small first rollout limits the damage if something fails, but it stays tangled up with the money economy around it (people shop outside it, and the prices of its inputs are set elsewhere), so it could fail for reasons that wouldn't apply to a whole economy. A large rollout has a better chance of working as designed, but more is at stake if it doesn't. Either way, the transition (Part 5) sets clear conditions for stopping if it doesn't work.
 
 <!-- @obj-calculation | calculation problem, Hayek, Mises -->
 ## 4.3 "No computer can plan an economy. Prices carry information no planner has."
 
-This is the most serious objection, raised by economists Ludwig von Mises and Friedrich Hayek. Mises's point was about **producer goods**: steel, machines, power. Without a market for them, he argued, planners can't tell whether steel is better spent on a bridge or on tractors. CC answers in three parts:
+This is the most serious objection, raised by economists Ludwig von Mises and Friedrich Hayek. Mises's point was about **producer goods**: steel, machines, power. Without a market for them, he argued, planners can't tell whether steel is better spent on a bridge or on tractors. TCP answers in three parts:
 
 - **Inputs have a cost, even without a price tag.** Input–output tables (2.6) count the hours, energy, materials and carbon that go into every product, including what's in the steel it uses, so every use of steel carries its full cost.
 - **Scarce inputs are rationed in the open.** When steel runs short, projects are ranked publicly by need and urgency (2.3), and the plan shows what each choice costs: if this project goes ahead, that one waits.
 - **Demand still sends signals.** Extras carry voucher prices that move with demand (2.5). A price above cost tells planners to make more, and the input–output tables pass that demand back up the chain to the steel, power and labour it needs.
 
-What this doesn't capture is what Hayek stressed most: the local knowledge a market price pulls together, such as a cheaper substitute one factory has found. CC relies on local planning (2.6) and workplace self-management for that, and the plan carries reserves for the errors it will still make. Whether labour-and-resource accounting can match market prices at scale is an open question (5.5), which is why it is tested before it's relied on (Part 5).
+What this doesn't capture is what Hayek stressed most: the local knowledge a market price pulls together, such as a cheaper substitute one factory has found. TCP relies on local planning (2.6) and workplace self-management for that, and the plan carries reserves for the errors it will still make. Whether labour-and-resource accounting can match market prices at scale is an open question (5.5), which is why it is tested before it's relied on (Part 5).
 
 <!-- @obj-incentives | work incentives -->
 ## 4.4 "Why would anyone work hard?"
@@ -1225,52 +1225,52 @@ For the same reasons people do now, minus the fear. Skilled and demanding work e
 <!-- @obj-why-work | free basics, work incentives, Finland basic income, OpenResearch -->
 ## 4.5 "If the basics are free, why would anyone work at all?"
 
-Because the basics are a floor, not a lifestyle. A standard home, a food allotment and free services are enough to live with dignity, but almost everything people want beyond that (a bigger home, travel, restaurants, hobbies, gadgets) costs vouchers, and apart from the public allowances and transition conversions listed in 2.4, vouchers come only from work. The evidence from guaranteed-income experiments points the same way. In Finland's 2017–18 basic income trial, recipients worked slightly *more* than the control group (about six more days of employment over the trial's second year) and reported better wellbeing. The researchers caution that the extra work can't be credited to basic income alone, because Finland tightened its job-search rules at the same time.[[272]](#ref-272) In a large US study, people given $1,000 a month for three years were two percentage points less likely to be employed in the second and third years than a comparison group. Those who worked put in about 1.3 fewer hours a week, and earned income fell about 5%, which the authors call small relative to the support. There were signs that younger recipients drove the drop and that more of them were studying. The study covered lower-income younger adults, so it can't settle how everyone would respond.[[273]](#ref-273) Some people will work less under CC, and that is partly the point: more free time (5.2). If too few people take up a kind of work, its shortage bonus rises automatically, and assemblies can adjust the work week if the numbers stop adding up, while cutting the basics standard takes supermajorities in both parliament and the assemblies and a referendum (2.10).
+Because the basics are a floor, not a lifestyle. A standard home, a food allotment and free services are enough to live with dignity, but almost everything people want beyond that (a bigger home, travel, restaurants, hobbies, gadgets) costs vouchers, and apart from the public allowances and transition conversions listed in 2.4, vouchers come only from work. The evidence from guaranteed-income experiments points the same way. In Finland's 2017–18 basic income trial, recipients worked slightly *more* than the control group (about six more days of employment over the trial's second year) and reported better wellbeing. The researchers caution that the extra work can't be credited to basic income alone, because Finland tightened its job-search rules at the same time.[[272]](#ref-272) In a large US study, people given $1,000 a month for three years were two percentage points less likely to be employed in the second and third years than a comparison group. Those who worked put in about 1.3 fewer hours a week, and earned income fell about 5%, which the authors call small relative to the support. There were signs that younger recipients drove the drop and that more of them were studying. The study covered lower-income younger adults, so it can't settle how everyone would respond.[[273]](#ref-273) Some people will work less under TCP, and that is partly the point: more free time (5.2). If too few people take up a kind of work, its shortage bonus rises automatically, and assemblies can adjust the work week if the numbers stop adding up, while cutting the basics standard takes supermajorities in both parliament and the assemblies and a referendum (2.10).
 
 <!-- @obj-black-markets | black markets, side deals, gaming the rules -->
 ## 4.6 "People will just find ways around the rules."
 
-Some will, as they do under every system. CC's defences are layered. Free basics remove the desperation that drives most black markets. Extras are sold openly at fair prices, so there's little reason to go underground. Nothing that brings power (land, firms, media, influence) can be bought at any price, so there's nothing big to scheme for. And the audit office checks the physical world against the records: steel delivered against steel used, hours logged against output (2.9). Small side deals will survive; large fortunes can't be built from them (2.8).
+Some will, as they do under every system. TCP's defences are layered. Free basics remove the desperation that drives most black markets. Extras are sold openly at fair prices, so there's little reason to go underground. Nothing that brings power (land, firms, media, influence) can be bought at any price, so there's nothing big to scheme for. And the audit office checks the physical world against the records: steel delivered against steel used, hours logged against output (2.9). Small side deals will survive; large fortunes can't be built from them (2.8).
 
 <!-- @obj-brain-drain | emigration, brain drain, right to leave -->
 ## 4.7 "Talented people will leave for higher pay elsewhere."
 
-Some will, and CC lets them, because the right to leave is constitutional. In place of a bigger paycheque it offers no student debt, free basics for the whole family, shorter hours and security, and because training is free and paid, it can train enough people to make up the loss (2.19).
+Some will, and TCP lets them, because the right to leave is constitutional. In place of a bigger paycheque it offers no student debt, free basics for the whole family, shorter hours and security, and because training is free and paid, it can train enough people to make up the loss (2.19).
 
 <!-- @obj-majority | tyranny of the majority, minority rights -->
 ## 4.8 "A majority could vote away a minority's rights."
 
-No. Apart from the Tier 1 basics, the rights the constitution lists can't be removed by any amendment or rollback, and the courts can strike down any rule or plan that violates them (2.10). The basics floor itself can be cut only by supermajorities in both parliament and the assemblies and a referendum, or by ending CC as a whole through the rollback referendum (2.10). Most democracies let a large enough majority amend rights away; a few, like Germany, put their core principles beyond amendment altogether, and CC goes further by entrenching every listed right except the basics floor. It also provides every campaign publicly, with no private resources allowed, and keeps a public work record for every official, so no faction can buy its way into power or hide what it does once there.
+No. Apart from the Tier 1 basics, the rights the constitution lists can't be removed by any amendment or rollback, and the courts can strike down any rule or plan that violates them (2.10). The basics floor itself can be cut only by supermajorities in both parliament and the assemblies and a referendum, or by ending TCP as a whole through the rollback referendum (2.10). Most democracies let a large enough majority amend rights away; a few, like Germany, put their core principles beyond amendment altogether, and TCP goes further by entrenching every listed right except the basics floor. It also provides every campaign publicly, with no private resources allowed, and keeps a public work record for every official, so no faction can buy its way into power or hide what it does once there.
 
 <!-- @obj-innovation | innovation -->
 ## 4.9 "Without competition, innovation will stall."
 
-CC keeps competition where it drives progress: competing public research teams, prizes for ideas that get adopted, and co-operatives competing for customers. What it removes is the waste: patents that lock up discoveries, a hundred companies each re-inventing the same part, and research steered toward what's profitable rather than what's needed (chronic treatments over cures, new antibiotics left undeveloped).
+TCP keeps competition where it drives progress: competing public research teams, prizes for ideas that get adopted, and co-operatives competing for customers. What it removes is the waste: patents that lock up discoveries, a hundred companies each re-inventing the same part, and research steered toward what's profitable rather than what's needed (chronic treatments over cures, new antibiotics left undeveloped).
 
 <!-- @obj-surveillance | privacy -->
 ## 4.10 "This means total surveillance."
 
-No. CC's rule is **transparency for institutions, privacy for people.** The system's allocations, decisions and code are public. Your purchases, balance and household are not, and the system doesn't collect what it doesn't need. Because extras are simply priced, no one monitors whether you "really need" a second TV. Compare this with today, when your bank, card network, phone and apps already collect and trade far more about you than CC ever would (1.8).
+No. TCP's rule is **transparency for institutions, privacy for people.** The system's allocations, decisions and code are public. Your purchases, balance and household are not, and the system doesn't collect what it doesn't need. Because extras are simply priced, no one monitors whether you "really need" a second TV. Compare this with today, when your bank, card network, phone and apps already collect and trade far more about you than TCP ever would (1.8).
 
 <!-- @obj-elite | new elite, nomenklatura -->
 ## 4.11 "The planners will become the new elite."
 
-This is the right worry, and CC is built around it. Planners can't accumulate wealth. Decisions are public and signed. An elected parliament and assemblies, with term limits and public work records, not career officials, set the rules. An independent audit office checks the data and the code. The planning workforce is capped and tracked on a public dashboard. And a constitutional rollback mechanism means the public can always change course.
+This is the right worry, and TCP is built around it. Planners can't accumulate wealth. Decisions are public and signed. An elected parliament and assemblies, with term limits and public work records, not career officials, set the rules. An independent audit office checks the data and the code. The planning workforce is capped and tracked on a public dashboard. And a constitutional rollback mechanism means the public can always change course.
 
 <!-- @obj-human-nature | greed, envy -->
 ## 4.12 "Human nature is greedy and envious."
 
-Humans are capable of greed, but also of cooperation, generosity and fairness, and systems shape which comes out. Capitalism rewards the first and penalizes the second. CC doesn't need saints: it pays more for harder work, keeps choice and some competition, and guards against abuse with transparency and audits. It simply removes the extremes: no one is desperate, and no one can buy power.
+Humans are capable of greed, but also of cooperation, generosity and fairness, and systems shape which comes out. Capitalism rewards the first and penalizes the second. TCP doesn't need saints: it pays more for harder work, keeps choice and some competition, and guards against abuse with transparency and audits. It simply removes the extremes: no one is desperate, and no one can buy power.
 
 <!-- @obj-reform | reform capitalism, social democracy -->
 ## 4.13 "Why not just reform capitalism?"
 
-We should, and Part 5 starts there. Public healthcare, public auto insurance and strong mortgage rules show reform works. But reforms are constantly eroded, because wealth funds the pushback (1.17). Every gain has to be defended forever against people with far more resources. CC is the point where the gains stop being temporary.
+We should, and Part 5 starts there. Public healthcare, public auto insurance and strong mortgage rules show reform works. But reforms are constantly eroded, because wealth funds the pushback (1.17). Every gain has to be defended forever against people with far more resources. TCP is the point where the gains stop being temporary.
 
 <!-- @keeps-from-markets | what capitalism does well -->
-## 4.14 What CC keeps from markets
+## 4.14 What TCP keeps from markets
 
-| What markets get right | How CC keeps it |
+| What markets get right | How TCP keeps it |
 |---|---|
 | Prices carry information about scarcity and demand | Tier 2 voucher prices rise and fall with demand |
 | Choice: you don't need a vote to buy a blue shirt | Free choice of extras with your vouchers; constitutional consumer freedom |
@@ -1288,21 +1288,21 @@ We should, and Part 5 starts there. Public healthcare, public auto insurance and
 - Build each piece inside today's economy, test it, and expand only what works, with clear conditions for stopping (5.1).
 - Labour freed from jobs that exist only because of money goes first to real shortages and a build-out, then to a shorter week (5.2).
 - Phase 0 starts now with reforms, Phase 1 guarantees the basics and runs a first voucher rollout, Phase 2 scales up, and Phase 3 keeps money only where it's still useful (5.3).
-- Several countries have to adopt CC together to withstand outside pressure. Owners are bought out at fair value, and homes, pensions and savings are honoured (5.4).
+- Several countries have to adopt TCP together to withstand outside pressure. Owners are bought out at fair value, and homes, pensions and savings are honoured (5.4).
 - Some design choices are still open and some questions only practice can answer; the transition is designed to test both (5.5).
 
 <!-- @transition-principles | principles -->
 ## 5.1 Principles
 
 - **Build the pieces inside today's economy, test them, and expand only what works.**
-- **Every phase has conditions for moving forward and conditions for stopping.** CC has to prove itself; it doesn't get to demand faith.
+- **Every phase has conditions for moving forward and conditions for stopping.** TCP has to prove itself; it doesn't get to demand faith.
 - **No one loses their basics during the change.**
 - **Money is retired only when the alternatives have proven themselves.**
 
 <!-- @excess-labour | jobs that exist because of money, shorter week -->
 ## 5.2 What happens to jobs that exist only because of money?
 
-A large share of today's work exists only because of money: finance and insurance, billing and claims, tax preparation, advertising, sales and payment processing. In the US, about **6% of jobs** are in finance, insurance, billing, tax and advertising occupations, and about **13%** counting sales and checkout work, which would shrink but not vanish.[[274]](#ref-274) The true share is higher, because these counts leave out the money-related part of other jobs: invoicing in every office; contract, debt and tax law; financial compliance; and guarding property and policing theft and fraud. Freeing that labour is one of CC's biggest dividends, but only if it's used well. It's one pool of hours, so every use below draws on the same pool, and none of it can be spent twice.
+A large share of today's work exists only because of money: finance and insurance, billing and claims, tax preparation, advertising, sales and payment processing. In the US, about **6% of jobs** are in finance, insurance, billing, tax and advertising occupations, and about **13%** counting sales and checkout work, which would shrink but not vanish.[[274]](#ref-274) The true share is higher, because these counts leave out the money-related part of other jobs: invoicing in every office; contract, debt and tax law; financial compliance; and guarding property and policing theft and fraud. Freeing that labour is one of TCP's biggest dividends, but only if it's used well. It's one pool of hours, so every use below draws on the same pool, and none of it can be spent twice.
 
 The worst use would be to move everyone into planning and administration. That would recreate pointless jobs under new names and build a new bureaucratic class. Instead, freed labour goes, in order of priority, to:
 
@@ -1352,14 +1352,14 @@ The worst use would be to move everyone into planning and administration. That w
 
 **Move on when** pilots show measurable gains (lower administrative costs, shorter waiting lists, public satisfaction) and voters give a clear mandate.
 
-<!-- @phase1 | guaranteed basics, first CC rollout, rollout scope -->
+<!-- @phase1 | guaranteed basics, first TCP rollout, rollout scope -->
 ### Phase 1: Guaranteed basics (about years 1–5)
 
 - **Universal basic services:** healthcare, food security, childcare, education, basic utilities, transit and disaster rebuilding guaranteed to every resident, and a home for every resident who has none, starting at once with vacant units and conversions. Better homes for everyone else follow the build-out (5.2), from a public waiting list ranked by need.
 - **A bridge for workers:** paid retraining for people in shrinking sectors, aimed at real shortages, plus a job guarantee in public works for anyone who wants one.
 - **A shorter working week**, only where the gain is real: in workplaces where trials show output holds with shorter hours, and as the paperwork Phase 0 removes (healthcare billing, insurance claims, tax filing) frees labour. Cuts that need more freed labour follow as jobs that exist only because of money disappear (5.2).
 - **Institutions before the rollout:** adopt the constitution (2.10), elect parliament under its rules, and set up the economic assemblies, the planning agency and the audit office. Before the rollout begins, the assemblies set a first pay formula and basics list.
-- **The first CC rollout:** a voucher system runs alongside money. How far it reaches (a city, a region, a few sectors or the entire economy) is left open, as a choice for voters and assemblies; what matters most is that several countries adopt CC together (5.4). A wider rollout depends less on the money economy around it; a narrower one limits the damage if something fails. Either way, it's fully open source, with public dashboards and independent evaluation.
+- **The first TCP rollout:** a voucher system runs alongside money. How far it reaches (a city, a region, a few sectors or the entire economy) is left open, as a choice for voters and assemblies; what matters most is that several countries adopt TCP together (5.4). A wider rollout depends less on the money economy around it; a narrower one limits the damage if something fails. Either way, it's fully open source, with public dashboards and independent evaluation.
 - **Natural monopolies in public hands:** power grids, rail, water.
 
 **Move on when** the rollout runs for several years without major fraud or shortages, keeps public support, passes independent security audits, keeps its voucher books balanced without runaway prices (2.6), and keeps its planning staff under the cap. **Stop and rethink if** shortages or queues are worse than before, the system is widely gamed, or people leave it in large numbers.
@@ -1378,7 +1378,7 @@ The worst use would be to move everyone into planning and administration. That w
 ### Phase 3: Money as a leftover (15+ years, if earlier phases succeed)
 
 - Money remains only where it's still useful, such as foreign trade, or disappears entirely.
-- CC countries join a voluntary federation that coordinates planning and trade (2.16).
+- TCP countries join a voluntary federation that coordinates planning and trade (2.16).
 - The constitutional rollback mechanism stays in place.
 
 <!-- @challenges | risks, challenges, US intervention, Chile, Guatemala -->
@@ -1390,15 +1390,15 @@ The worst use would be to move everyone into planning and administration. That w
   - **Your own home stays yours to live in.** Owner-occupiers keep their home for life, on the same secure terms as 2.8. When they sell or leave, the public housing agency can buy it at fair value.
   - **Pensions and savings are honoured** in money while money exists. At conversion they become voucher pensions and balances, within the same cap, on top of free basics for life (2.19), so retirement stays secure.
 - **A lasting mandate:** a change this big needs majority support across several elections, not a single vote.
-- **Outside pressure, above all from the US:** investors leaving, sanctions and covert action. The US has a long record of undermining governments it saw as socialist. The CIA helped overthrow Guatemala's elected government in 1954.[[282]](#ref-282) After Chile elected Salvador Allende in 1970, President Nixon told the CIA, according to its director's notes, to "make the economy scream,"[[283]](#ref-283) and the US funded Allende's opponents and squeezed Chile's credit until the 1973 coup ended his government and Cybersyn with it (2.1). To be fair, the Soviet Union crushed reform governments too, in Hungary in 1956 and Czechoslovakia in 1968.[[284]](#ref-284) This is why CC has to be adopted by several rich, powerful countries at once, starting with Canada, the UK and the US: a small country trying it alone would face what Chile faced. What matters most is that these countries adopt it together; how far each one's first rollout reaches, and how long the full rollout takes, matter far less (5.3).
+- **Outside pressure, above all from the US:** investors leaving, sanctions and covert action. The US has a long record of undermining governments it saw as socialist. The CIA helped overthrow Guatemala's elected government in 1954.[[282]](#ref-282) After Chile elected Salvador Allende in 1970, President Nixon told the CIA, according to its director's notes, to "make the economy scream,"[[283]](#ref-283) and the US funded Allende's opponents and squeezed Chile's credit until the 1973 coup ended his government and Cybersyn with it (2.1). To be fair, the Soviet Union crushed reform governments too, in Hungary in 1956 and Czechoslovakia in 1968.[[284]](#ref-284) This is why TCP has to be adopted by several rich, powerful countries at once, starting with Canada, the UK and the US: a small country trying it alone would face what Chile faced. What matters most is that these countries adopt it together; how far each one's first rollout reaches, and how long the full rollout takes, matter far less (5.3).
 - **Protecting minorities:** every rule that decides who gets what (homes, places in queues, jobs, places in education) must respect constitutional rights, so no majority can, for example, give one group worse housing or push it to the back of a queue.
-- **The system has to allow it.** Phase 0 and Phase 1 need laws passed within today's system, and people who hold wealth and power will use it to block them: lobbying, media campaigns, capital flight and, as Chile showed, worse. It has been done before. Canada's medicare, Britain's National Health Service and the US New Deal were won through elections backed by unions, strikes and mass movements, over the resistance of the powerful. CC will need the same: organized majorities that keep winning, not permission.
+- **The system has to allow it.** Phase 0 and Phase 1 need laws passed within today's system, and people who hold wealth and power will use it to block them: lobbying, media campaigns, capital flight and, as Chile showed, worse. It has been done before. Canada's medicare, Britain's National Health Service and the US New Deal were won through elections backed by unions, strikes and mass movements, over the resistance of the powerful. TCP will need the same: organized majorities that keep winning, not permission.
 - **Those who lose status:** executives, landlords and others who lose wealth and prestige will resist. A fair transition offers them what it offers everyone (security, meaningful work, a respected place) but not continued power over others.
 
 <!-- @open-questions | unknowns, honest limits, testing in practice -->
 ## 5.5 What we still don't know
 
-No design is bulletproof before it's tested, and claiming otherwise would be the kind of faith CC rejects (5.1). Two kinds of question are still open.
+No design is bulletproof before it's tested, and claiming otherwise would be the kind of faith TCP rejects (5.1). Two kinds of question are still open.
 
 **Design choices still to be made:**
 
@@ -1416,7 +1416,7 @@ No design is bulletproof before it's tested, and claiming otherwise would be the
 - **Keeping assemblies independent:** whether elected members can resist being steered by the experts and staff who brief them.
 - **Software risk:** whether the security described in 2.11 can be achieved at a cost society will accept.
 - **Verifiable elections:** whether cryptographic counting that keeps ballots secret can run proportional rating methods for a whole country (2.10).
-- **A hostile world:** how a CC country trades, defends itself and survives sanctions while its neighbours remain capitalist. This is why CC has to start in several countries together (5.4).
+- **A hostile world:** how a TCP country trades, defends itself and survives sanctions while its neighbours remain capitalist. This is why TCP has to start in several countries together (5.4).
 - **Public platforms and politics:** whether publicly run media and social networks can stay free of government influence in practice.
 
 The open choices have to be settled before the pieces they affect are built, and the transition in 5.3 is designed so that every answer, chosen or found, is tested in practice before it's relied on, with clear conditions for stopping if it comes back wrong.
@@ -1428,7 +1428,7 @@ The open choices have to be settled before the pieces they affect are built, and
 
 Capitalism has produced extraordinary wealth, but it ties survival to a paycheque, makes money from what people don't know and from claims it refuses to pay, burns resources on things no one needs, and lets wealth buy the power to protect itself. Reforms help, and they are always under attack.
 
-The Cybernetic Commons keeps what works (price signals, choice, rewards for skill and effort, competition in ideas) and removes what doesn't: the fear, the waste, and the conversion of money into power. It guarantees everyone the basics, pays more for harder and more skilled work within limits, turns productivity gains into free time, and puts the system's decisions in public view under democratic control.
+The Common Plan keeps what works (price signals, choice, rewards for skill and effort, competition in ideas) and removes what doesn't: the fear, the waste, and the conversion of money into power. It guarantees everyone the basics, pays more for harder and more skilled work within limits, turns productivity gains into free time, and puts the system's decisions in public view under democratic control.
 
 It doesn't ask for a leap of faith. It asks us to start with steps already proven elsewhere, test each new piece openly, and go further only when the evidence says it works. The tools to plan an economy for everyone now exist. The question is whether we'll use them for shareholders or for all of us.
 
@@ -1802,7 +1802,7 @@ Numbers in square brackets in the text link to the source below.
 258. <a id="ref-258"></a>Bo Rothstein and Eric Uslaner, ["All for All: Equality and Social Trust"](https://ces.fas.harvard.edu/publications/000302-all-for-all-equality-and-social-trust), Center for European Studies Working Paper 117; a later version appeared in *World Politics*, 2005.
 
 <!-- @src-part2 -->
-**Part 2: How the Cybernetic Commons Works**
+**Part 2: How The Common Plan Works**
 
 259. <a id="ref-259"></a>Project Cybersyn: Eden Medina, *Cybernetic Revolutionaries: Technology and Politics in Allende's Chile* (2011); truckers' strike via [Americas Quarterly](https://americasquarterly.org/article/allendes-strange-plan-to-connect-chile-long-before-the-internet/); Chile's computers via [JSTOR Daily](https://daily.jstor.org/the-chilean-wide-web/).
 260. <a id="ref-260"></a>OGAS: Benjamin Peters, [*How Not to Network a Nation*](https://www.porchlightbooks.com/products/how-not-to-network-a-nation-benjamin-peters-9780262534666) (MIT Press, 2016).
@@ -1817,7 +1817,7 @@ Numbers in square brackets in the text link to the source below.
 269. <a id="ref-269"></a>The Berlin Wall: [*Encyclopaedia Britannica*](https://www.britannica.com/topic/Berlin-Wall).
 
 <!-- @src-part3 -->
-**Part 3: How CC Solves Capitalism's Problems**
+**Part 3: How TCP Solves Capitalism's Problems**
 
 270. <a id="ref-270"></a>Causes of burnout: Christina Maslach and Michael P. Leiter, ["Understanding the burnout experience: recent research and its implications for psychiatry"](https://pmc.ncbi.nlm.nih.gov/articles/PMC4911781/), *World Psychiatry*, 2016.
 271. <a id="ref-271"></a>The Aral Sea: [EBSCO Research Starters](https://www.ebsco.com/research-starters/politics-and-government/supreme-soviet-declares-aral-sea-disaster-area).
